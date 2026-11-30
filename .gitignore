@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+saved_models/**/*.pkl
+saved_models/**/*.joblib
+reports/figures/*
+!reports/figures/.gitkeep
