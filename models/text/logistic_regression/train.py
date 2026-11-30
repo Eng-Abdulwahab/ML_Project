@@ -11,7 +11,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics import confusion_matrix, classification_report
 
 def loading_data():
-    path = Path("/home/sir/Just_hacker/cs/ml/projects/ML_Project/datasets/text/SMSSpamCollection")
+    path = Path("../../../../ML_Project/datasets/text/SMSSpamCollection")
     return pd.read_csv(path, sep="\t", header=None, names=["label", "message"])
 spam  = loading_data()
 X = spam["message"]
