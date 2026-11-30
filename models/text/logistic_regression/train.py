@@ -26,10 +26,10 @@ log_reg = make_pipeline(
 )
 log_reg.fit(X_train, y_train)
 
-# print("test accuracy:", log_reg.score(X_test, y_test))
+print("test accuracy:", log_reg.score(X_test, y_test))
 y_pred = log_reg.predict(X_test)
-# print(confusion_matrix(y_test, y_pred))
-# print(classification_report(y_test, y_pred, target_names=["ham", "spam"]))
+print(confusion_matrix(y_test, y_pred))
+print(classification_report(y_test, y_pred, target_names=["ham", "spam"]))
 
 # print(spam.head())
 # print(spam.label)
