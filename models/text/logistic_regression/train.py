@@ -13,7 +13,6 @@ from sklearn.metrics import confusion_matrix, classification_report
 def loading_data():
     project_root = Path(__file__).resolve().parents[3]   # ML_Project
     path = project_root / "datasets" / "text" / "SMSSpamCollection"
-    # path = Path("SMSSpamCollection")
     return pd.read_csv(path, sep="\t", header=None, names=["label", "message"])
 spam  = loading_data()
 X = spam["message"]
