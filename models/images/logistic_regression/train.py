@@ -1,6 +1,10 @@
+import sys
 import numpy as np
 import joblib
 from pathlib import Path
+
+PROJECT_DIR = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(PROJECT_DIR))
 
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import (accuracy_score, confusion_matrix, classification_report)
@@ -8,9 +12,6 @@ from sklearn.metrics import (accuracy_score, confusion_matrix, classification_re
 from preprocessing.images.data_loader import load_split
 from preprocessing.images.preprocessing import preprocess_images
 from preprocessing.images.feature_extraction import extract_features
-
-
-PROJECT_DIR = Path(__file__).resolve().parents[3]
 
 MODEL_DIR = PROJECT_DIR / "saved_models" / "images" / "logistic_regression"
 
