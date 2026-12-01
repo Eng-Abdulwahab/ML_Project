@@ -1,38 +1,70 @@
-from pathlib import Path
+
 import pandas as pd
-import tarfile
-import urllib.request
-import numpy as np
-import sklearn
-from sklearn.model_selection import train_test_split
+import joblib
+from pathlib import Path
+from scipy.sparse import load_npz
 from sklearn.linear_model import LogisticRegression
-from sklearn.pipeline import make_pipeline
-from sklearn.feature_extraction.text import TfidfVectorizer
-from sklearn.metrics import confusion_matrix, classification_report
+from sklearn.metrics import f1_score, accuracy_score
 
-def loading_data():
-    project_root = Path(__file__).resolve().parents[3]   # ML_Project
-    path = project_root / "datasets" / "text" / "SMSSpamCollection"
-    return pd.read_csv(path, sep="\t", header=None, names=["label", "message"])
-spam  = loading_data()
-X = spam["message"]
-y = (spam["label"] == "spam").astype(int)
-X_train, X_test, y_train, y_test = train_test_split(
-    X, y, test_size=0.2, random_state=42, stratify=y
-)
-log_reg = make_pipeline(
-    TfidfVectorizer(),
-    LogisticRegression(random_state=42, max_iter=1000),
-)
-log_reg.fit(X_train, y_train)
+ROOT = Path(__file__).resolve().parents[3]
 
-print("test accuracy:", log_reg.score(X_test, y_test))
-y_pred = log_reg.predict(X_test)
-print(confusion_matrix(y_test, y_pred))
-print(classification_report(y_test, y_pred, target_names=["ham", "spam"]))
+features_dir = ROOT / "datasets" / "text" / "features"
+models_dir = ROOT / "saved_models" / "text"
 
-# print(spam.head())
-# print(spam.label)
-# print(spam["label"].value_counts())
-print(spam.info())
-# train_set, test_set = train_test_split(housing, test_size=0.2, random_state=42)
+models_dir.mkdir(parents=True, exist_ok=True)
+
+X_train = load_npz(features_dir / "X_train.npz")
+X_val = load_npz(features_dir / "X_val.npz")
+
+y_train = pd.read_csv(features_dir / "y_train.csv")["label"]
+y_val = pd.read_csv(features_dir / "y_val.csv")["label"]
+
+print("Training data shape:", X_train.shape)
+print("Validation data shape:", X_val.shape)
+
+
+C_values = [0.01, 0.1, 1, 10, 100]
+
+best_model = None
+best_C = None
+best_f1 = -1
+
+
+for C in C_values:
+
+    print(f"\nTraining Logistic Regression with C={C}")
+
+    model = LogisticRegression(
+        C=C,
+        max_iter=1000,
+        random_state=42
+    )
+
+    model.fit(X_train, y_train)
+    y_val_pred = model.predict(X_val)
+
+    accuracy = accuracy_score(y_val, y_val_pred)
+    spam_f1 = f1_score(
+        y_val,
+        y_val_pred,
+        pos_label="spam"
+    )
+
+    print(f"Validation Accuracy: {accuracy:.4f}")
+    print(f"Spam F1-score: {spam_f1:.4f}")
+
+    if spam_f1 > best_f1:
+
+        best_f1 = spam_f1
+        best_C = C
+        best_model = model
+
+
+model_path = models_dir / "logistic_regression.joblib"
+
+joblib.dump(best_model, model_path)
+
+print("\n========== TRAINING COMPLETED ==========")
+print("Best C:", best_C)
+print(f"Best validation spam F1-score: {best_f1:.4f}")
+print("Best model saved to:", model_path)
