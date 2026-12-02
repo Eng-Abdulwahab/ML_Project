@@ -1,16 +1,25 @@
+
 import numpy as np
 import joblib
+import sys
 from pathlib import Path
 
+PROJECT_DIR = Path(__file__).resolve().parents[3]
+
+if str(PROJECT_DIR) not in sys.path:
+    sys.path.insert(0, str(PROJECT_DIR))
+
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import (accuracy_score, confusion_matrix, classification_report)
+from sklearn.metrics import (
+    accuracy_score,
+    confusion_matrix,
+    classification_report
+)
 
 from preprocessing.images.data_loader import load_split
 from preprocessing.images.preprocessing import preprocess_images
 from preprocessing.images.feature_extraction import extract_features
 
-
-PROJECT_DIR = Path(__file__).resolve().parents[3]
 
 MODEL_DIR = PROJECT_DIR / "saved_models" / "images" / "logistic_regression"
 
@@ -51,6 +60,7 @@ def train_model(X_train, y_train, X_val, y_val):
 
     print("Best C:", best_C)
     print(f"Best Validation Accuracy: {best_accuracy:.4f}")
+
     return best_C
 
 
@@ -111,8 +121,11 @@ def main():
     )
 
     final_model.fit(X_final_train, y_final_train)
+
     evaluate_model(final_model, X_test, y_test)
+
     MODEL_DIR.mkdir(parents=True, exist_ok=True)
+
     model_path = MODEL_DIR / "best_model.joblib"
     joblib.dump(final_model, model_path)
 
