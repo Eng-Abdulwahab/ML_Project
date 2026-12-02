@@ -26,7 +26,7 @@ MODEL_DIR = PROJECT_DIR / "saved_models" / "images" / "logistic_regression"
 def prepare_data(split_name):
     image_paths, labels = load_split(split_name)
     images = preprocess_images(image_paths)
-    features = extract_features(images)
+    features = extract_features(images, method="hog_color")
     return features, np.array(labels)
 
 
@@ -63,16 +63,17 @@ def train_model(X_train, y_train, X_val, y_val):
     return best_C
 
 
-def evaluate_model(model, X_test, y_test):
+def evaluate_model(model, X_test, y_test, image_paths):
     predictions = model.predict(X_test)
     accuracy = accuracy_score(y_test, predictions)
 
     print("\n========== TEST RESULTS ==========")
     print(f"\nTest Accuracy: {accuracy:.4f}")
+
     print("\nConfusion Matrix:")
     print(confusion_matrix(y_test, predictions, labels=model.classes_))
-    print("\nClassification Report:")
 
+    print("\nClassification Report:")
     print(
         classification_report(
             y_test,
@@ -82,6 +83,18 @@ def evaluate_model(model, X_test, y_test):
             zero_division=0
         )
     )
+
+    print("\n========== MISCLASSIFIED IMAGES ==========")
+
+    wrong_indices = np.where(predictions != y_test)[0]
+
+    if len(wrong_indices) == 0:
+        print("No misclassified images!")
+    else:
+        for index in wrong_indices:
+            print(f"\nImage: {image_paths[index]}")
+            print(f"Actual: {y_test[index]}")
+            print(f"Predicted: {predictions[index]}")
 
 
 def main():
@@ -94,6 +107,8 @@ def main():
 
     print("Loading Test Data...")
     X_test, y_test = prepare_data("Test")
+
+    test_image_paths, _ = load_split("Test")
 
     print("\nDataset Shapes:")
     print("X_train:", X_train.shape)
@@ -121,7 +136,12 @@ def main():
 
     final_model.fit(X_final_train, y_final_train)
 
-    evaluate_model(final_model, X_test, y_test)
+    evaluate_model(
+        final_model,
+        X_test,
+        y_test,
+        test_image_paths
+    )
 
     MODEL_DIR.mkdir(parents=True, exist_ok=True)
 
