@@ -6,9 +6,10 @@ from skimage.color import rgb2hsv
 from skimage.feature import hog
 from sklearn.model_selection import train_test_split
 
+SCRIPT_DIR = Path(__file__).resolve().parent
 ROOT = Path(__file__).resolve().parents[2]
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
+sys.path = [p for p in sys.path if Path(p or ".").resolve() not in {SCRIPT_DIR, ROOT}]
+sys.path.insert(0, str(ROOT))
 
 from preprocessing.images.data_loader import DATASET_DIR, load_split
 from preprocessing.images.preprocessing import preprocess_images

@@ -8,3 +8,4 @@ venv/
 saved_models/**/*.pkl
 reports/figures/*
 !reports/figures/.gitkeep
+datasets/images/features/
