@@ -1,27 +1,12 @@
-from PIL import Image
 import numpy as np
-
+from PIL import Image
 
 IMAGE_SIZE = (100, 100)
 
+def preprocess_image(image_source, size=IMAGE_SIZE):
+    with Image.open(image_source) as img:
+        img = img.convert("RGB").resize(size)
+        return np.asarray(img, dtype=np.float32) / 255.0
 
-def preprocess_image(image_path):
-
-    with Image.open(image_path) as image:
-        image = image.convert("RGB")
-        image = image.resize(IMAGE_SIZE)
-        image_array = np.array(image)
-        image_array = image_array.astype(np.float32) / 255.0
-
-    return image_array
-
-
-def preprocess_images(image_paths):
-
-    processed_images = []
-
-    for image_path in image_paths:
-        image_array = preprocess_image(image_path)
-        processed_images.append(image_array)
-
-    return np.array(processed_images)
+def preprocess_images(image_paths, size=IMAGE_SIZE):
+    return np.array([preprocess_image(p, size) for p in image_paths], dtype=np.float32)
