@@ -1,74 +1,111 @@
-import sys
+
 from pathlib import Path
 
 import joblib
 import numpy as np
-from scipy.sparse import issparse, vstack
-from sklearn.metrics import mean_absolute_error
+import pandas as pd
+
+from scipy.sparse import load_npz
 from sklearn.neighbors import KNeighborsRegressor
-
-ROOT = Path(__file__).resolve().parents[3]
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
-
-from evaluation.numerical import evaluate_regression
-from preprocessing.numerical.prepare_data import load_numerical_data
-
-MODELS_DIR = ROOT / "saved_models" / "numerical"
-K_VALUES = list(range(1, 31, 2))
-WEIGHTS = ["uniform", "distance"]
-P_VALUES = [1, 2]
+from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 
 
-def combine_train_val(X_train, X_val, y_train, y_val):
-    if issparse(X_train) or issparse(X_val):
-        X_full = vstack((X_train, X_val))
-    else:
-        X_full = np.concatenate((X_train, X_val), axis=0)
-    y_full = np.concatenate((y_train, y_val), axis=0)
-    return X_full, y_full
+# Paths
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
+
+DATA_DIR = PROJECT_ROOT / "datasets" / "numerical" / "processed"
+MODEL_DIR = PROJECT_ROOT / "saved_models" / "numerical"
+REPORT_DIR = PROJECT_ROOT / "reports" / "models" / "numerical"
+
+MODEL_DIR.mkdir(parents=True, exist_ok=True)
+REPORT_DIR.mkdir(parents=True, exist_ok=True)
 
 
-def main():
-    X_train, X_val, X_test, y_train, y_val, y_test, _ = load_numerical_data()
+# Load processed data
+X_train = load_npz(DATA_DIR / "X_train_processed.npz")
+X_val = load_npz(DATA_DIR / "X_val_processed.npz")
 
-    best_params, best_mae = None, float("inf")
-    print("\nTuning KNN Regressor on validation set...")
-    for k in K_VALUES:
-        for weights in WEIGHTS:
-            for p in P_VALUES:
-                model = KNeighborsRegressor(
-                    n_neighbors=k, weights=weights, p=p, n_jobs=-1
-                )
-                model.fit(X_train, y_train)
-                mae = mean_absolute_error(y_val, model.predict(X_val))
-                print(
-                    f"  k = {k:<2} | weights = {weights:<8} | p = {p} | val MAE = {mae:.2f}"
-                )
+y_train = pd.read_csv(DATA_DIR / "y_train.csv").squeeze("columns")
+y_val = pd.read_csv(DATA_DIR / "y_val.csv").squeeze("columns")
 
-                if mae < best_mae:
-                    best_mae = mae
-                    best_params = {"k": k, "weights": weights, "p": p}
 
-    print(f"\nBest params: {best_params} (val MAE = {best_mae:.2f})")
+# Values of K to test
+K_VALUES = [3, 5, 7, 9, 11, 15]
 
-    X_train_val, y_train_val = combine_train_val(X_train, X_val, y_train, y_val)
-    final_model = KNeighborsRegressor(
-        n_neighbors=best_params["k"],
-        weights=best_params["weights"],
-        p=best_params["p"],
-        n_jobs=-1,
+results = []
+
+best_k = None
+best_rmse = float("inf")
+
+
+# Hyperparameter tuning
+print("========== KNN HYPERPARAMETER TUNING ==========")
+
+for k in K_VALUES:
+
+    print(f"\nTesting K = {k}")
+
+    model = KNeighborsRegressor(
+        n_neighbors=k,
+        n_jobs=-1
     )
-    final_model.fit(X_train_val, y_train_val)
 
-    y_pred = final_model.predict(X_test)
-    evaluate_regression(y_test, y_pred, model_name="knn_regressor")
+    model.fit(X_train, y_train)
 
-    MODELS_DIR.mkdir(parents=True, exist_ok=True)
-    model_path = MODELS_DIR / "knn_regressor.joblib"
-    joblib.dump(final_model, model_path)
-    print("Model saved at:", model_path)
+    predictions = model.predict(X_val)
+
+    mae = mean_absolute_error(y_val, predictions)
+
+    rmse = np.sqrt(
+        mean_squared_error(y_val, predictions)
+    )
+
+    r2 = r2_score(y_val, predictions)
+
+    results.append({
+        "K": k,
+        "MAE": mae,
+        "RMSE": rmse,
+        "R2": r2
+    })
+
+    print(f"MAE:  {mae:.2f}")
+    print(f"RMSE: {rmse:.2f}")
+    print(f"R2:   {r2:.4f}")
+
+    # Select K with the lowest validation RMSE
+    if rmse < best_rmse:
+        best_rmse = rmse
+        best_k = k
 
 
-if __name__ == "__main__":
-    main()
+# Save tuning results
+results_df = pd.DataFrame(results)
+
+results_df.to_csv(
+    REPORT_DIR / "knn_tuning_results.csv",
+    index=False
+)
+
+
+# Train final KNN using the selected K
+print("\n========== FINAL KNN MODEL ==========")
+
+print("Best K:", best_k)
+print(f"Best validation RMSE: {best_rmse:.2f}")
+
+best_model = KNeighborsRegressor(
+    n_neighbors=best_k,
+    n_jobs=-1
+)
+
+best_model.fit(X_train, y_train)
+
+
+# Save model
+joblib.dump(
+    best_model,
+    MODEL_DIR / "knn_regressor.joblib"
+)
+
+print("\nKNN model saved successfully.")

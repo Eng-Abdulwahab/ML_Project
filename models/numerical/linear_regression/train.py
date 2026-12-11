@@ -1,72 +1,67 @@
-import sys
 from pathlib import Path
 
 import joblib
 import numpy as np
-from scipy.sparse import issparse, vstack
-from sklearn.linear_model import LinearRegression, Ridge
-from sklearn.metrics import mean_absolute_error
+import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[3]
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
-
-from evaluation.numerical import evaluate_regression
-from preprocessing.numerical.prepare_data import load_numerical_data
-
-MODELS_DIR = ROOT / "saved_models" / "numerical"
-ALPHA_VALUES = [0.01, 0.1, 1, 10, 100, 1000]
+from scipy.sparse import load_npz
+from sklearn.linear_model import LinearRegression
+from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 
 
-def combine_train_val(X_train, X_val, y_train, y_val):
-    if issparse(X_train) or issparse(X_val):
-        X_full = vstack((X_train, X_val))
-    else:
-        X_full = np.concatenate((X_train, X_val), axis=0)
-    y_full = np.concatenate((y_train, y_val), axis=0)
-    return X_full, y_full
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
+
+DATA_DIR = PROJECT_ROOT / "datasets" / "numerical" / "processed"
+MODEL_DIR = PROJECT_ROOT / "saved_models" / "numerical"
+REPORT_DIR = PROJECT_ROOT / "reports" / "models" / "numerical"
+
+MODEL_DIR.mkdir(parents=True, exist_ok=True)
+REPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+X_train = load_npz(DATA_DIR / "X_train_processed.npz")
+X_val = load_npz(DATA_DIR / "X_val_processed.npz")
+
+y_train = pd.read_csv(DATA_DIR / "y_train.csv").squeeze("columns")
+y_val = pd.read_csv(DATA_DIR / "y_val.csv").squeeze("columns")
+
+print("Training Linear Regression...")
+
+model = LinearRegression()
+
+model.fit(X_train, y_train)
 
 
-def main():
-    X_train, X_val, X_test, y_train, y_val, y_test, _ = load_numerical_data()
-    X_train_val, y_train_val = combine_train_val(X_train, X_val, y_train, y_val)
-    MODELS_DIR.mkdir(parents=True, exist_ok=True)
-
-    # 1. Baseline Linear Regression
-    lin_model = LinearRegression()
-    lin_model.fit(X_train_val, y_train_val)
-    lin_pred = np.maximum(lin_model.predict(X_test), 0)
-    evaluate_regression(y_test, lin_pred, model_name="linear_regression")
-
-    lin_path = MODELS_DIR / "linear_regression.joblib"
-    joblib.dump(lin_model, lin_path)
-    print("Model saved at:", lin_path)
-
-    # 2. Ridge Regression (tuned on validation set)
-    best_alpha, best_mae = None, float("inf")
-    print("\nTuning Ridge alpha on validation set...")
-    for alpha in ALPHA_VALUES:
-        model = Ridge(alpha=alpha, solver="lsqr")
-        model.fit(X_train, y_train)
-        val_pred = np.maximum(model.predict(X_val), 0)
-        mae = mean_absolute_error(y_val, val_pred)
-        print(f"  alpha = {alpha:<6} | val MAE = {mae:.2f}")
-
-        if mae < best_mae:
-            best_mae = mae
-            best_alpha = alpha
-
-    print(f"\nBest alpha = {best_alpha} (val MAE = {best_mae:.2f})")
-
-    ridge_model = Ridge(alpha=best_alpha, solver="lsqr")
-    ridge_model.fit(X_train_val, y_train_val)
-    ridge_pred = np.maximum(ridge_model.predict(X_test), 0)
-    evaluate_regression(y_test, ridge_pred, model_name="ridge_regression")
-
-    ridge_path = MODELS_DIR / "ridge_regression.joblib"
-    joblib.dump(ridge_model, ridge_path)
-    print("Model saved at:", ridge_path)
+# Validation predictions
+predictions = model.predict(X_val)
 
 
-if __name__ == "__main__":
-    main()
+# Calculate validation metrics
+mae = mean_absolute_error(y_val, predictions)
+rmse = np.sqrt(mean_squared_error(y_val, predictions))
+r2 = r2_score(y_val, predictions)
+
+print("\n========== LINEAR REGRESSION VALIDATION ==========")
+print(f"MAE:  {mae:.2f}")
+print(f"RMSE: {rmse:.2f}")
+print(f"R2:   {r2:.4f}")
+
+
+# Save validation results
+results = pd.DataFrame([{
+    "Model": "Linear Regression",
+    "MAE": mae,
+    "RMSE": rmse,
+    "R2": r2
+}])
+
+results.to_csv(
+    REPORT_DIR / "linear_regression_validation.csv",
+    index=False
+)
+
+joblib.dump(
+    model,
+    MODEL_DIR / "linear_regression.joblib"
+)
+
+print("\nLinear Regression model saved successfully.")

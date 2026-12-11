@@ -140,28 +140,102 @@ inspect_records(
 engine_data = df.copy()
 engine_data["_Engine_numeric"] = engine_volume
 
+# ==================================================
+# 7. INSPECT ENGINE VOLUME
+# ==================================================
+
+engine_data = df[
+    [
+        "ID",
+        "Price",
+        "Manufacturer",
+        "Model",
+        "Prod. year",
+        "Fuel type",
+        "Cylinders",
+        "Engine volume"
+    ]
+].copy()
+
+engine_data["Extracted_Engine_Volume"] = engine_volume
+
 print("\n========== ENGINE VOLUME SUMMARY ==========")
 print(engine_volume.describe())
 
-inspect_records(
-    "ZERO ENGINE VOLUME RECORDS",
-    engine_data[engine_volume == 0],
-    ["ID", "Price", "Manufacturer",
-     "Model", "Engine volume"],
-    "zero_engine_volume.csv"
+
+# A. Zero engine volume
+zero_engine = engine_data[
+    engine_data["Extracted_Engine_Volume"] == 0
+]
+
+print("\n========== ZERO ENGINE VOLUME ==========")
+print(zero_engine.to_string(index=False))
+
+zero_engine.to_csv(
+    OUTPUT_DIR / "zero_engine_volume.csv",
+    index=False
 )
 
-inspect_records(
-    "LARGEST 20 ENGINE VOLUMES",
-    engine_data.nlargest(20, "_Engine_numeric"),
-    ["ID", "Price", "Manufacturer",
-     "Model", "Engine volume", "_Engine_numeric"],
-    "largest_engine_volumes.csv"
+
+# B. Engine volume equal to 20
+engine_20 = engine_data[
+    engine_data["Extracted_Engine_Volume"] == 20
+]
+
+print("\n========== ENGINE VOLUME = 20 ==========")
+print(engine_20.to_string(index=False))
+
+engine_20.to_csv(
+    OUTPUT_DIR / "engine_volume_20.csv",
+    index=False
 )
 
 
-year_data = df.copy()
-year_data["_Year_numeric"] = year
+# C. Large engine volumes (5.0 or above)
+large_engines = engine_data[
+    engine_data["Extracted_Engine_Volume"] >= 5
+].sort_values(
+    "Extracted_Engine_Volume",
+    ascending=False
+)
+
+print("\n========== LARGE ENGINE VOLUMES ==========")
+print("Number of records:", len(large_engines))
+print(large_engines.to_string(index=False))
+
+large_engines.to_csv(
+    OUTPUT_DIR / "large_engine_volumes.csv",
+    index=False
+)
+
+
+# D. Engine volume by fuel type
+fuel_summary = (
+    engine_data
+    .groupby("Fuel type", dropna=False)
+    .agg(
+        Total_Cars=("ID", "count"),
+        Zero_Engine_Volume=(
+            "Extracted_Engine_Volume",
+            lambda x: (x == 0).sum()
+        ),
+        Maximum_Engine_Volume=(
+            "Extracted_Engine_Volume",
+            "max"
+        ),
+        Median_Engine_Volume=(
+            "Extracted_Engine_Volume",
+            "median"
+        )
+    )
+)
+
+print("\n========== ENGINE VOLUME BY FUEL TYPE ==========")
+print(fuel_summary)
+
+fuel_summary.to_csv(
+    OUTPUT_DIR / "engine_by_fuel_type.csv"
+)
 
 print("\n========== PRODUCTION YEAR SUMMARY ==========")
 print(year.describe())

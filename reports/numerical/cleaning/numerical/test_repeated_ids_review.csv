@@ -1,0 +1,136 @@
+ID,Levy,Manufacturer,Model,Prod. year,Category,Leather interior,Fuel type,Engine volume,Mileage,Cylinders,Gear box type,Drive wheels,Doors,Wheel,Color,Airbags,Price,Levy_missing,Mileage_missing,Turbo,Engine_volume_missing
+45776674,,HYUNDAI,Elantra,2013,Sedan,No,Petrol,1.8,95000,4,Automatic,Front,4-5,Left wheel,Grey,6,,1,0,0,0
+45808496,1024,SUBARU,Outback,2010,Jeep,Yes,Petrol,2.5,116658,4,Automatic,4x4,4-5,Left wheel,Black,12,,0,0,0,0
+45815227,878,TOYOTA,Corolla,2009,Sedan,Yes,Petrol,1.8,223034,4,Automatic,Front,4-5,Left wheel,Silver,12,,0,0,0,0
+45815365,,MAZDA,Demio evropuli,2003,Hatchback,No,CNG,1.4,185000,4,Manual,Front,4-5,Left wheel,Blue,4,,1,0,0,0
+45786759,,BMW,X5 3.5,2014,Jeep,Yes,Petrol,3.0,196000,6,Tiptronic,4x4,4-5,Left wheel,Black,12,,1,0,1,0
+45432915,,HONDA,Cr-v,1998,Jeep,No,Petrol,2.0,282099,4,Automatic,Front,4-5,Left wheel,Black,0,,1,0,0,0
+45725038,836,SSANGYONG,Actyon,2010,Jeep,Yes,Diesel,2.0,172432,4,Automatic,Front,4-5,Left wheel,Black,4,,0,0,0,0
+45815386,1363,LEXUS,GX 460,2012,Jeep,Yes,Petrol,4.6,150909,8,Automatic,4x4,4-5,Left wheel,Black,12,,0,0,0,0
+45815368,,HONDA,Stream,2004,Minivan,No,Petrol,1.7,,4,Automatic,Front,4-5,Right-hand drive,Silver,4,,1,1,0,0
+45815359,1493,LEXUS,RX 350,2016,Jeep,Yes,Petrol,3.5,65981,6,Automatic,Front,4-5,Left wheel,Black,12,,0,0,0,0
+45794009,4746,VOLKSWAGEN,Golf,1998,Universal,No,Petrol,2.0,170000,4,Automatic,Front,4-5,Right-hand drive,Black,2,,0,0,0,0
+45815375,,LEXUS,RX 300,2002,Jeep,Yes,Petrol,3.0,201000,6,Automatic,4x4,4-5,Left wheel,Silver,8,,1,0,1,0
+45813407,,FORD,Mondeo,1994,Sedan,No,Petrol,1.6,1000,4,Manual,Front,4-5,Left wheel,Beige,2,,1,0,0,0
+45813894,1172,MERCEDES-BENZ,E 350,2011,Sedan,Yes,Petrol,3.5,121245,6,Automatic,Rear,4-5,Left wheel,Silver,12,,0,0,0,0
+45815366,,FORD,Transit,1996,Microbus,No,Diesel,2.5,123000,4,Manual,Rear,4-5,Left wheel,White,2,,1,0,0,0
+45781843,640,MAZDA,CX-5,2013,Jeep,No,Petrol,2.0,96000,4,Tiptronic,Rear,4-5,Left wheel,Black,12,,0,0,0,0
+45815375,,LEXUS,RX 300,2002,Jeep,Yes,Petrol,3.0,201000,6,Automatic,4x4,4-5,Left wheel,Silver,8,,1,0,1,0
+45813894,1172,MERCEDES-BENZ,E 350,2011,Sedan,Yes,Petrol,3.5,121245,6,Automatic,Rear,4-5,Left wheel,Silver,12,,0,0,0,0
+45808955,687,DAEWOO,Lacetti,2010,Sedan,Yes,Petrol,1.6,182810,4,Automatic,Front,4-5,Left wheel,Grey,4,,0,0,0,0
+45786465,,VOLKSWAGEN,CC,2013,Sedan,Yes,Petrol,3.6,101000,8,Automatic,Front,4-5,Left wheel,Grey,8,,1,0,0,0
+45815352,1172,LEXUS,RX 350,2011,Jeep,Yes,Petrol,3.5,181189,6,Automatic,4x4,4-5,Left wheel,White,12,,0,0,0,0
+45804474,831,JEEP,Compass,2011,Jeep,Yes,Petrol,2.4,112097,4,Automatic,Front,4-5,Left wheel,Silver,4,,0,0,0,0
+45815239,1053,MERCEDES-BENZ,GLK 350,2014,Jeep,Yes,Petrol,3.5,156768,6,Automatic,4x4,4-5,Left wheel,White,12,,0,0,0,0
+45815363,,TOYOTA,Ist,2002,Hatchback,No,Petrol,1.5,117000,4,Automatic,4x4,4-5,Right-hand drive,Red,4,,1,0,0,0
+45801048,585,LEXUS,CT 200h,2013,Hatchback,Yes,Hybrid,1.8,115000,8,Variator,Front,4-5,Left wheel,Silver,8,,0,0,0,0
+45793611,1341,FORD,Focus,2006,Hatchback,No,Petrol,1.8,,4,Manual,Front,4-5,Left wheel,Sky blue,8,,0,1,0,0
+45815239,1053,MERCEDES-BENZ,GLK 350,2014,Jeep,Yes,Petrol,3.5,156768,6,Automatic,4x4,4-5,Left wheel,White,12,,0,0,0,0
+45694907,,TOYOTA,Camry,2014,Hatchback,No,Hybrid,2.5,129437,4,Automatic,Front,4-5,Left wheel,White,6,,1,0,0,0
+45282558,,MERCEDES-BENZ,GLC 250,2018,Jeep,Yes,Petrol,2.0,37554,8,Tiptronic,4x4,4-5,Left wheel,Black,12,,1,0,1,0
+45793611,1341,FORD,Focus,2006,Hatchback,No,Petrol,1.8,,4,Manual,Front,4-5,Left wheel,Sky blue,8,,0,1,0,0
+45720276,1055,MERCEDES-BENZ,E 350,2013,Sedan,Yes,Petrol,3.5,140800,6,Automatic,4x4,4-5,Left wheel,Black,0,,0,0,1,0
+45542808,1273,TOYOTA,Highlander,2015,Jeep,Yes,Petrol,3.5,46669,6,Automatic,4x4,4-5,Left wheel,Black,10,,0,0,0,0
+45815359,1493,LEXUS,RX 350,2016,Jeep,Yes,Petrol,3.5,65981,6,Automatic,Front,4-5,Left wheel,Black,12,,0,0,0,0
+45694907,,TOYOTA,Camry,2014,Hatchback,No,Hybrid,2.5,129437,4,Automatic,Front,4-5,Left wheel,White,6,,1,0,0,0
+45729981,629,HYUNDAI,Elantra,2015,Sedan,Yes,Petrol,1.6,67590,4,Automatic,Front,4-5,Left wheel,Silver,4,,0,0,0,0
+45776674,,HYUNDAI,Elantra,2013,Sedan,No,Petrol,1.8,95000,4,Automatic,Front,4-5,Left wheel,Grey,6,,1,0,0,0
+45815360,1399,LEXUS,RX 350,2010,Jeep,Yes,Petrol,3.5,138070,6,Automatic,4x4,4-5,Left wheel,Black,12,,0,0,0,0
+45769868,1624,MERCEDES-BENZ,E 350,2009,Sedan,Yes,Diesel,3.5,266061,6,Automatic,4x4,4-5,Left wheel,Black,12,,0,0,0,0
+45815050,934,TOYOTA,RAV 4,2015,Jeep,Yes,Petrol,2.5,83896,4,Automatic,4x4,4-5,Left wheel,Grey,12,,0,0,0,0
+45813937,919,MERCEDES-BENZ,E 350,2012,Sedan,Yes,Diesel,3.0,171221,6,Automatic,Rear,4-5,Left wheel,Black,12,,0,0,0,0
+45814459,1522,OPEL,Vectra,2000,Sedan,Yes,Petrol,1.8,200000,4,Manual,4x4,4-5,Left wheel,Black,12,,0,0,0,0
+45815365,,MAZDA,Demio evropuli,2003,Hatchback,No,CNG,1.4,185000,4,Manual,Front,4-5,Left wheel,Blue,4,,1,0,0,0
+45786465,,VOLKSWAGEN,CC,2013,Sedan,Yes,Petrol,3.6,101000,8,Automatic,Front,4-5,Left wheel,Grey,8,,1,0,0,0
+45432915,,HONDA,Cr-v,1998,Jeep,No,Petrol,2.0,282099,4,Automatic,Front,4-5,Left wheel,Black,0,,1,0,0,0
+45779261,,VOLKSWAGEN,CC,2010,Sedan,Yes,Petrol,2.0,170000,4,Automatic,Front,4-5,Left wheel,White,6,,1,0,1,0
+45815202,,BMW,320,1997,Sedan,Yes,Petrol,2.0,25000,6,Manual,Rear,2-3,Left wheel,Silver,4,,1,0,0,0
+45808955,687,DAEWOO,Lacetti,2010,Sedan,Yes,Petrol,1.6,182810,4,Automatic,Front,4-5,Left wheel,Grey,4,,0,0,0,0
+45804474,831,JEEP,Compass,2011,Jeep,Yes,Petrol,2.4,112097,4,Automatic,Front,4-5,Left wheel,Silver,4,,0,0,0,0
+45815359,1493,LEXUS,RX 350,2016,Jeep,Yes,Petrol,3.5,65981,6,Automatic,Front,4-5,Left wheel,Black,12,,0,0,0,0
+45808496,1024,SUBARU,Outback,2010,Jeep,Yes,Petrol,2.5,116658,4,Automatic,4x4,4-5,Left wheel,Black,12,,0,0,0,0
+45809729,585,HONDA,Civic,2013,Sedan,Yes,Petrol,1.8,106000,4,Automatic,Front,4-5,Left wheel,Grey,4,,0,0,0,0
+45815050,934,TOYOTA,RAV 4,2015,Jeep,Yes,Petrol,2.5,83896,4,Automatic,4x4,4-5,Left wheel,Grey,12,,0,0,0,0
+45815360,1399,LEXUS,RX 350,2010,Jeep,Yes,Petrol,3.5,138070,6,Automatic,4x4,4-5,Left wheel,Black,12,,0,0,0,0
+45815373,,INFINITI,EX37,2012,Hatchback,Yes,Petrol,3.3,52000,6,Automatic,4x4,4-5,Left wheel,Black,2,,1,0,0,0
+45779261,,VOLKSWAGEN,CC,2010,Sedan,Yes,Petrol,2.0,170000,4,Automatic,Front,4-5,Left wheel,White,6,,1,0,1,0
+45782477,1594,OPEL,Astra,2005,Hatchback,No,Diesel,1.9,260000,4,Manual,Front,4-5,Left wheel,Blue,4,,0,0,0,0
+45809729,585,HONDA,Civic,2013,Sedan,Yes,Petrol,1.8,106000,4,Automatic,Front,4-5,Left wheel,Grey,4,,0,0,0,0
+45815227,878,TOYOTA,Corolla,2009,Sedan,Yes,Petrol,1.8,223034,4,Automatic,Front,4-5,Left wheel,Silver,12,,0,0,0,0
+45813937,919,MERCEDES-BENZ,E 350,2012,Sedan,Yes,Diesel,3.0,171221,6,Automatic,Rear,4-5,Left wheel,Black,12,,0,0,0,0
+45809938,751,HONDA,Civic,2013,Sedan,Yes,Petrol,2.4,116654,4,Automatic,Front,4-5,Left wheel,Black,4,,0,0,0,0
+45813687,605,TOYOTA,Camry,2020,Jeep,Yes,Hybrid,2.5,3541,4,Automatic,Front,4-5,Left wheel,Black,12,,0,0,0,0
+45797871,1024,HYUNDAI,H1,2010,Minivan,Yes,Diesel,2.5,223603,4,Automatic,Front,4-5,Left wheel,Silver,4,,0,0,0,0
+45725051,836,SSANGYONG,Actyon,2010,Jeep,Yes,Diesel,2.0,94013,4,Automatic,Front,4-5,Left wheel,Silver,4,,0,0,0,0
+45793936,,UAZ,Patriot,2012,Jeep,No,Petrol,2.7,100000,4,Manual,4x4,4-5,Left wheel,Black,12,,1,0,0,0
+45786465,,VOLKSWAGEN,CC,2013,Sedan,Yes,Petrol,3.6,101000,8,Automatic,Front,4-5,Left wheel,Grey,8,,1,0,0,0
+45769868,1624,MERCEDES-BENZ,E 350,2009,Sedan,Yes,Diesel,3.5,266061,6,Automatic,4x4,4-5,Left wheel,Black,12,,0,0,0,0
+45801048,585,LEXUS,CT 200h,2013,Hatchback,Yes,Hybrid,1.8,115000,8,Variator,Front,4-5,Left wheel,Silver,8,,0,0,0,0
+45786759,,BMW,X5 3.5,2014,Jeep,Yes,Petrol,3.0,196000,6,Tiptronic,4x4,4-5,Left wheel,Black,12,,1,0,1,0
+45815869,1288,NISSAN,X-Trail,2007,Jeep,No,Diesel,2.0,,4,Automatic,4x4,4-5,Left wheel,Silver,0,,0,1,0,0
+45720276,1055,MERCEDES-BENZ,E 350,2013,Sedan,Yes,Petrol,3.5,140800,6,Automatic,4x4,4-5,Left wheel,Black,0,,0,0,1,0
+45815368,,HONDA,Stream,2004,Minivan,No,Petrol,1.7,,4,Automatic,Front,4-5,Right-hand drive,Silver,4,,1,1,0,0
+45815384,,MERCEDES-BENZ,C 200 KOMPRESSOR,2001,Coupe,No,LPG,2.0,173000,4,Tiptronic,Rear,2-3,Right-hand drive,Grey,6,,1,0,0,0
+45815202,,BMW,320,1997,Sedan,Yes,Petrol,2.0,25000,6,Manual,Rear,2-3,Left wheel,Silver,4,,1,0,0,0
+45669728,,HYUNDAI,Elantra,2013,Sedan,Yes,Petrol,2.4,130000,4,Tiptronic,Front,4-5,Left wheel,Black,6,,1,0,0,0
+45733414,891,HYUNDAI,Sonata,2016,Sedan,Yes,Petrol,2.0,48744,4,Automatic,Front,4-5,Left wheel,Blue,4,,0,0,0,0
+45813407,,FORD,Mondeo,1994,Sedan,No,Petrol,1.6,1000,4,Manual,Front,4-5,Left wheel,Beige,2,,1,0,0,0
+45781843,640,MAZDA,CX-5,2013,Jeep,No,Petrol,2.0,96000,4,Tiptronic,Rear,4-5,Left wheel,Black,12,,0,0,0,0
+45786759,,BMW,X5 3.5,2014,Jeep,Yes,Petrol,3.0,196000,6,Tiptronic,4x4,4-5,Left wheel,Black,12,,1,0,1,0
+45723475,502,FORD,Fusion,2013,Sedan,No,Petrol,1.5,100000,4,Automatic,Front,4-5,Left wheel,Black,8,,0,0,1,0
+45815360,1399,LEXUS,RX 350,2010,Jeep,Yes,Petrol,3.5,138070,6,Automatic,4x4,4-5,Left wheel,Black,12,,0,0,0,0
+45725358,836,SSANGYONG,Actyon,2010,Jeep,Yes,Diesel,2.0,114838,4,Automatic,Front,4-5,Left wheel,White,4,,0,0,0,0
+45815396,779,TOYOTA,Camry,2013,Sedan,Yes,Hybrid,2.5,234218,4,Automatic,Front,4-5,Left wheel,White,12,,0,0,0,0
+45797871,1024,HYUNDAI,H1,2010,Minivan,Yes,Diesel,2.5,223603,4,Automatic,Front,4-5,Left wheel,Silver,4,,0,0,0,0
+45814459,1522,OPEL,Vectra,2000,Sedan,Yes,Petrol,1.8,200000,4,Manual,4x4,4-5,Left wheel,Black,12,,0,0,0,0
+44312106,,SUZUKI,Aerio,2001,Hatchback,No,Petrol,1.5,202000,2,Automatic,Front,4-5,Right-hand drive,White,6,,1,0,0,0
+45815351,1399,LEXUS,RX 350,2010,Jeep,Yes,Petrol,3.5,138211,6,Automatic,4x4,4-5,Left wheel,Black,12,,0,0,0,0
+45786465,,VOLKSWAGEN,CC,2013,Sedan,Yes,Petrol,3.6,101000,8,Automatic,Front,4-5,Left wheel,Grey,8,,1,0,0,0
+45729981,629,HYUNDAI,Elantra,2015,Sedan,Yes,Petrol,1.6,67590,4,Automatic,Front,4-5,Left wheel,Silver,4,,0,0,0,0
+45815396,779,TOYOTA,Camry,2013,Sedan,Yes,Hybrid,2.5,234218,4,Automatic,Front,4-5,Left wheel,White,12,,0,0,0,0
+45815384,,MERCEDES-BENZ,C 200 KOMPRESSOR,2001,Coupe,No,LPG,2.0,173000,4,Tiptronic,Rear,2-3,Right-hand drive,Grey,6,,1,0,0,0
+45669728,,HYUNDAI,Elantra,2013,Sedan,Yes,Petrol,2.4,130000,4,Tiptronic,Front,4-5,Left wheel,Black,6,,1,0,0,0
+43486718,,TOYOTA,CHR,2017,Hatchback,No,Petrol,2.0,16946,4,Tiptronic,Front,4-5,Left wheel,Black,0,,1,0,0,0
+45813687,605,TOYOTA,Camry,2020,Jeep,Yes,Hybrid,2.5,3541,4,Automatic,Front,4-5,Left wheel,Black,12,,0,0,0,0
+45793936,,UAZ,Patriot,2012,Jeep,No,Petrol,2.7,100000,4,Manual,4x4,4-5,Left wheel,Black,12,,1,0,0,0
+45815360,1399,LEXUS,RX 350,2010,Jeep,Yes,Petrol,3.5,138070,6,Automatic,4x4,4-5,Left wheel,Black,12,,0,0,0,0
+45725038,836,SSANGYONG,Actyon,2010,Jeep,Yes,Diesel,2.0,172432,4,Automatic,Front,4-5,Left wheel,Black,4,,0,0,0,0
+45815869,1288,NISSAN,X-Trail,2007,Jeep,No,Diesel,2.0,,4,Automatic,4x4,4-5,Left wheel,Silver,0,,0,1,0,0
+45681968,,MERCEDES-BENZ,CLS 500,2005,Sedan,Yes,CNG,5.0,194000,8,Automatic,Rear,4-5,Left wheel,Black,8,,1,0,0,0
+45782477,1594,OPEL,Astra,2005,Hatchback,No,Diesel,1.9,260000,4,Manual,Front,4-5,Left wheel,Blue,4,,0,0,0,0
+45720276,1055,MERCEDES-BENZ,E 350,2013,Sedan,Yes,Petrol,3.5,140800,6,Automatic,4x4,4-5,Left wheel,Black,0,,0,0,1,0
+45815351,1399,LEXUS,RX 350,2010,Jeep,Yes,Petrol,3.5,138211,6,Automatic,4x4,4-5,Left wheel,Black,12,,0,0,0,0
+45725051,836,SSANGYONG,Actyon,2010,Jeep,Yes,Diesel,2.0,94013,4,Automatic,Front,4-5,Left wheel,Silver,4,,0,0,0,0
+45725358,836,SSANGYONG,Actyon,2010,Jeep,Yes,Diesel,2.0,114838,4,Automatic,Front,4-5,Left wheel,White,4,,0,0,0,0
+45802991,1017,HYUNDAI,Santa FE,2017,Jeep,Yes,Diesel,2.0,158514,4,Automatic,Front,4-5,Left wheel,White,4,,0,0,0,0
+45809730,784,HONDA,FIT,2017,Hatchback,Yes,Petrol,1.5,19160,4,Automatic,Front,4-5,Left wheel,Black,4,,0,0,0,0
+45815363,,TOYOTA,Ist,2002,Hatchback,No,Petrol,1.5,117000,4,Automatic,4x4,4-5,Right-hand drive,Red,4,,1,0,0,0
+45815236,915,MERCEDES-BENZ,GL 350,2014,Jeep,Yes,Diesel,3.0,86541,6,Automatic,4x4,4-5,Left wheel,Blue,12,,0,0,0,0
+45815352,1172,LEXUS,RX 350,2011,Jeep,Yes,Petrol,3.5,181189,6,Automatic,4x4,4-5,Left wheel,White,12,,0,0,0,0
+45669728,,HYUNDAI,Elantra,2013,Sedan,Yes,Petrol,2.4,130000,4,Tiptronic,Front,4-5,Left wheel,Black,6,,1,0,0,0
+45432915,,HONDA,Cr-v,1998,Jeep,No,Petrol,2.0,282099,4,Automatic,Front,4-5,Left wheel,Black,0,,1,0,0,0
+45794215,,KIA,Optima,2012,Sedan,Yes,Petrol,2.4,120000,4,Tiptronic,Front,4-5,Left wheel,Silver,12,,1,0,0,0
+45815366,,FORD,Transit,1996,Microbus,No,Diesel,2.5,123000,4,Manual,Rear,4-5,Left wheel,White,2,,1,0,0,0
+45815236,915,MERCEDES-BENZ,GL 350,2014,Jeep,Yes,Diesel,3.0,86541,6,Automatic,4x4,4-5,Left wheel,Blue,12,,0,0,0,0
+45723475,502,FORD,Fusion,2013,Sedan,No,Petrol,1.5,100000,4,Automatic,Front,4-5,Left wheel,Black,8,,0,0,1,0
+44312106,,SUZUKI,Aerio,2001,Hatchback,No,Petrol,1.5,202000,2,Automatic,Front,4-5,Right-hand drive,White,6,,1,0,0,0
+45802991,1017,HYUNDAI,Santa FE,2017,Jeep,Yes,Diesel,2.0,158514,4,Automatic,Front,4-5,Left wheel,White,4,,0,0,0,0
+45733414,891,HYUNDAI,Sonata,2016,Sedan,Yes,Petrol,2.0,48744,4,Automatic,Front,4-5,Left wheel,Blue,4,,0,0,0,0
+45794009,4746,VOLKSWAGEN,Golf,1998,Universal,No,Petrol,2.0,170000,4,Automatic,Front,4-5,Right-hand drive,Black,2,,0,0,0,0
+45432915,,HONDA,Cr-v,1998,Jeep,No,Petrol,2.0,282099,4,Automatic,Front,4-5,Left wheel,Black,0,,1,0,0,0
+45815227,878,TOYOTA,Corolla,2009,Sedan,Yes,Petrol,1.8,223034,4,Automatic,Front,4-5,Left wheel,Silver,12,,0,0,0,0
+45815384,,MERCEDES-BENZ,C 200 KOMPRESSOR,2001,Coupe,No,LPG,2.0,173000,4,Tiptronic,Rear,2-3,Right-hand drive,Grey,6,,1,0,0,0
+45815366,,FORD,Transit,1996,Microbus,No,Diesel,2.5,123000,4,Manual,Rear,4-5,Left wheel,White,2,,1,0,0,0
+45815355,1172,LEXUS,IS 350,2011,Sedan,Yes,Petrol,3.5,259066,6,Automatic,4x4,4-5,Left wheel,Silver,12,,0,0,0,0
+45786465,,VOLKSWAGEN,CC,2013,Sedan,Yes,Petrol,3.6,101000,8,Automatic,Front,4-5,Left wheel,Grey,8,,1,0,0,0
+45794215,,KIA,Optima,2012,Sedan,Yes,Petrol,2.4,120000,4,Tiptronic,Front,4-5,Left wheel,Silver,12,,1,0,0,0
+43486718,,TOYOTA,CHR,2017,Hatchback,No,Petrol,2.0,16946,4,Tiptronic,Front,4-5,Left wheel,Black,0,,1,0,0,0
+45809938,751,HONDA,Civic,2013,Sedan,Yes,Petrol,2.4,116654,4,Automatic,Front,4-5,Left wheel,Black,4,,0,0,0,0
+45282558,,MERCEDES-BENZ,GLC 250,2018,Jeep,Yes,Petrol,2.0,37554,8,Tiptronic,4x4,4-5,Left wheel,Black,12,,1,0,1,0
+45809730,784,HONDA,FIT,2017,Hatchback,Yes,Petrol,1.5,19160,4,Automatic,Front,4-5,Left wheel,Black,4,,0,0,0,0
+45815363,,TOYOTA,Ist,2002,Hatchback,No,Petrol,1.5,117000,4,Automatic,4x4,4-5,Right-hand drive,Red,4,,1,0,0,0
+45815355,1172,LEXUS,IS 350,2011,Sedan,Yes,Petrol,3.5,259066,6,Automatic,4x4,4-5,Left wheel,Silver,12,,0,0,0,0
+45681968,,MERCEDES-BENZ,CLS 500,2005,Sedan,Yes,CNG,5.0,194000,8,Automatic,Rear,4-5,Left wheel,Black,8,,1,0,0,0
+45815373,,INFINITI,EX37,2012,Hatchback,Yes,Petrol,3.3,52000,6,Automatic,4x4,4-5,Left wheel,Black,2,,1,0,0,0
+45815386,1363,LEXUS,GX 460,2012,Jeep,Yes,Petrol,4.6,150909,8,Automatic,4x4,4-5,Left wheel,Black,12,,0,0,0,0
+45542808,1273,TOYOTA,Highlander,2015,Jeep,Yes,Petrol,3.5,46669,6,Automatic,4x4,4-5,Left wheel,Black,10,,0,0,0,0

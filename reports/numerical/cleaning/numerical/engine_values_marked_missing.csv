@@ -1,0 +1,8 @@
+ID,Price,Levy,Manufacturer,Model,Prod. year,Category,Leather interior,Fuel type,Engine volume,Mileage,Cylinders,Gear box type,Drive wheels,Doors,Wheel,Color,Airbags,Levy_missing,Mileage_missing,Turbo,Original_Engine_Volume,Cleaning_Reason
+45751914,53941,87,TESLA,Model X,2018,Sedan,Yes,Petrol,0.0,81907,6.0,Automatic,4x4,4-5,Left wheel,Silver,12,0,0,0,0,Zero engine volume treated as missing
+45814922,2430,87,MERCEDES-BENZ,C 250,2013,Coupe,Yes,Petrol,0.0,121600,4.0,Automatic,Rear,4-5,Left wheel,White,12,0,0,0,0,Zero engine volume treated as missing
+45729814,27356,87,HYUNDAI,Elantra,2016,Sedan,Yes,LPG,0.0,65004,4.0,Automatic,Front,4-5,Left wheel,White,4,0,0,0,0,Zero engine volume treated as missing
+45809261,17663,87,TOYOTA,Aqua,2012,Hatchback,Yes,Petrol,0.0,118000,4.0,Automatic,Front,4-5,Left wheel,Grey,4,0,0,0,0,Zero engine volume treated as missing
+45809887,17663,87,TOYOTA,Aqua,2012,Hatchback,Yes,Petrol,0.0,118000,4.0,Automatic,Front,4-5,Left wheel,Grey,4,0,0,0,0,Zero engine volume treated as missing
+45729847,47076,87,SSANGYONG,REXTON,2016,Jeep,Yes,Diesel,0.0,73968,4.0,Automatic,Front,4-5,Left wheel,Black,4,0,0,0,0,Zero engine volume treated as missing
+45757531,12231,87,TOYOTA,Prius,2010,Hatchback,No,Hybrid,0.0,,4.0,Automatic,Front,4-5,Left wheel,Golden,0,0,1,0,0,Zero engine volume treated as missing

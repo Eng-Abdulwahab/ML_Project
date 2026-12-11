@@ -1,0 +1,314 @@
+ID,Price,Levy,Manufacturer,Model,Prod. year,Category,Leather interior,Fuel type,Engine volume,Mileage,Cylinders,Gear box type,Drive wheels,Doors,Wheel,Color,Airbags
+45815372,7840,-,MERCEDES-BENZ,E 200,1998,Sedan,No,CNG,2,180003 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45815363,8781,-,TOYOTA,Ist,2002,Hatchback,No,Petrol,1.5,117000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Red,4
+45732125,18503,-,TOYOTA,Prius,2010,Sedan,No,Petrol,1.8,162000 km,4.0,Automatic,Front,04-May,Left wheel,Grey,12
+45507765,20385,-,MERCEDES-BENZ,CLS 500,2005,Sedan,Yes,Petrol,5,230000 km,8.0,Tiptronic,Rear,04-May,Left wheel,Silver,10
+45815363,8781,-,TOYOTA,Ist,2002,Hatchback,No,Petrol,1.5,117000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Red,4
+45815355,8154,1172,LEXUS,IS 350,2011,Sedan,Yes,Petrol,3.5,259066 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,12
+45786759,70562,-,BMW,X5 3.5,2014,Jeep,Yes,Petrol,3.0 Turbo,196000 km,6.0,Tiptronic,4x4,04-May,Left wheel,Black,12
+45786759,70562,-,BMW,X5 3.5,2014,Jeep,Yes,Petrol,3.0 Turbo,196000 km,6.0,Tiptronic,4x4,04-May,Left wheel,Black,12
+45283371,11604,-,MERCEDES-BENZ,C 200,2003,Sedan,No,Diesel,2.2,299000 km,4.0,Tiptronic,Rear,04-May,Left wheel,Silver,0
+45815355,8154,1172,LEXUS,IS 350,2011,Sedan,Yes,Petrol,3.5,259066 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,12
+45785310,40769,-,TOYOTA,RAV 4,2015,Jeep,No,Petrol,2.5,60800 km,4.0,Tiptronic,4x4,04-May,Left wheel,Grey,8
+45730629,27946,528,HYUNDAI,Elantra,2014,Sedan,Yes,Diesel,1.6,102152 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45723475,19444,502,FORD,Fusion,2013,Sedan,No,Petrol,1.5 Turbo,100000 km,4.0,Automatic,Front,04-May,Left wheel,Black,8
+45810013,34635,1077,HONDA,Civic,2019,Sedan,Yes,Petrol,2,2927 km,4.0,Automatic,Front,04-May,Left wheel,Grey,4
+45815348,3293,1273,LEXUS,RX 350,2015,Jeep,Yes,Petrol,3.5,71939 km,6.0,Automatic,4x4,04-May,Left wheel,Black,12
+45815392,22894,738,CHEVROLET,Cruze,2017,Sedan,No,Petrol,1.4 Turbo,46800 km,4.0,Automatic,Front,04-May,Left wheel,Black,6
+45781924,15994,777,TOYOTA,Camry,2014,Sedan,No,Petrol,2.5,1440000 km,4.0,Automatic,Front,04-May,Left wheel,Silver,0
+45815375,11917,-,LEXUS,RX 300,2002,Jeep,Yes,Petrol,3.0 Turbo,201000 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,8
+45815361,14113,-,TOYOTA,Aqua,2013,Hatchback,No,Hybrid,1.5,100000 km,4.0,Variator,Front,04-May,Right-hand drive,White,6
+45810175,13172,1399,LEXUS,RX 450,2010,Jeep,Yes,Hybrid,3.5,186005 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,12
+45720276,15681,1055,MERCEDES-BENZ,E 350,2013,Sedan,Yes,Petrol,3.5 Turbo,140800 km,6.0,Automatic,4x4,04-May,Left wheel,Black,0
+45815348,3293,1273,LEXUS,RX 350,2015,Jeep,Yes,Petrol,3.5,71939 km,6.0,Automatic,4x4,04-May,Left wheel,Black,12
+45293586,32929,-,BMW,X5 X-Drive,2007,Jeep,Yes,Petrol,4.8,248000 km,8.0,Tiptronic,4x4,04-May,Left wheel,Black,0
+45815375,11917,-,LEXUS,RX 300,2002,Jeep,Yes,Petrol,3.0 Turbo,201000 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,8
+45813342,6586,645,LEXUS,CT 200h,2011,Hatchback,Yes,Hybrid,1.8,122302 km,4.0,Automatic,Front,04-May,Left wheel,Black,0
+44698379,18660,-,HYUNDAI,Sonata,2013,Sedan,Yes,Petrol,2.4,130000 km,4.0,Tiptronic,Front,04-May,Left wheel,Black,6
+45815368,6899,-,HONDA,Stream,2004,Minivan,No,Petrol,1.7,0 km,4.0,Automatic,Front,04-May,Right-hand drive,Silver,4
+45807577,72130,1079,LEXUS,NX 300,2018,Jeep,Yes,Petrol,2.0 Turbo,18918 km,4.0,Tiptronic,Front,04-May,Left wheel,Black,6
+45793937,6586,-,MERCEDES-BENZ,E 200,1999,Sedan,Yes,Petrol,2,318406 km,4.0,Manual,Rear,04-May,Left wheel,Blue,6
+45451626,17876,585,HYUNDAI,Elantra sport limited,2013,Sedan,Yes,Petrol,1.8,117920 km,4.0,Tiptronic,Front,04-May,Left wheel,Grey,12
+45815350,784,765,LEXUS,NX 200,2015,Jeep,Yes,Petrol,2,109336 km,4.0,Automatic,4x4,04-May,Left wheel,Grey,12
+45815368,6899,-,HONDA,Stream,2004,Minivan,No,Petrol,1.7,0 km,4.0,Automatic,Front,04-May,Right-hand drive,Silver,4
+45723475,19444,502,FORD,Fusion,2013,Sedan,No,Petrol,1.5 Turbo,100000 km,4.0,Automatic,Front,04-May,Left wheel,Black,8
+45815368,6899,-,HONDA,Stream,2004,Minivan,No,Petrol,1.7,0 km,4.0,Automatic,Front,04-May,Right-hand drive,Silver,4
+45815375,11917,-,LEXUS,RX 300,2002,Jeep,Yes,Petrol,3.0 Turbo,201000 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,8
+45720276,15681,1055,MERCEDES-BENZ,E 350,2013,Sedan,Yes,Petrol,3.5 Turbo,140800 km,6.0,Automatic,4x4,04-May,Left wheel,Black,0
+45815383,627,777,LEXUS,IS 250,2014,Sedan,Yes,Petrol,2.5,126021 km,6.0,Automatic,Rear,04-May,Left wheel,White,12
+45810199,24283,640,CHEVROLET,Malibu,2013,Sedan,Yes,Petrol,2,106048 km,4.0,Automatic,Front,04-May,Left wheel,Black,4
+45815382,706,1399,LEXUS,RX 350,2010,Jeep,Yes,Petrol,3.5,172659 km,6.0,Automatic,4x4,04-May,Left wheel,White,12
+45730150,25591,530,HYUNDAI,Elantra,2013,Sedan,Yes,Petrol,1.6,48088 km,4.0,Automatic,Front,04-May,Left wheel,Grey,4
+45786465,27598,-,VOLKSWAGEN,CC,2013,Sedan,Yes,Petrol,3.6,101000 km,8.0,Automatic,Front,04-May,Left wheel,Grey,8
+45803754,30351,639,HYUNDAI,Tucson,2014,Jeep,Yes,Diesel,2,134750 km,4.0,Automatic,Front,04-May,Left wheel,Grey,4
+45792346,8154,1236,HONDA,FIT,2011,Sedan,No,Petrol,1.3,185000 km,4.0,Automatic,Front,04-May,Right-hand drive,Black,2
+45815390,784,518,LEXUS,ES 350,2016,Sedan,Yes,Hybrid,2.5,129989 km,4.0,Automatic,Front,04-May,Left wheel,Grey,12
+45803254,10349,639,HYUNDAI,Sonata,2014,Sedan,Yes,LPG,2,571919 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45786759,70562,-,BMW,X5 3.5,2014,Jeep,Yes,Petrol,3.0 Turbo,196000 km,6.0,Tiptronic,4x4,04-May,Left wheel,Black,12
+45683846,12544,-,FORD,Transit,1995,Goods wagon,No,Diesel,2.5 Turbo,207888 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45815230,470,2070,TOYOTA,4Runner,2018,Jeep,Yes,Petrol,4,58971 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,12
+45815390,784,518,LEXUS,ES 350,2016,Sedan,Yes,Hybrid,2.5,129989 km,4.0,Automatic,Front,04-May,Left wheel,Grey,12
+45815363,8781,-,TOYOTA,Ist,2002,Hatchback,No,Petrol,1.5,117000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Red,4
+45779422,23521,777,TOYOTA,Camry,2014,Sedan,Yes,Petrol,2.5,74000 km,4.0,Automatic,Front,04-May,Left wheel,Red,8
+45815392,22894,738,CHEVROLET,Cruze,2017,Sedan,No,Petrol,1.4 Turbo,46800 km,4.0,Automatic,Front,04-May,Left wheel,Black,6
+45723475,19444,502,FORD,Fusion,2013,Sedan,No,Petrol,1.5 Turbo,100000 km,4.0,Automatic,Front,04-May,Left wheel,Black,8
+45815373,31361,-,INFINITI,EX37,2012,Hatchback,Yes,Petrol,3.3,52000 km,6.0,Automatic,4x4,04-May,Left wheel,Black,2
+45778517,17249,-,TOYOTA,Aqua,2013,Hatchback,No,Hybrid,1.5,50000 km,4.0,Variator,Front,04-May,Right-hand drive,Grey,6
+45815398,23207,900,HYUNDAI,Sonata SPORT,2015,Sedan,Yes,Petrol,2.4,67840 km,4.0,Tiptronic,Front,04-May,Left wheel,Black,8
+45798110,12585,1047,HYUNDAI,Elantra,2007,Sedan,Yes,Petrol,1.6,126184 km,4.0,Automatic,Front,04-May,Left wheel,Silver,4
+36559154,19726,-,MERCEDES-BENZ,Sprinter 411,2002,Goods wagon,No,Diesel,2.2 Turbo,280000 km,4.0,Manual,Rear,02-Mar,Left wheel,White,2
+45815359,47,1493,LEXUS,RX 350,2016,Jeep,Yes,Petrol,3.5,65981 km,6.0,Automatic,Front,04-May,Left wheel,Black,12
+45810298,21699,642,CHEVROLET,Malibu,2012,Sedan,Yes,Petrol,2,65006 km,4.0,Automatic,Front,04-May,Left wheel,Silver,4
+45815386,627,1363,LEXUS,GX 460,2012,Jeep,Yes,Petrol,4.6,150909 km,8.0,Automatic,4x4,04-May,Left wheel,Black,12
+45815361,14113,-,TOYOTA,Aqua,2013,Hatchback,No,Hybrid,1.5,100000 km,4.0,Variator,Front,04-May,Right-hand drive,White,6
+45720276,15681,1055,MERCEDES-BENZ,E 350,2013,Sedan,Yes,Petrol,3.5 Turbo,140800 km,6.0,Automatic,4x4,04-May,Left wheel,Black,0
+45782452,16935,-,TOYOTA,Prius C,2012,Hatchback,No,Hybrid,1.5,91400 km,4.0,Variator,Front,04-May,Left wheel,Silver,12
+45815372,7840,-,MERCEDES-BENZ,E 200,1998,Sedan,No,CNG,2,180003 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+35464629,7840,1111,HONDA,FIT,2012,Hatchback,No,Petrol,1.3,108000 km,4.0,Automatic,Front,04-May,Right-hand drive,Blue,6
+45815376,20385,-,NISSAN,Murano,2005,Jeep,Yes,CNG,3.5,155200 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,8
+45723475,19444,502,FORD,Fusion,2013,Sedan,No,Petrol,1.5 Turbo,100000 km,4.0,Automatic,Front,04-May,Left wheel,Black,8
+45792406,16151,638,KIA,Optima,2014,Sedan,Yes,Petrol,2,38878 km,4.0,Automatic,Front,04-May,Left wheel,Silver,4
+45815350,784,765,LEXUS,NX 200,2015,Jeep,Yes,Petrol,2,109336 km,4.0,Automatic,4x4,04-May,Left wheel,Grey,12
+45815365,7213,-,MAZDA,Demio evropuli,2003,Hatchback,No,CNG,1.4,185000 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45815372,7840,-,MERCEDES-BENZ,E 200,1998,Sedan,No,CNG,2,180003 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45432915,6899,-,HONDA,Cr-v,1998,Jeep,No,Petrol,2,282099 km,4.0,Automatic,Front,04-May,Left wheel,Black,0
+45813453,11604,-,TOYOTA,Prius,2006,Sedan,No,Hybrid,1.5,331139 km,4.0,Automatic,Front,04-May,Left wheel,Grey,4
+45815231,3920,779,TOYOTA,Camry,2013,Sedan,Yes,Petrol,2.5,308694 km,4.0,Automatic,Front,04-May,Left wheel,Grey,12
+45806488,2979,640,MITSUBISHI,Outlander,2013,Jeep,Yes,Petrol,2,103112 km,4.0,Automatic,Front,04-May,Left wheel,Silver,12
+45808746,1000,-,FIAT,Panda,1995,Sedan,No,Petrol,1,1300 km,4.0,Manual,Front,02-Mar,Left wheel,Red,0
+45815363,8781,-,TOYOTA,Ist,2002,Hatchback,No,Petrol,1.5,117000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Red,4
+45808456,8938,642,FORD,C-MAX,2012,Hatchback,No,Hybrid,2,144000 km,4.0,Automatic,Front,04-May,Left wheel,Grey,6
+45786759,70562,-,BMW,X5 3.5,2014,Jeep,Yes,Petrol,3.0 Turbo,196000 km,6.0,Tiptronic,4x4,04-May,Left wheel,Black,12
+42444388,32929,-,CHEVROLET,Equinox,2016,Jeep,No,Petrol,2.4,57600 km,4.0,Tiptronic,Front,04-May,Left wheel,Red,12
+45432915,6899,-,HONDA,Cr-v,1998,Jeep,No,Petrol,2,282099 km,4.0,Automatic,Front,04-May,Left wheel,Black,0
+45815363,8781,-,TOYOTA,Ist,2002,Hatchback,No,Petrol,1.5,117000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Red,4
+45803021,96071,1178,HYUNDAI,Santa FE,2018,Jeep,Yes,Diesel,2.2,5964 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45727081,24327,640,SSANGYONG,Korando,2013,Jeep,Yes,Diesel,2,98895 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45801109,2437,-,VAZ,2106,1974,Sedan,No,Petrol,0.6,5200 km,1.0,Manual,Rear,02-Mar,Left wheel,White,10
+45815397,282,645,TOYOTA,Prius,2011,Hatchback,Yes,Hybrid,1.8,230939 km,4.0,Automatic,Front,04-May,Left wheel,Blue,12
+45781870,12544,586,HYUNDAI,Elantra SE,2012,Sedan,No,Petrol,1.8,158000 km,4.0,Tiptronic,Front,04-May,Left wheel,Grey,10
+45816384,49237,730,HYUNDAI,Tucson,2016,Jeep,Yes,Petrol,1.6,27000 km,4.0,Tiptronic,4x4,04-May,Left wheel,White,12
+45785935,18503,-,FORD,C-MAX SEL,2012,Hatchback,Yes,Hybrid,2,243200 km,4.0,Automatic,Front,04-May,Left wheel,Silver,12
+45815355,8154,1172,LEXUS,IS 350,2011,Sedan,Yes,Petrol,3.5,259066 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,12
+45815379,3763,891,LEXUS,IS 200,2016,Sedan,Yes,Petrol,2,58328 km,4.0,Automatic,Rear,04-May,Left wheel,White,12
+45283485,131716,1017,MERCEDES-BENZ,GLC 300 GLC coupe,2017,Jeep,Yes,Petrol,2.0 Turbo,28226 km,8.0,Tiptronic,4x4,04-May,Left wheel,White,12
+45812670,4704,738,CHEVROLET,Cruze,2017,Sedan,Yes,Petrol,1.4,150453 km,4.0,Automatic,Front,04-May,Left wheel,White,12
+45803045,40769,971,HYUNDAI,Santa FE,2016,Jeep,Yes,Diesel,2.2,23216 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+42412373,15367,781,CHEVROLET,Trax,2018,Jeep,Yes,Petrol,1.4,1405 km,4.0,Automatic,4x4,04-May,Left wheel,Black,8
+45683846,12544,-,FORD,Transit,1995,Goods wagon,No,Diesel,2.5 Turbo,207888 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45815376,20385,-,NISSAN,Murano,2005,Jeep,Yes,CNG,3.5,155200 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,8
+45815365,7213,-,MAZDA,Demio evropuli,2003,Hatchback,No,CNG,1.4,185000 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45815368,6899,-,HONDA,Stream,2004,Minivan,No,Petrol,1.7,0 km,4.0,Automatic,Front,04-May,Right-hand drive,Silver,4
+45788857,21953,-,TOYOTA,Prius,2015,Sedan,No,Hybrid,1.8,67200 km,4.0,Automatic,Front,04-May,Left wheel,Black,8
+45813637,17876,1292,LAND ROVER,Range Rover,2016,Jeep,Yes,Diesel,3,84110 km,6.0,Automatic,4x4,04-May,Left wheel,Black,12
+45815365,7213,-,MAZDA,Demio evropuli,2003,Hatchback,No,CNG,1.4,185000 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45720276,15681,1055,MERCEDES-BENZ,E 350,2013,Sedan,Yes,Petrol,3.5 Turbo,140800 km,6.0,Automatic,4x4,04-May,Left wheel,Black,0
+45815372,7840,-,MERCEDES-BENZ,E 200,1998,Sedan,No,CNG,2,180003 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45811265,392,1091,TOYOTA,RAV 4,2016,Jeep,Yes,Petrol,2.5,125675 km,4.0,Automatic,4x4,04-May,Left wheel,Red,12
+45815360,470,1399,LEXUS,RX 350,2010,Jeep,Yes,Petrol,3.5,138070 km,6.0,Automatic,4x4,04-May,Left wheel,Black,12
+45642649,392,1017,MERCEDES-BENZ,A 140,2017,Jeep,Yes,Petrol,2,38918 km,4.0,Automatic,4x4,04-May,Left wheel,White,12
+45786759,70562,-,BMW,X5 3.5,2014,Jeep,Yes,Petrol,3.0 Turbo,196000 km,6.0,Tiptronic,4x4,04-May,Left wheel,Black,12
+45810041,63152,784,HONDA,Civic,2017,Sedan,Yes,Petrol,1.5,7176 km,4.0,Automatic,Front,04-May,Left wheel,Blue,4
+45815359,47,1493,LEXUS,RX 350,2016,Jeep,Yes,Petrol,3.5,65981 km,6.0,Automatic,Front,04-May,Left wheel,Black,12
+45815366,23521,-,FORD,Transit,1996,Microbus,No,Diesel,2.5,123000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45815372,7840,-,MERCEDES-BENZ,E 200,1998,Sedan,No,CNG,2,180003 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45810299,25716,1079,PORSCHE,Cayman,2018,Jeep,Yes,Petrol,2,1166 km,4.0,Automatic,Rear,04-May,Left wheel,White,12
+45815366,23521,-,FORD,Transit,1996,Microbus,No,Diesel,2.5,123000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45801466,11290,583,HYUNDAI,Accent,2011,Sedan,Yes,Petrol,1.6,42211 km,4.0,Automatic,Front,04-May,Left wheel,Black,4
+45815350,784,765,LEXUS,NX 200,2015,Jeep,Yes,Petrol,2,109336 km,4.0,Automatic,4x4,04-May,Left wheel,Grey,12
+45809986,61471,784,HONDA,Civic,2017,Hatchback,Yes,Petrol,1.5,41018 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45779122,13172,-,NISSAN,X-Trail,2004,Jeep,Yes,CNG,2,190000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Silver,4
+45813938,470,1273,MERCEDES-BENZ,ML 350,2015,Jeep,Yes,Petrol,3.5,82819 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,12
+45815376,20385,-,NISSAN,Murano,2005,Jeep,Yes,CNG,3.5,155200 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,8
+45730143,25591,528,HYUNDAI,Elantra,2014,Sedan,Yes,Petrol,1.6,140000 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45815229,3058,784,TOYOTA,Yaris,2017,Sedan,Yes,Petrol,1.5,102322 km,4.0,Automatic,Front,04-May,Left wheel,White,12
+45416515,35438,-,BMW,X6,2009,Jeep,Yes,Petrol,4.4 Turbo,960000 km,8.0,Tiptronic,4x4,04-May,Left wheel,Silver,12
+45815237,5959,781,TOYOTA,RAV 4,2012,Jeep,No,Petrol,2.5,159901 km,4.0,Automatic,Front,04-May,Left wheel,Brown,12
+45733708,49751,1017,HYUNDAI,Sonata,2017,Sedan,Yes,Petrol,2,43178 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45814307,23521,1091,TOYOTA,Camry,2016,Sedan,No,Petrol,2.5,123000 km,4.0,Automatic,Front,04-May,Left wheel,Black,12
+45815352,549,1172,LEXUS,RX 350,2011,Jeep,Yes,Petrol,3.5,181189 km,6.0,Automatic,4x4,04-May,Left wheel,White,12
+45815368,6899,-,HONDA,Stream,2004,Minivan,No,Petrol,1.7,0 km,4.0,Automatic,Front,04-May,Right-hand drive,Silver,4
+45815361,14113,-,TOYOTA,Aqua,2013,Hatchback,No,Hybrid,1.5,100000 km,4.0,Variator,Front,04-May,Right-hand drive,White,6
+45815359,47,1493,LEXUS,RX 350,2016,Jeep,Yes,Petrol,3.5,65981 km,6.0,Automatic,Front,04-May,Left wheel,Black,12
+45731418,34108,777,HYUNDAI,H1,2014,Minivan,Yes,Diesel,2.5,97010 km,4.0,Automatic,Front,04-May,Left wheel,Grey,4
+45815373,31361,-,INFINITI,EX37,2012,Hatchback,Yes,Petrol,3.3,52000 km,6.0,Automatic,4x4,04-May,Left wheel,Black,2
+45766567,1568,-,NISSAN,Tiida,2009,Hatchback,No,Petrol,1.5,95000 km,4.0,Automatic,Front,04-May,Right-hand drive,Silver,4
+45815348,3293,1273,LEXUS,RX 350,2015,Jeep,Yes,Petrol,3.5,71939 km,6.0,Automatic,4x4,04-May,Left wheel,Black,12
+45777718,30,-,TOYOTA,Prius,2007,Hatchback,No,LPG,1.5,198000 km,4.0,Tiptronic,Front,04-May,Left wheel,White,4
+45695043,21953,-,FORD,Escape,2008,Jeep,Yes,Hybrid,2.5,93000 km,4.0,Automatic,4x4,04-May,Left wheel,Silver,10
+45781980,10036,843,TOYOTA,Prius,2008,Sedan,No,Hybrid,1.5,180000 km,4.0,Automatic,Front,04-May,Left wheel,Black,0
+43642888,26343,934,TOYOTA,Camry SE,2015,Sedan,Yes,Petrol,2.5,47128 km,4.0,Automatic,Front,04-May,Left wheel,Black,8
+45810144,11099,966,CHEVROLET,Lacetti,2009,Sedan,Yes,Diesel,2,158267 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45808452,1333,761,TOYOTA,Corolla,2010,Sedan,Yes,Petrol,1.8,116992 km,4.0,Automatic,Front,04-May,Left wheel,Silver,12
+45815231,3920,779,TOYOTA,Camry,2013,Sedan,Yes,Petrol,2.5,308694 km,4.0,Automatic,Front,04-May,Left wheel,Grey,12
+45733704,49751,1079,HYUNDAI,Sonata,2018,Sedan,Yes,Petrol,2,77130 km,4.0,Automatic,Front,04-May,Left wheel,Blue,4
+45793362,12544,-,TOYOTA,Prius,2008,Sedan,No,Petrol,1.5,200000 km,4.0,Automatic,Front,04-May,Left wheel,Silver,6
+45815365,7213,-,MAZDA,Demio evropuli,2003,Hatchback,No,CNG,1.4,185000 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45732040,53154,1017,HYUNDAI,Santa FE,2017,Jeep,Yes,Diesel,2,105751 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45802910,44711,891,HYUNDAI,Santa FE,2016,Jeep,Yes,Diesel,2,146492 km,4.0,Automatic,Front,04-May,Left wheel,Black,4
+45810723,10349,-,NISSAN,X-Trail,2004,Jeep,No,Petrol,2,156000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Black,8
+45810349,30734,1578,BMW,650,2015,Coupe,Yes,Petrol,4.4,92213 km,8.0,Automatic,Rear,02-Mar,Left wheel,White,12
+45815378,34497,-,NISSAN,Quest,2013,Minivan,Yes,CNG,3.5,45000 km,6.0,Automatic,Front,>5,Left wheel,White,12
+45691966,24775,1750,LEXUS,RX 400 RESTAILING,2008,Jeep,Yes,Hybrid,3.3,235200 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,12
+45809892,14856,639,CHEVROLET,Cruze,2014,Sedan,Yes,Diesel,2,123850 km,4.0,Automatic,Front,04-May,Left wheel,Blue,4
+45731490,18669,862,HYUNDAI,H1,2011,Minivan,Yes,Diesel,2.5,65564 km,4.0,Automatic,Front,04-May,Left wheel,Silver,4
+45808405,3293,1017,HYUNDAI,Elantra,2017,Sedan,Yes,Petrol,2,137997 km,4.0,Automatic,Front,04-May,Left wheel,Blue,12
+45813914,2038,1018,MERCEDES-BENZ,C 300,2011,Sedan,Yes,Petrol,3,304082 km,6.0,Automatic,Rear,04-May,Left wheel,White,12
+45815220,16621,1017,MERCEDES-BENZ,E 300,2017,Sedan,Yes,Petrol,2,70880 km,4.0,Automatic,Rear,04-May,Left wheel,Silver,12
+45812725,2979,1203,DODGE,Ramcharger,2011,Sedan,Yes,Petrol,3.6,252253 km,6.0,Automatic,Rear,04-May,Left wheel,Black,12
+45815361,14113,-,TOYOTA,Aqua,2013,Hatchback,No,Hybrid,1.5,100000 km,4.0,Variator,Front,04-May,Right-hand drive,White,6
+45815218,5175,1211,MERCEDES-BENZ,C 300,2010,Sedan,Yes,Petrol,3,108517 km,6.0,Automatic,4x4,04-May,Left wheel,White,12
+45732847,8467,639,HYUNDAI,Sonata,2014,Sedan,Yes,LPG,2,679836 km,4.0,Automatic,Front,04-May,Left wheel,Orange,4
+45760737,10192,456,LEXUS,ES 300,2015,Sedan,Yes,Hybrid,2.5,98032 km,4.0,Automatic,Front,04-May,Left wheel,Black,12
+45732761,16308,640,HYUNDAI,Sonata,2013,Sedan,Yes,Petrol,2,194210 km,4.0,Automatic,Front,04-May,Left wheel,Black,4
+45815378,34497,-,NISSAN,Quest,2013,Minivan,Yes,CNG,3.5,45000 km,6.0,Automatic,Front,>5,Left wheel,White,12
+45568760,6899,874,VOLKSWAGEN,UP,2013,Hatchback,No,Petrol,1,7914 km,4.0,Tiptronic,Front,02-Mar,Right-hand drive,Red,8
+45815350,784,765,LEXUS,NX 200,2015,Jeep,Yes,Petrol,2,109336 km,4.0,Automatic,4x4,04-May,Left wheel,Grey,12
+45815379,3763,891,LEXUS,IS 200,2016,Sedan,Yes,Petrol,2,58328 km,4.0,Automatic,Rear,04-May,Left wheel,White,12
+45779842,21326,-,TOYOTA,Prius,2013,Sedan,No,Hybrid,1.8,136600 km,4.0,Automatic,Front,04-May,Left wheel,White,8
+45801684,19121,531,HYUNDAI,Elantra,2012,Sedan,Yes,Petrol,1.6,121362 km,4.0,Automatic,Front,04-May,Left wheel,Black,4
+45815351,549,1399,LEXUS,RX 350,2010,Jeep,Yes,Petrol,3.5,138211 km,6.0,Automatic,4x4,04-May,Left wheel,Black,12
+45732386,36065,639,HYUNDAI,Santa FE,2014,Jeep,Yes,Diesel,2,69191 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45815393,392,1273,TOYOTA,Tacoma,2009,Pickup,Yes,Petrol,2.7,335291 km,4.0,Automatic,Rear,04-May,Left wheel,White,12
+41770767,11917,-,NISSAN,Murano,2004,Jeep,Yes,CNG,3.5,233600 km,6.0,Variator,4x4,04-May,Left wheel,Silver,6
+44698379,18660,-,HYUNDAI,Sonata,2013,Sedan,Yes,Petrol,2.4,130000 km,4.0,Tiptronic,Front,04-May,Left wheel,Black,6
+45765403,470,645,LEXUS,CT 200h,2011,Hatchback,Yes,Hybrid,1.8,32974 km,4.0,Automatic,Front,04-May,Left wheel,Silver,0
+45815378,34497,-,NISSAN,Quest,2013,Minivan,Yes,CNG,3.5,45000 km,6.0,Automatic,Front,>5,Left wheel,White,12
+45729808,27356,528,HYUNDAI,Elantra,2014,Sedan,Yes,Diesel,1.6,90000 km,4.0,Automatic,Front,04-May,Left wheel,Black,4
+45732784,14279,891,HYUNDAI,Sonata,2016,Sedan,Yes,LPG,2,37898 km,4.0,Automatic,Front,04-May,Left wheel,Silver,4
+45727061,25512,639,SSANGYONG,Korando,2014,Jeep,Yes,Diesel,2,134368 km,4.0,Automatic,Front,04-May,Left wheel,Black,4
+45815345,10036,474,FIAT,500,2013,Sedan,Yes,Petrol,1.4,95000 km,4.0,Tiptronic,Front,04-May,Left wheel,Red,8
+45815363,8781,-,TOYOTA,Ist,2002,Hatchback,No,Petrol,1.5,117000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Red,4
+45809937,15577,639,CHEVROLET,Cruze,2014,Sedan,Yes,Diesel,2,77192 km,4.0,Automatic,Front,04-May,Left wheel,Silver,4
+45803425,23433,891,HYUNDAI,Sonata,2016,Sedan,Yes,LPG,2,88900 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45815241,3763,1053,MERCEDES-BENZ,ML 350,2014,Jeep,Yes,Petrol,3.5,94362 km,6.0,Automatic,Rear,04-May,Left wheel,White,12
+45801983,18503,730,HYUNDAI,Elantra,2016,Sedan,Yes,LPG,1.6,30312 km,4.0,Automatic,Front,04-May,Left wheel,Grey,4
+45809752,15530,502,TOYOTA,Aqua,2013,Hatchback,Yes,Petrol,1.5,86262 km,4.0,Automatic,Front,04-May,Left wheel,Black,4
+45815399,251,345,TOYOTA,Prius,2016,Hatchback,Yes,Hybrid,1.5,296104 km,4.0,Automatic,Front,04-May,Left wheel,Black,12
+45748937,10349,1266,TOYOTA,Aqua,2014,Hatchback,No,Hybrid,1.5,134800 km,4.0,Variator,Front,04-May,Right-hand drive,Silver,2
+45815355,8154,1172,LEXUS,IS 350,2011,Sedan,Yes,Petrol,3.5,259066 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,12
+45815405,3136,781,TOYOTA,Camry,2012,Sedan,Yes,Hybrid,2.5,268683 km,4.0,Automatic,Front,04-May,Left wheel,Blue,12
+45809824,40889,784,HONDA,Civic,2017,Hatchback,Yes,Petrol,1.5,1461 km,4.0,Automatic,Front,04-May,Left wheel,Silver,4
+45815232,3293,978,TOYOTA,Corolla,2019,Sedan,Yes,Petrol,1.8,54307 km,4.0,Automatic,Front,04-May,Left wheel,Black,12
+45815994,4077,751,HYUNDAI,Sonata,2013,Sedan,Yes,Petrol,2.4,111930 km,4.0,Automatic,Front,04-May,Left wheel,Silver,12
+45283485,131716,1017,MERCEDES-BENZ,GLC 300 GLC coupe,2017,Jeep,Yes,Petrol,2.0 Turbo,28226 km,8.0,Tiptronic,4x4,04-May,Left wheel,White,12
+45786465,27598,-,VOLKSWAGEN,CC,2013,Sedan,Yes,Petrol,3.6,101000 km,8.0,Automatic,Front,04-May,Left wheel,Grey,8
+45769095,3763,832,TOYOTA,Tacoma,2014,Jeep,Yes,Petrol,2.7,64994 km,4.0,Automatic,Rear,04-May,Left wheel,Grey,12
+45769967,314,2410,MERCEDES-BENZ,E 350,2010,Sedan,Yes,Petrol,6.2,274771 km,8.0,Automatic,Rear,04-May,Left wheel,White,12
+45815361,14113,-,TOYOTA,Aqua,2013,Hatchback,No,Hybrid,1.5,100000 km,4.0,Variator,Front,04-May,Right-hand drive,White,6
+45815373,31361,-,INFINITI,EX37,2012,Hatchback,Yes,Petrol,3.3,52000 km,6.0,Automatic,4x4,04-May,Left wheel,Black,2
+45723475,19444,502,FORD,Fusion,2013,Sedan,No,Petrol,1.5 Turbo,100000 km,4.0,Automatic,Front,04-May,Left wheel,Black,8
+45771901,4391,584,TOYOTA,Corolla,2014,Sedan,Yes,Petrol,1.8,169141 km,4.0,Automatic,Front,04-May,Left wheel,Silver,12
+45642769,470,1493,LEXUS,RX 350,2016,Jeep,Yes,Petrol,3.5,118133 km,6.0,Automatic,4x4,04-May,Left wheel,White,12
+45642840,8311,502,HONDA,Civic,2013,Sedan,Yes,Hybrid,1.5,144872 km,4.0,Automatic,Front,04-May,Left wheel,White,0
+45808499,862,530,MINI,Cooper S Cabrio,2013,Hatchback,Yes,Petrol,1.6,0 km,4.0,Automatic,Front,04-May,Left wheel,Black,12
+45815360,470,1399,LEXUS,RX 350,2010,Jeep,Yes,Petrol,3.5,138070 km,6.0,Automatic,4x4,04-May,Left wheel,Black,12
+45815373,31361,-,INFINITI,EX37,2012,Hatchback,Yes,Petrol,3.3,52000 km,6.0,Automatic,4x4,04-May,Left wheel,Black,2
+45809801,30891,697,HONDA,Civic,2015,Sedan,Yes,Petrol,1.8,100658 km,4.0,Automatic,Front,04-May,Left wheel,Silver,4
+45815382,706,1399,LEXUS,RX 350,2010,Jeep,Yes,Petrol,3.5,172659 km,6.0,Automatic,4x4,04-May,Left wheel,White,12
+45808625,3136,1694,NISSAN,Frontier,2016,Sedan,Yes,Petrol,4,105427 km,6.0,Automatic,Front,04-May,Left wheel,Brown,12
+45769143,188,1185,FORD,Escape,2009,Jeep,Yes,Hybrid,2.5,196682 km,4.0,Automatic,Front,04-May,Left wheel,Black,0
+45790136,6899,-,BMW,X5,2000,Jeep,Yes,CNG,4.4,200000 km,8.0,Automatic,4x4,04-May,Left wheel,Silver,6
+45815365,7213,-,MAZDA,Demio evropuli,2003,Hatchback,No,CNG,1.4,185000 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45815383,627,777,LEXUS,IS 250,2014,Sedan,Yes,Petrol,2.5,126021 km,6.0,Automatic,Rear,04-May,Left wheel,White,12
+45810467,15125,642,CHEVROLET,Orlando,2012,Jeep,Yes,Diesel,2,201892 km,4.0,Automatic,Front,04-May,Left wheel,Grey,4
+45809914,15530,502,TOYOTA,Aqua,2013,Hatchback,Yes,Petrol,1.5,123700 km,4.0,Automatic,Front,04-May,Left wheel,Black,4
+45815376,20385,-,NISSAN,Murano,2005,Jeep,Yes,CNG,3.5,155200 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,8
+45779727,32929,-,TOYOTA,Avalon,2013,Sedan,Yes,Hybrid,2.5,125000 km,4.0,Tiptronic,Front,04-May,Left wheel,White,9
+45810071,35617,1249,CHEVROLET,Impala,2017,Sedan,Yes,Petrol,2.5,56486 km,4.0,Automatic,Front,04-May,Left wheel,Golden,4
+45492257,34497,924,VOLKSWAGEN,Passat,2017,Sedan,Yes,Petrol,1.8 Turbo,49800 km,4.0,Automatic,Front,04-May,Left wheel,Grey,12
+45815389,1411,1172,LEXUS,RX 350,2011,Jeep,Yes,Petrol,3.5,124003 km,6.0,Automatic,4x4,04-May,Left wheel,Red,12
+45810300,862,1080,PORSCHE,Cayenne,2014,Jeep,Yes,Petrol,3.6,56886 km,6.0,Automatic,4x4,04-May,Left wheel,Black,12
+45730768,18817,730,HYUNDAI,Elantra,2016,Sedan,Yes,Petrol,1.6,32595 km,4.0,Automatic,Front,04-May,Left wheel,Silver,4
+45792240,14113,641,KIA,Optima,2012,Sedan,Yes,Petrol,2,55521 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45759404,23521,-,TOYOTA,Prius,2014,Sedan,Yes,Petrol,1.8,150000 km,4.0,Automatic,Front,04-May,Left wheel,White,8
+45815352,549,1172,LEXUS,RX 350,2011,Jeep,Yes,Petrol,3.5,181189 km,6.0,Automatic,4x4,04-May,Left wheel,White,12
+45815407,5018,779,TOYOTA,Camry,2013,Sedan,Yes,Hybrid,2.5,124184 km,4.0,Automatic,Front,04-May,Left wheel,Silver,12
+45803302,14834,707,HYUNDAI,Sonata,2011,Sedan,Yes,Petrol,2,190000 km,4.0,Automatic,Front,04-May,Left wheel,Grey,4
+45788589,31361,-,FORD,Mustang,2014,Coupe,Yes,Petrol,3.7,128000 km,6.0,Tiptronic,Rear,02-Mar,Left wheel,Silver,6
+45811448,15681,-,CHEVROLET,Cruze,2012,Sedan,No,Petrol,1.4 Turbo,140000 km,4.0,Manual,Front,04-May,Left wheel,Carnelian red,8
+45815564,9408,-,MERCEDES-BENZ,E 240,2000,Sedan,No,Petrol,2.4,252000 km,6.0,Manual,Rear,04-May,Left wheel,Black,4
+45812555,26343,810,VOLKSWAGEN,Passat,2016,Sedan,Yes,Petrol,1.8 Turbo,87000 km,4.0,Tiptronic,Front,04-May,Left wheel,White,12
+45769895,549,1234,MAZDA,CX-9,2011,Sedan,Yes,Petrol,3.7,134157 km,6.0,Automatic,4x4,04-May,Left wheel,Black,12
+45813956,3450,1399,LEXUS,RX 350,2010,Jeep,Yes,Petrol,3.5,136542 km,6.0,Automatic,Front,04-May,Left wheel,Blue,0
+45527999,15524,1195,FORD,Transit,2008,Microbus,No,Diesel,2.2 Turbo,107000 km,4.0,Manual,Front,04-May,Left wheel,Yellow,4
+45809751,9832,707,CHEVROLET,Cruze,2011,Sedan,Yes,Diesel,2,169875 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45815368,6899,-,HONDA,Stream,2004,Minivan,No,Petrol,1.7,0 km,4.0,Automatic,Front,04-May,Right-hand drive,Silver,4
+45786465,27598,-,VOLKSWAGEN,CC,2013,Sedan,Yes,Petrol,3.6,101000 km,8.0,Automatic,Front,04-May,Left wheel,Grey,8
+45809632,56509,1079,HONDA,Civic,2018,Sedan,Yes,Petrol,2,17741 km,4.0,Automatic,Front,04-May,Left wheel,Black,4
+45815351,549,1399,LEXUS,RX 350,2010,Jeep,Yes,Petrol,3.5,138211 km,6.0,Automatic,4x4,04-May,Left wheel,Black,12
+45815383,627,777,LEXUS,IS 250,2014,Sedan,Yes,Petrol,2.5,126021 km,6.0,Automatic,Rear,04-May,Left wheel,White,12
+45041479,47042,-,MERCEDES-BENZ,S 550,2007,Sedan,Yes,Petrol,5.5,185000 km,8.0,Tiptronic,4x4,04-May,Left wheel,Black,8
+45720276,15681,1055,MERCEDES-BENZ,E 350,2013,Sedan,Yes,Petrol,3.5 Turbo,140800 km,6.0,Automatic,4x4,04-May,Left wheel,Black,0
+45815365,7213,-,MAZDA,Demio evropuli,2003,Hatchback,No,CNG,1.4,185000 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45815366,23521,-,FORD,Transit,1996,Microbus,No,Diesel,2.5,123000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45793381,23521,1195,MERCEDES-BENZ,C 220,2008,Universal,No,Diesel,2.2 Turbo,177000 km,4.0,Tiptronic,Rear,04-May,Left wheel,White,12
+45815240,282,1058,MERCEDES-BENZ,GLK 350,2012,Jeep,Yes,Petrol,3.5,55290 km,6.0,Automatic,Rear,04-May,Left wheel,Black,12
+45815359,47,1493,LEXUS,RX 350,2016,Jeep,Yes,Petrol,3.5,65981 km,6.0,Automatic,Front,04-May,Left wheel,Black,12
+45808453,16308,1079,KIA,Avella,2018,Sedan,Yes,Petrol,2,56288 km,4.0,Automatic,Rear,04-May,Left wheel,Silver,12
+44782457,20385,-,TOYOTA,Camry,2012,Sedan,No,Hybrid,2.5,320000 km,4.0,Variator,Front,04-May,Left wheel,White,6
+45808501,392,640,FORD,Escape,2013,Jeep,Yes,Petrol,2,69813 km,4.0,Automatic,Front,04-May,Left wheel,Green,12
+45114773,10349,1855,NISSAN,Serena,2011,Minivan,No,Petrol,2,105000 km,4.0,Variator,Front,04-May,Right-hand drive,Silver,2
+45804525,22063,836,HYUNDAI,Tucson,2010,Jeep,Yes,Diesel,2,142264 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45815395,4234,353,TOYOTA,Prius,2015,Hatchback,Yes,Hybrid,1.8,123778 km,4.0,Automatic,Front,04-May,Left wheel,Grey,12
+45808592,1568,831,CHEVROLET,Equinox,2011,Jeep,Yes,Petrol,2.4,80000 km,4.0,Automatic,Front,04-May,Left wheel,White,12
+45815360,470,1399,LEXUS,RX 350,2010,Jeep,Yes,Petrol,3.5,138070 km,6.0,Automatic,4x4,04-May,Left wheel,Black,12
+45815360,470,1399,LEXUS,RX 350,2010,Jeep,Yes,Petrol,3.5,138070 km,6.0,Automatic,4x4,04-May,Left wheel,Black,12
+45815366,23521,-,FORD,Transit,1996,Microbus,No,Diesel,2.5,123000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45815359,47,1493,LEXUS,RX 350,2016,Jeep,Yes,Petrol,3.5,65981 km,6.0,Automatic,Front,04-May,Left wheel,Black,12
+45813025,27911,-,CHEVROLET,Volt,2015,Hatchback,No,Plug-in Hybrid,1.4,65000 km,4.0,Automatic,Front,04-May,Left wheel,White,12
+45654826,188,308,TOYOTA,Prius,2014,Hatchback,Yes,Hybrid,1.8,140414 km,4.0,Automatic,Front,04-May,Left wheel,White,12
+45802935,41221,891,HYUNDAI,Santa FE,2016,Jeep,Yes,Diesel,2,163401 km,4.0,Automatic,Front,04-May,Left wheel,Blue,4
+45814846,314,862,TOYOTA,Camry,2011,Sedan,Yes,Petrol,2.5,211810 km,4.0,Automatic,Front,04-May,Left wheel,Red,12
+45815361,14113,-,TOYOTA,Aqua,2013,Hatchback,No,Hybrid,1.5,100000 km,4.0,Variator,Front,04-May,Right-hand drive,White,6
+44922270,16935,382,HYUNDAI,Sonata Limited,2014,Sedan,Yes,Hybrid,2.4,73825 km,4.0,Automatic,Front,04-May,Left wheel,Black,8
+45730771,11604,583,HYUNDAI,Elantra,2011,Sedan,Yes,Petrol,1.6,51211 km,4.0,Automatic,Front,04-May,Left wheel,Black,4
+45815365,7213,-,MAZDA,Demio evropuli,2003,Hatchback,No,CNG,1.4,185000 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45748995,16308,-,BMW,X5,2004,Jeep,Yes,CNG,3,16000 km,6.0,Tiptronic,4x4,04-May,Left wheel,Silver,8
+44929665,50,-,TOYOTA,Aqua,2014,Sedan,Yes,Hybrid,1.5,10000 km,4.0,Automatic,Front,04-May,Right-hand drive,Silver,4
+45815216,7200,-,NISSAN,Gloria,2001,Sedan,No,Petrol,2.5,100000 km,6.0,Automatic,Rear,04-May,Right-hand drive,Silver,2
+45815230,470,2070,TOYOTA,4Runner,2018,Jeep,Yes,Petrol,4,58971 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,12
+45815351,549,1399,LEXUS,RX 350,2010,Jeep,Yes,Petrol,3.5,138211 km,6.0,Automatic,4x4,04-May,Left wheel,Black,12
+45689015,16308,-,TOYOTA,Prius,2010,Hatchback,No,Hybrid,1.8,1000 km,4.0,Tiptronic,Front,04-May,Left wheel,Silver,8
+45723475,19444,502,FORD,Fusion,2013,Sedan,No,Petrol,1.5 Turbo,100000 km,4.0,Automatic,Front,04-May,Left wheel,Black,8
+45808954,13987,531,CHEVROLET,Aveo,2012,Hatchback,Yes,Petrol,1.6,111937 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45810886,392,1307,CHEVROLET,Camaro,2015,Sedan,Yes,Petrol,3.6,168621 km,6.0,Automatic,Rear,04-May,Left wheel,Carnelian red,12
+45780138,13172,900,KIA,Optima,2015,Sedan,No,Petrol,2.4,111746 km,4.0,Automatic,Front,04-May,Left wheel,White,0
+45810297,22567,640,CHEVROLET,Malibu,2013,Sedan,Yes,Petrol,2,201612 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45815379,3763,891,LEXUS,IS 200,2016,Sedan,Yes,Petrol,2,58328 km,4.0,Automatic,Rear,04-May,Left wheel,White,12
+45706018,30734,1405,BMW,335,2009,Cabriolet,Yes,Petrol,3.0 Turbo,59700 km,6.0,Tiptronic,Rear,02-Mar,Left wheel,Black,7
+45489486,314,831,FORD,Transit,2011,Microbus,No,Diesel,2.4,164000 km,4.0,Manual,4x4,04-May,Left wheel,White,2
+45801598,20149,583,HYUNDAI,Elantra,2011,Sedan,Yes,Petrol,1.6,136292 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45815352,549,1172,LEXUS,RX 350,2011,Jeep,Yes,Petrol,3.5,181189 km,6.0,Automatic,4x4,04-May,Left wheel,White,12
+45748211,29166,-,AUDI,Q5,2010,Jeep,Yes,Petrol,3.2,150000 km,6.0,Tiptronic,4x4,04-May,Left wheel,Silver,8
+45815366,23521,-,FORD,Transit,1996,Microbus,No,Diesel,2.5,123000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45781746,17249,-,MERCEDES-BENZ,ML 350,2005,Jeep,Yes,Petrol,3.7,280000 km,6.0,Tiptronic,4x4,04-May,Left wheel,Silver,8
+45815400,10663,649,RENAULT,Megane,2010,Universal,No,Diesel,1.5 Turbo,176000 km,4.0,Manual,Front,04-May,Left wheel,Silver,4
+45812686,6586,1685,MERCEDES-BENZ,C 200,1998,Universal,Yes,CNG,2,111111 km,4.0,Manual,Rear,04-May,Left wheel,Blue,4
+45815378,34497,-,NISSAN,Quest,2013,Minivan,Yes,CNG,3.5,45000 km,6.0,Automatic,Front,>5,Left wheel,White,12
+45813592,5488,-,BMW,320,1994,Coupe,Yes,Petrol,2,1000 km,6.0,Manual,Rear,04-May,Left wheel,Blue,6
+45815389,1411,1172,LEXUS,RX 350,2011,Jeep,Yes,Petrol,3.5,124003 km,6.0,Automatic,4x4,04-May,Left wheel,Red,12
+45815375,11917,-,LEXUS,RX 300,2002,Jeep,Yes,Petrol,3.0 Turbo,201000 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,8
+45813959,549,1053,MERCEDES-BENZ,E 350,2014,Coupe,Yes,Petrol,3.5,103427 km,6.0,Automatic,Rear,02-Mar,Left wheel,Black,12
+45811056,627,382,CHEVROLET,Volt,2017,Hatchback,Yes,Hybrid,1.5,102379 km,4.0,Automatic,Front,04-May,Left wheel,Blue,12
+45782558,6272,-,OPEL,Astra,1999,Goods wagon,No,Petrol,1.6,1650 km,4.0,Manual,Front,04-May,Left wheel,Red,4
+45813092,37006,1036,BMW,328,2015,Sedan,Yes,Petrol,2.8 Turbo,38415 km,4.0,Tiptronic,4x4,04-May,Left wheel,Black,12
+45808877,81808,1156,FORD,Explorer,2017,Jeep,Yes,Petrol,2.3,80000 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45815379,3763,891,LEXUS,IS 200,2016,Sedan,Yes,Petrol,2,58328 km,4.0,Automatic,Rear,04-May,Left wheel,White,12
+45786465,27598,-,VOLKSWAGEN,CC,2013,Sedan,Yes,Petrol,3.6,101000 km,8.0,Automatic,Front,04-May,Left wheel,Grey,8
+44754818,11917,-,MERCEDES-BENZ,CLK 320,2003,Sedan,Yes,Petrol,3.2,212000 km,6.0,Automatic,Rear,02-Mar,Left wheel,Pink,8
+45815225,470,1172,TOYOTA,Sienna,2011,Minivan,Yes,Petrol,3.5,347667 km,6.0,Automatic,Front,04-May,Left wheel,Black,12
+45801686,18826,531,HYUNDAI,Elantra,2012,Sedan,Yes,Petrol,1.6,112645 km,4.0,Automatic,Front,04-May,Left wheel,Silver,4
+45651238,706,1172,LEXUS,RX 350,2011,Jeep,Yes,Petrol,3.5,192338 km,6.0,Automatic,4x4,04-May,Left wheel,Black,12
+45815382,706,1399,LEXUS,RX 350,2010,Jeep,Yes,Petrol,3.5,172659 km,6.0,Automatic,4x4,04-May,Left wheel,White,12
+45815551,11290,642,VOLKSWAGEN,Passat,2012,Sedan,Yes,Diesel,2.0 Turbo,97070 km,4.0,Tiptronic,Front,04-May,Left wheel,Grey,12
+45805571,7056,-,SUBARU,Impreza,2006,Sedan,No,Petrol,1.5,190000 km,4.0,Automatic,Front,04-May,Right-hand drive,White,0
+44731507,16621,1018,CHEVROLET,Equinox,2011,Jeep,No,Petrol,3,192000 km,6.0,Tiptronic,4x4,04-May,Left wheel,Black,8
+45769283,32302,1604,MERCEDES-BENZ,E 350,2014,Sedan,Yes,Petrol,5.5,101424 km,8.0,Automatic,4x4,04-May,Left wheel,Grey,12
+45809093,96263,866,FORD,Mustang,2015,Sedan,Yes,Petrol,2.3,43770 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45815361,14113,-,TOYOTA,Aqua,2013,Hatchback,No,Hybrid,1.5,100000 km,4.0,Variator,Front,04-May,Right-hand drive,White,6
+45815465,2352,1273,LEXUS,IS 350,2015,Sedan,Yes,Petrol,3.5,80856 km,6.0,Automatic,4x4,04-May,Left wheel,Black,12
+45810466,15125,642,CHEVROLET,Orlando,2012,Jeep,Yes,Diesel,2,156834 km,4.0,Automatic,Front,04-May,Left wheel,Golden,4
+45725908,36065,640,MERCEDES-BENZ,CLA 250 AMG,2013,Sedan,Yes,Petrol,2.0 Turbo,68000 km,4.0,Tiptronic,Front,04-May,Left wheel,Red,12
+45761487,13485,645,TOYOTA,Prius,2011,Sedan,No,Hybrid,1.8,281600 km,6.0,Automatic,Front,04-May,Left wheel,Grey,8
+45732939,8311,642,HYUNDAI,Sonata,2012,Sedan,Yes,LPG,2,36545 km,4.0,Automatic,Front,04-May,Left wheel,White,4

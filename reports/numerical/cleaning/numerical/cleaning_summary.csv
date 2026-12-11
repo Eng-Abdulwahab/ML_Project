@@ -1,0 +1,9 @@
+Metric,Value
+Original rows,19237
+Duplicate ID rows removed,313
+Invalid price records removed,375
+Final rows,18549
+Final columns,22
+Missing Levy values,5407
+Missing Mileage values,665
+Missing Engine volume values,7

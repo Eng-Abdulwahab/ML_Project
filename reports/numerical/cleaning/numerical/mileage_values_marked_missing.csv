@@ -1,0 +1,666 @@
+ID,Price,Levy,Manufacturer,Model,Prod. year,Category,Leather interior,Fuel type,Engine volume,Mileage,Cylinders,Gear box type,Drive wheels,Doors,Wheel,Color,Airbags,Levy_missing,Original_Mileage,Cleaning_Reason
+45814819,8781,,FORD,Transit,1999,Microbus,No,CNG,4,0,8.0,Manual,Rear,2-3,Left wheel,Blue,0,1,0 km,Zero mileage treated as missing
+45813492,4704,,OPEL,Vectra,1995,Sedan,No,Petrol,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Green,4,1,0 km,Zero mileage treated as missing
+45759112,549,2455,LEXUS,GX 470,2008,Jeep,Yes,Petrol,4.7,0,8.0,Automatic,4x4,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45765301,8154,,HONDA,Cr-v,1998,Jeep,No,Petrol,2,0,4.0,Automatic,4x4,4-5,Right-hand drive,White,2,1,0 km,Zero mileage treated as missing
+45749534,4234,,HONDA,Civic,1997,Hatchback,Yes,Petrol,1.4,0,4.0,Manual,Front,2-3,Left wheel,Blue,6,1,0 km,Zero mileage treated as missing
+45763505,706,777,MAZDA,616,2014,Sedan,Yes,Petrol,2.5,0,4.0,Automatic,Front,4-5,Left wheel,Red,12,0,0 km,Zero mileage treated as missing
+45757670,19444,781,TOYOTA,Camry,2012,Sedan,Yes,Petrol,2.5,0,4.0,Tiptronic,Front,4-5,Left wheel,Black,6,0,0 km,Zero mileage treated as missing
+45793851,3450,,OPEL,Vectra,1995,Sedan,No,CNG,2,0,4.0,Manual,Front,4-5,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45792823,2300,,VOLKSWAGEN,Golf,1996,Sedan,No,CNG,2,0,4.0,Manual,Front,4-5,Left wheel,Green,0,1,0 km,Zero mileage treated as missing
+45638142,282,333,FORD,Fusion,2014,Sedan,Yes,Hybrid,2,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45807457,33556,765,MERCEDES-BENZ,C 300,2015,Sedan,Yes,Petrol,2,0,4.0,Automatic,Rear,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45786030,700,,OPEL,Astra,1992,Sedan,No,Petrol,1.1,0,4.0,Manual,Front,4-5,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45773548,6899,,MERCEDES-BENZ,C 180,1997,Sedan,No,CNG,1.8,0,4.0,Manual,Front,4-5,Left wheel,Black,4,1,0 km,Zero mileage treated as missing
+45813152,392,751,KIA,Optima,2013,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45757260,5175,,MERCEDES-BENZ,E 240,1998,Sedan,Yes,CNG,2.4,0,4.0,Automatic,Rear,4-5,Right-hand drive,Black,2,1,0 km,Zero mileage treated as missing
+45809818,38213,1079,HONDA,Civic,2018,Sedan,Yes,Petrol,2,0,4.0,Automatic,Front,4-5,Left wheel,White,4,0,0 km,Zero mileage treated as missing
+45761908,8467,,MERCEDES-BENZ,C 240,2001,Sedan,Yes,Petrol,2.6,0,6.0,Tiptronic,Rear,4-5,Left wheel,Silver,8,1,0 km,Zero mileage treated as missing
+45701090,10976,,MERCEDES-BENZ,E 200,1993,Sedan,No,CNG,2,0,4.0,Manual,Rear,4-5,Left wheel,Black,2,1,0 km,Zero mileage treated as missing
+45778474,12544,,FORD,Transit,1999,Microbus,No,Diesel,2.4,0,4.0,Manual,Rear,2-3,Left wheel,White,0,1,0 km,Zero mileage treated as missing
+45795519,16465,431,FORD,C-MAX,2016,Hatchback,No,Plug-in Hybrid,2,0,4.0,Automatic,Front,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45773725,1019,765,HYUNDAI,Tucson,2015,Jeep,Yes,Petrol,2,0,4.0,Automatic,Front,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45806544,5802,474,CHEVROLET,Volt,2013,Hatchback,Yes,Hybrid,1.4,0,4.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45751960,13172,1017,AUDI,A6,2017,Sedan,Yes,Petrol,2,0,4.0,Automatic,4x4,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45806596,7997,308,TOYOTA,Prius 2014,2014,Sedan,Yes,Hybrid,1.8,0,12.0,Tiptronic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45765886,5900,,NISSAN,March,2002,Sedan,No,Petrol,1.2,0,4.0,Automatic,Front,4-5,Left wheel,Golden,0,1,0 km,Zero mileage treated as missing
+45800821,4800,,MERCEDES-BENZ,C 180,1994,Sedan,No,Petrol,1.8,0,4.0,Automatic,Rear,4-5,Left wheel,Black,4,1,0 km,Zero mileage treated as missing
+45792209,15053,900,HYUNDAI,Sonata,2015,Sedan,No,Petrol,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45769763,13000,640,KIA,Optima,2013,Sedan,Yes,Petrol,2,0,4.0,Tiptronic,Front,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45656054,34811,690,LEXUS,RX 450,2016,Jeep,Yes,Hybrid,3.5,0,6.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45815368,6899,,HONDA,Stream,2004,Minivan,No,Petrol,1.7,0,4.0,Automatic,Front,4-5,Right-hand drive,Silver,4,1,0 km,Zero mileage treated as missing
+45813761,9879,463,TOYOTA,Prius,2018,Sedan,Yes,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45648484,10349,915,BMW,X5,2014,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45786924,7213,1515,FORD,Tourneo Connect,2005,Universal,No,Diesel,1.8 Turbo,0,8.0,Manual,Front,4-5,Left wheel,White,4,0,0 km,Zero mileage treated as missing
+45516363,14113,,TOYOTA,Prius,2011,Sedan,No,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Red,12,1,0 km,Zero mileage treated as missing
+45813505,470,1211,BMW,335,2010,Coupe,Yes,Petrol,3,0,6.0,Automatic,Rear,2-3,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45789445,14500,707,KIA,Optima,2011,Sedan,Yes,Petrol,2,0,4.0,Tiptronic,Front,4-5,Left wheel,Grey,0,0,0 km,Zero mileage treated as missing
+45588919,10506,,TOYOTA,ISIS,2007,Minivan,Yes,CNG,2,0,4.0,Tiptronic,Front,4-5,Right-hand drive,Black,4,1,0 km,Zero mileage treated as missing
+45769111,6586,1190,TOYOTA,Tacoma,2014,Sedan,Yes,Petrol,4,0,6.0,Automatic,Rear,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45751934,470,751,HYUNDAI,Sonata,2013,Sedan,Yes,Petrol,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45748982,6586,,OPEL,Vectra,1999,Sedan,No,CNG,1.8,0,4.0,Manual,Front,4-5,Left wheel,Silver,6,1,0 km,Zero mileage treated as missing
+45795524,627220,,MERCEDES-BENZ,G 65 AMG 63AMG,2020,Jeep,Yes,Petrol,6.3 Turbo,0,8.0,Tiptronic,4x4,4-5,Left wheel,Black,12,1,0 km,Zero mileage treated as missing
+45812745,549,1363,MERCEDES-BENZ,CLS 550,2012,Sedan,Yes,Petrol,4.6,0,8.0,Automatic,4x4,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45781503,3763,,FORD,Escape,2003,Jeep,No,Petrol,3,0,6.0,Automatic,Front,4-5,Left wheel,Grey,0,1,0 km,Zero mileage treated as missing
+45757205,7683,765,BMW,428,2015,Sedan,Yes,Petrol,2,0,4.0,Automatic,Rear,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45703063,18817,1888,MERCEDES-BENZ,Sprinter MAX,2007,Microbus,No,Diesel,3.0 Turbo,0,6.0,Tiptronic,Rear,4-5,Left wheel,White,6,0,0 km,Zero mileage treated as missing
+45816247,627,1308,BMW,X6,2012,Jeep,Yes,Petrol,4.4,0,8.0,Automatic,4x4,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45755638,4547,,OPEL,Vectra B,1996,Sedan,No,CNG,1.8,0,4.0,Manual,Front,4-5,Left wheel,Blue,2,1,0 km,Zero mileage treated as missing
+45644763,549,1058,TOYOTA,Highlander,2012,Jeep,Yes,Hybrid,3.5,0,6.0,Automatic,4x4,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45810923,3450,481,BMW,114,2017,Sedan,Yes,Hybrid,2,0,4.0,Automatic,Rear,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+39804002,14000,,DODGE,Challenger,2010,Coupe,No,Petrol,5.7,0,8.0,Manual,4x4,2-3,Left wheel,Black,8,1,0 km,Zero mileage treated as missing
+45765858,157,831,HYUNDAI,Sonata,2011,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45806463,4800,,AUDI,A6,2002,Sedan,Yes,Petrol,2.7 Turbo,0,6.0,Automatic,4x4,4-5,Left wheel,Silver,0,1,0 km,Zero mileage treated as missing
+44721988,87497,,KIA,Sportage,2019,Jeep,Yes,Petrol,2.4,0,4.0,Tiptronic,4x4,4-5,Left wheel,Grey,6,1,0 km,Zero mileage treated as missing
+44931359,15681,,TOYOTA,Prius,2010,Hatchback,No,Petrol,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Grey,8,1,0 km,Zero mileage treated as missing
+45789478,5331,,OPEL,Astra,1997,Goods wagon,No,CNG,1.6,0,4.0,Manual,Front,4-5,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45806422,627,585,TOYOTA,Prius,2013,Hatchback,Yes,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45810151,330,765,TOYOTA,Camry,2015,Sedan,No,Petrol,2,0,4.0,Automatic,Front,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45755417,13485,,TOYOTA,Prius,2012,Hatchback,Yes,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,White,8,1,0 km,Zero mileage treated as missing
+45768719,392,761,TOYOTA,Corolla,2010,Sedan,Yes,Petrol,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45810872,14113,,MERCEDES-BENZ,Sprinter,2002,Microbus,No,Diesel,2.2 Turbo,0,5.0,Manual,Rear,2-3,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45794293,7370,,SUZUKI,Swift,2003,Sedan,No,Petrol,1.5,0,4.0,Manual,Front,2-3,Right-hand drive,Yellow,2,1,0 km,Zero mileage treated as missing
+45788809,8781,,OPEL,Zafira,2002,Minivan,No,CNG,1.8,0,4.0,Manual,Rear,4-5,Left wheel,White,8,1,0 km,Zero mileage treated as missing
+45798259,6899,,HONDA,Passport,1998,Jeep,No,Petrol,3.2,0,6.0,Automatic,4x4,4-5,Left wheel,White,4,1,0 km,Zero mileage treated as missing
+43011991,18400,531,NISSAN,Juke,2012,Jeep,No,Petrol,1.6,0,4.0,Automatic,Front,4-5,Left wheel,Black,10,0,0 km,Zero mileage treated as missing
+45758424,392,753,JEEP,Compass,2012,Jeep,Yes,Petrol,2.4,0,4.0,Automatic,Front,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45760886,470,831,LEXUS,HS 250h,2011,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45764294,3293,1659,TOYOTA,Tundra,2014,Sedan,Yes,Petrol,5.7,0,8.0,Automatic,4x4,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45661050,1646,1053,MERCEDES-BENZ,ML 350,2014,Jeep,Yes,Diesel,3.5,0,6.0,Automatic,4x4,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45524754,14113,,TOYOTA,Prius,2010,Sedan,Yes,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,1,0 km,Zero mileage treated as missing
+45761979,4234,,OPEL,Vectra,1997,Sedan,No,Petrol,2,0,4.0,Manual,Front,4-5,Left wheel,Blue,2,1,0 km,Zero mileage treated as missing
+45775282,6115,,MITSUBISHI,Colt,2003,Hatchback,No,Petrol,1.3,0,4.0,Automatic,Front,4-5,Right-hand drive,Blue,2,1,0 km,Zero mileage treated as missing
+45813404,784,271,TOYOTA,Prius,2014,Hatchback,Yes,Hybrid,1.5,0,4.0,Automatic,Front,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45810719,16935,,MITSUBISHI,L 200,1998,Pickup,No,Diesel,2.5 Turbo,0,4.0,Manual,4x4,4-5,Left wheel,Blue,2,1,0 km,Zero mileage treated as missing
+45813581,1019,1018,BMW,535,2011,Sedan,Yes,Petrol,3,0,6.0,Automatic,Rear,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45745013,6429,,OPEL,Astra,1998,Hatchback,No,Petrol,1.6,0,4.0,Manual,Front,4-5,Left wheel,Green,4,1,0 km,Zero mileage treated as missing
+45346940,6899,,VOLKSWAGEN,Golf,1999,Sedan,No,Petrol,1.6,2147483647,4.0,Manual,Front,4-5,Left wheel,Black,4,1,2147483647 km,Suspicious 32-bit integer maximum
+45754348,2038,934,TOYOTA,Camry,2015,Sedan,Yes,Petrol,2.5,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45798729,5200,,VOLKSWAGEN,Passat,1999,Sedan,Yes,CNG,1.8 Turbo,0,4.0,Manual,Front,4-5,Left wheel,Black,2,1,0 km,Zero mileage treated as missing
+45788534,2500,,VAZ,2106,1988,Sedan,No,Petrol,0.3,0,4.0,Manual,Rear,4-5,Left wheel,Yellow,0,1,0 km,Zero mileage treated as missing
+45619285,627,1055,MERCEDES-BENZ,E 350,2013,Coupe,Yes,Diesel,3.5,0,6.0,Automatic,Rear,2-3,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45813491,941,586,TOYOTA,Prius,2012,Hatchback,Yes,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Blue,12,0,0 km,Zero mileage treated as missing
+45774204,59586,,MERCEDES-BENZ,ML 350,2012,Jeep,Yes,Diesel,3.0 Turbo,0,6.0,Tiptronic,4x4,4-5,Left wheel,Silver,12,1,0 km,Zero mileage treated as missing
+45814621,18817,,RENAULT,Clio,2013,Hatchback,No,Diesel,1.5 Turbo,0,4.0,Manual,Front,4-5,Left wheel,White,4,1,0 km,Zero mileage treated as missing
+45769567,6586,1190,TOYOTA,Tacoma,2014,Sedan,Yes,Petrol,4,0,6.0,Automatic,Rear,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45516064,5000,,OPEL,Astra,1999,Goods wagon,No,Diesel,2.0 Turbo,0,4.0,Manual,Front,4-5,Left wheel,Blue,4,1,0 km,Zero mileage treated as missing
+45770171,110,2225,LEXUS,GX 460,2017,Jeep,Yes,Petrol,4.6,0,8.0,Automatic,4x4,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45793407,3763,,VOLKSWAGEN,Golf,1997,Hatchback,No,Petrol,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Blue,0,1,0 km,Zero mileage treated as missing
+45801699,1500,,DODGE,Durango,2001,Jeep,No,Petrol,4.7,0,8.0,Automatic,4x4,4-5,Left wheel,Black,7,1,0 km,Zero mileage treated as missing
+45776190,4704,,OPEL,Corsa,1998,Hatchback,No,Petrol,1.4,0,4.0,Manual,Front,4-5,Left wheel,Carnelian red,3,1,0 km,Zero mileage treated as missing
+45792230,17719,1202,HYUNDAI,Sonata,2017,Sedan,No,Petrol,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Grey,0,0,0 km,Zero mileage treated as missing
+45796367,15681,585,TOYOTA,Prius,2013,Sedan,Yes,Hybrid,1.8,0,4.0,Tiptronic,Front,4-5,Left wheel,Grey,8,0,0 km,Zero mileage treated as missing
+45764236,6586,1190,TOYOTA,Tacoma,2014,Sedan,Yes,Petrol,4,0,6.0,Automatic,Rear,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45799575,5959,,NISSAN,Wingroad,2003,Goods wagon,No,Petrol,2.5,0,6.0,Tiptronic,Front,4-5,Right-hand drive,Silver,10,1,0 km,Zero mileage treated as missing
+45695790,40769,456,TOYOTA,Camry XLE,2015,Sedan,Yes,Hybrid,2.5,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45655748,34811,690,LEXUS,RX 450,2016,Jeep,Yes,Hybrid,3.5,0,6.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45773938,3450,915,BMW,535,2014,Sedan,Yes,Petrol,3,0,6.0,Automatic,Rear,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45800063,15053,,FORD,Transit,2007,Microbus,No,Diesel,2.2 Turbo,0,5.0,Manual,Front,2-3,Left wheel,White,0,1,0 km,Zero mileage treated as missing
+45752279,549,1677,VOLKSWAGEN,NEW Beetle,2003,Sedan,Yes,Petrol,2,0,4.0,Automatic,Front,4-5,Left wheel,Pink,12,0,0 km,Zero mileage treated as missing
+45620870,627,1055,MERCEDES-BENZ,E 350,2013,Coupe,Yes,Diesel,3.5,0,6.0,Automatic,Rear,2-3,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45754848,282,1273,ACURA,RDX,2015,Jeep,Yes,Petrol,3.5,0,6.0,Automatic,4x4,4-5,Left wheel,Blue,12,0,0 km,Zero mileage treated as missing
+45800887,11917,,FORD,Transit,1995,Microbus,No,Diesel,2.5 Turbo,0,4.0,Manual,Rear,4-5,Left wheel,White,0,1,0 km,Zero mileage treated as missing
+45796744,6586,,MERCEDES-BENZ,E 320,1998,Sedan,Yes,CNG,3.2,0,6.0,Automatic,Rear,4-5,Left wheel,White,6,1,0 km,Zero mileage treated as missing
+45786319,1000,,VAZ,2121 (Niva),1983,Sedan,No,Petrol,1.3,0,4.0,Manual,4x4,2-3,Left wheel,Beige,0,1,0 km,Zero mileage treated as missing
+45798484,51746,,GAZ,20,1953,Sedan,No,Petrol,2,0,4.0,Manual,Rear,4-5,Left wheel,Beige,0,1,0 km,Zero mileage treated as missing
+45778609,10976,,MERCEDES-BENZ,200,1998,Sedan,No,Petrol,1.8,0,4.0,Manual,Rear,4-5,Left wheel,Black,2,1,0 km,Zero mileage treated as missing
+45787489,11604,,TOYOTA,Yaris,2008,Coupe,No,Petrol,1.5,0,4.0,Manual,Front,2-3,Left wheel,Black,2,1,0 km,Zero mileage treated as missing
+41973503,8467,,MERCEDES-BENZ,Vaneo,2004,Universal,No,Diesel,1.7 Turbo,0,4.0,Manual,Front,4-5,Left wheel,Blue,4,1,0 km,Zero mileage treated as missing
+45775918,15681,,FORD,Expedition,2000,Jeep,No,Petrol,4.6,0,8.0,Automatic,4x4,4-5,Left wheel,Black,0,1,0 km,Zero mileage treated as missing
+45816499,4391,,FORD,Transit,1991,Microbus,No,Diesel,2.5,0,4.0,Manual,Rear,2-3,Left wheel,White,1,1,0 km,Zero mileage treated as missing
+45755431,13485,,TOYOTA,Prius,2012,Hatchback,No,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,White,8,1,0 km,Zero mileage treated as missing
+45769612,3293,1659,TOYOTA,Tundra,2014,Sedan,Yes,Petrol,5.7,0,8.0,Automatic,4x4,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+44063410,16000,2266,HONDA,Fred,2018,Minivan,No,Hybrid,1.5,0,4.0,Automatic,Front,4-5,Right-hand drive,Blue,2,0,0 km,Zero mileage treated as missing
+45689434,13172,502,TOYOTA,Prius C,2013,Hatchback,No,Hybrid,1.5,0,4.0,Tiptronic,Front,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45480875,15994,,MERCEDES-BENZ,311,1998,Goods wagon,No,Diesel,2.8 Turbo,0,6.0,Manual,Rear,2-3,Left wheel,Blue,2,1,0 km,Zero mileage treated as missing
+45644970,314,1750,TOYOTA,Highlander,2008,Jeep,Yes,Hybrid,3.3,0,6.0,Automatic,4x4,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45803690,7840,,MERCEDES-BENZ,E 200,2000,Goods wagon,Yes,LPG,2.0 Turbo,0,4.0,Manual,Rear,4-5,Left wheel,Blue,8,1,0 km,Zero mileage treated as missing
+44962338,11000,,MERCEDES-BENZ,E 320,1999,Sedan,Yes,CNG,3.5,0,6.0,Automatic,4x4,4-5,Left wheel,Black,2,1,0 km,Zero mileage treated as missing
+45790794,3450,,JEEP,Grand Cherokee,1997,Jeep,Yes,Petrol,4,0,6.0,Automatic,4x4,4-5,Left wheel,Red,2,1,0 km,Zero mileage treated as missing
+45758244,549,2455,LEXUS,GX 470,2008,Jeep,Yes,Petrol,4.7,0,8.0,Automatic,4x4,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45773345,10349,394,TOYOTA,Camry,2014,Sedan,Yes,Hybrid,2.5,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45755708,1019,585,LEXUS,CT 200h,2013,Hatchback,Yes,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Red,0,0,0 km,Zero mileage treated as missing
+44578446,20385,2469,HONDA,Elysion,2004,Minivan,Yes,Petrol,3,0,4.0,Automatic,4x4,4-5,Left wheel,Black,1,0,0 km,Zero mileage treated as missing
+45237191,100355,,BMW,X5,2014,Jeep,Yes,Petrol,4.4 Turbo,0,8.0,Tiptronic,4x4,>5,Left wheel,Black,12,1,0 km,Zero mileage treated as missing
+45792555,8467,,HYUNDAI,Getz,2006,Hatchback,No,Petrol,1.4,0,4.0,Automatic,Front,4-5,Left wheel,Silver,8,1,0 km,Zero mileage treated as missing
+45780576,5959,,SUZUKI,XL7,2001,Jeep,No,Petrol,2.7,0,6.0,Automatic,4x4,4-5,Left wheel,Silver,4,1,0 km,Zero mileage treated as missing
+45797428,7213,530,NISSAN,Juke,2013,Jeep,Yes,Petrol,1.6,0,4.0,Automatic,Front,4-5,Left wheel,Red,12,0,0 km,Zero mileage treated as missing
+45779535,18189,650,CHEVROLET,Cruze,2016,Sedan,No,Petrol,1.4,0,4.0,Automatic,Front,4-5,Left wheel,Blue,6,0,0 km,Zero mileage treated as missing
+45772785,110,2225,LEXUS,GX 460,2017,Jeep,Yes,Petrol,4.6,0,8.0,Automatic,4x4,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45774209,1254,584,HYUNDAI,Elantra,2014,Sedan,Yes,Petrol,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+41856770,17500,,KIA,Optima,2011,Sedan,No,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,1,0 km,Zero mileage treated as missing
+45759480,6272,,MERCEDES-BENZ,200,1995,Sedan,No,Petrol,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Blue,2,1,0 km,Zero mileage treated as missing
+45798582,2300,,OPEL,Astra,1994,Sedan,No,Petrol,1.6,0,4.0,Manual,Front,2-3,Left wheel,Green,2,1,0 km,Zero mileage treated as missing
+45656425,10349,915,BMW,X5,2014,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45646962,6899,915,BMW,X6,2014,Jeep,Yes,Petrol,3,0,6.0,Automatic,4x4,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45775328,2600,1452,OPEL,Vectra,1993,Sedan,No,Diesel,1.7,0,4.0,Manual,Front,4-5,Left wheel,Grey,0,0,0 km,Zero mileage treated as missing
+45813783,470,585,TOYOTA,Prius,2013,Hatchback,No,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45772734,470,924,HONDA,Hr-v,2017,Jeep,Yes,Petrol,1.8,0,4.0,Automatic,4x4,4-5,Left wheel,Blue,12,0,0 km,Zero mileage treated as missing
+45795502,12544,,HONDA,FIT,2010,Hatchback,No,Petrol,1.3,0,4.0,Variator,Front,4-5,Right-hand drive,Black,4,1,0 km,Zero mileage treated as missing
+45795857,14740,,MERCEDES-BENZ,E 500,2003,Sedan,Yes,Petrol,5,0,8.0,Tiptronic,Rear,4-5,Left wheel,Black,12,1,0 km,Zero mileage treated as missing
+45656508,34811,690,LEXUS,RX 450,2016,Jeep,Yes,Hybrid,3.5,0,6.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45813593,8500,,MERCEDES-BENZ,E 240,2001,Sedan,Yes,Petrol,2.4,0,6.0,Tiptronic,Rear,4-5,Right-hand drive,Golden,6,1,0 km,Zero mileage treated as missing
+45227271,14740,779,TOYOTA,Camry,2013,Sedan,No,Hybrid,2.5,0,4.0,Tiptronic,Front,4-5,Left wheel,Black,6,0,0 km,Zero mileage treated as missing
+45811559,16621,,SUBARU,Impreza G4,2012,Sedan,Yes,Petrol,2,0,4.0,Variator,4x4,4-5,Right-hand drive,Black,2,1,0 km,Zero mileage treated as missing
+44063270,15000,1539,TOYOTA,Sienta,2018,Minivan,No,Petrol,1,0,3.0,Automatic,Front,4-5,Right-hand drive,White,4,0,0 km,Zero mileage treated as missing
+45800064,18817,751,HYUNDAI,Sonata,2013,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Rear,4-5,Left wheel,Silver,8,0,0 km,Zero mileage treated as missing
+45768600,110,2225,LEXUS,GX 460,2017,Jeep,Yes,Petrol,4.6,0,8.0,Automatic,4x4,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45765654,470,583,NISSAN,Juke,2011,Jeep,Yes,Petrol,1.6,0,4.0,Automatic,Front,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45779829,18503,1202,HYUNDAI,Sonata,2017,Sedan,No,Petrol,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Red,0,0,0 km,Zero mileage treated as missing
+45763349,6429,749,HYUNDAI,Tucson,2014,Jeep,Yes,Petrol,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45797015,7840,1525,MERCEDES-BENZ,C 180,1998,Sedan,Yes,Petrol,1.8,0,4.0,Automatic,Rear,4-5,Left wheel,Black,3,0,0 km,Zero mileage treated as missing
+45813700,188,585,TOYOTA,Prius,2013,Hatchback,Yes,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Red,0,0,0 km,Zero mileage treated as missing
+45813900,392,1055,MERCEDES-BENZ,E 350,2013,Coupe,Yes,Petrol,3.5,0,6.0,Automatic,Rear,2-3,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45782231,11917,,BMW,330,2003,Sedan,No,Petrol,3,0,6.0,Manual,Rear,4-5,Left wheel,Grey,8,1,0 km,Zero mileage treated as missing
+45760468,11290,915,AUDI,A7,2014,Hatchback,Yes,Petrol,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45781944,5645,,MERCEDES-BENZ,C 200,1995,Sedan,Yes,Petrol,2,0,4.0,Manual,Rear,4-5,Left wheel,Silver,4,1,0 km,Zero mileage treated as missing
+45674395,10349,1413,HONDA,FIT,2011,Sedan,No,Petrol,1.5,0,4.0,Manual,Front,4-5,Right-hand drive,Black,2,0,0 km,Zero mileage treated as missing
+45802245,11917,,MERCEDES-BENZ,ML 320,2003,Jeep,Yes,Petrol,3.2,0,10.0,Automatic,4x4,4-5,Left wheel,Blue,10,1,0 km,Zero mileage treated as missing
+45756850,188,640,FORD,Fusion,2013,Sedan,Yes,Hybrid,2,0,4.0,Automatic,Front,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45760676,3300,,OPEL,Astra,1996,Goods wagon,No,Petrol,1.6,0,4.0,Manual,Front,4-5,Left wheel,Blue,2,1,0 km,Zero mileage treated as missing
+45793455,14113,1185,FORD,Fusion,2009,Sedan,Yes,Hybrid,2.5,0,6.0,Automatic,4x4,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45525801,13485,,TOYOTA,Camry,2008,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,White,0,1,0 km,Zero mileage treated as missing
+45801388,7840,,BMW,735,1996,Sedan,Yes,Petrol,4,0,8.0,Tiptronic,Front,4-5,Left wheel,Blue,8,1,0 km,Zero mileage treated as missing
+45773951,121524,3057,MERCEDES-BENZ,CLS 55 AMG,2019,Sedan,Yes,Petrol,6,0,12.0,Automatic,Rear,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45664630,392,831,HYUNDAI,Sonata,2011,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+44754850,11604,503,TOYOTA,Prius C,2012,Hatchback,No,Hybrid,1.5,0,4.0,Automatic,Front,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45787549,6586,,VOLKSWAGEN,Golf,2000,Sedan,No,Petrol,1.8 Turbo,0,4.0,Automatic,Front,4-5,Right-hand drive,Silver,8,1,0 km,Zero mileage treated as missing
+45487976,20385,,NISSAN,Juke,2012,Jeep,Yes,Petrol,1.6 Turbo,0,4.0,Automatic,Rear,4-5,Left wheel,Black,12,1,0 km,Zero mileage treated as missing
+45787284,5000,,OPEL,Omega,1997,Universal,No,LPG,2,0,4.0,Manual,Rear,4-5,Left wheel,Golden,2,1,0 km,Zero mileage treated as missing
+45815331,5800,,OPEL,Zafira,1999,Minivan,No,CNG,1.8,0,4.0,Manual,Front,4-5,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45674813,8154,,MERCEDES-BENZ,ML 320,2000,Jeep,Yes,Petrol,3.2,0,6.0,Tiptronic,4x4,4-5,Left wheel,Silver,4,1,0 km,Zero mileage treated as missing
+45766323,6586,1190,TOYOTA,Tacoma,2014,Sedan,Yes,Petrol,4,0,6.0,Automatic,Rear,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45651295,5175,645,TOYOTA,Prius,2011,Hatchback,Yes,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45352538,3763,,VOLKSWAGEN,Passat,2002,Sedan,No,Petrol,1.8 Turbo,0,4.0,Tiptronic,Front,4-5,Left wheel,Silver,6,1,0 km,Zero mileage treated as missing
+45799986,23521,934,TOYOTA,RAV 4,2015,Jeep,No,Petrol,2.5,0,4.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45766185,392,585,HYUNDAI,Elantra,2013,Jeep,Yes,Petrol,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45655250,784,917,BMW,X5,2013,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45805601,13485,,OPEL,Zafira,2007,Universal,Yes,Diesel,1.9 Turbo,0,4.0,Manual,Front,4-5,Left wheel,Beige,6,1,0 km,Zero mileage treated as missing
+45801783,6272,,TOYOTA,RAV 4,1995,Jeep,No,CNG,2,0,4.0,Automatic,4x4,2-3,Right-hand drive,Blue,0,1,0 km,Zero mileage treated as missing
+45800811,3000,,ROVER,200,1998,Coupe,No,Petrol,1.4,0,4.0,Manual,Front,2-3,Left wheel,Silver,3,1,0 km,Zero mileage treated as missing
+45769115,7840,,BMW,318,2000,Sedan,No,CNG,1.9,0,4.0,Manual,Rear,4-5,Left wheel,Silver,8,1,0 km,Zero mileage treated as missing
+45808652,1098,1018,AUDI,A6,2011,Sedan,Yes,Petrol,3,0,6.0,Automatic,4x4,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45476077,7840,,HONDA,Civic Ferio,2003,Sedan,No,CNG,1.5,0,4.0,Automatic,Front,4-5,Right-hand drive,White,4,1,0 km,Zero mileage treated as missing
+45806548,16935,1493,TOYOTA,Highlander,2016,Jeep,Yes,Petrol,3.5,0,6.0,Automatic,Front,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45814401,1000,,MITSUBISHI,Carisma,2001,Hatchback,No,Petrol,2,0,4.0,Manual,Front,4-5,Left wheel,Grey,0,1,0 km,Zero mileage treated as missing
+45813466,627,640,BMW,528,2013,Sedan,Yes,Petrol,2,0,4.0,Automatic,Rear,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45767115,2509,,BMW,318,1995,Hatchback,No,Petrol,2,0,6.0,Manual,Rear,2-3,Left wheel,Black,0,1,0 km,Zero mileage treated as missing
+45776884,5331,,MERCEDES-BENZ,C 180,1999,Sedan,No,CNG,1.8,0,4.0,Tiptronic,Rear,4-5,Right-hand drive,Blue,2,1,0 km,Zero mileage treated as missing
+45777845,5645,5908,BMW,520,1999,Sedan,No,Petrol,2.5,0,6.0,Tiptronic,Rear,4-5,Right-hand drive,Silver,4,0,0 km,Zero mileage treated as missing
+45543272,9408,1107,OPEL,Astra,2007,Universal,Yes,Diesel,1.7 Turbo,0,4.0,Manual,Front,4-5,Left wheel,Silver,10,0,0 km,Zero mileage treated as missing
+45748270,19444,,MERCEDES-BENZ,Sprinter,1999,Microbus,No,Diesel,2.9,0,4.0,Manual,Rear,>5,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45684787,19444,,HYUNDAI,Tucson,2012,Jeep,Yes,Petrol,2.4,0,4.0,Tiptronic,Front,4-5,Left wheel,White,6,1,0 km,Zero mileage treated as missing
+45771205,1882,1327,SUBARU,Outback,2018,Sedan,Yes,Petrol,2.5,0,4.0,Automatic,4x4,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45769162,3293,1659,TOYOTA,Tundra,2014,Sedan,Yes,Petrol,5.7,0,8.0,Automatic,4x4,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45762601,157,831,HYUNDAI,Sonata,2011,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45768807,2500,,AUDI,A6,1995,Sedan,Yes,CNG,2.8,0,6.0,Automatic,Front,4-5,Left wheel,Grey,4,1,0 km,Zero mileage treated as missing
+45779762,14740,781,CHEVROLET,Cruze,2018,Sedan,No,Petrol,1.4,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45757562,2038,1091,TOYOTA,RAV 4,2016,Jeep,Yes,Petrol,2.5,0,4.0,Automatic,4x4,4-5,Left wheel,Red,12,0,0 km,Zero mileage treated as missing
+45720490,7840,1685,BMW,320,1998,Universal,Yes,LPG,2,0,6.0,Automatic,Rear,4-5,Left wheel,Silver,4,0,0 km,Zero mileage treated as missing
+45650365,314,1750,TOYOTA,Highlander,2008,Jeep,Yes,Hybrid,3.3,0,6.0,Automatic,4x4,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45642538,784,751,KIA,Optima,2013,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45815334,18817,,MERCEDES-BENZ,E 200,2008,Sedan,Yes,Diesel,2.2 Turbo,0,4.0,Automatic,Rear,4-5,Left wheel,White,4,1,0 km,Zero mileage treated as missing
+45816296,2979,1018,BMW,X5,2011,Jeep,Yes,Petrol,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45660722,34811,690,LEXUS,RX 450,2016,Jeep,Yes,Hybrid,3.5,0,6.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45808278,1098,1091,MAZDA,1000,2016,Jeep,Yes,Petrol,2.5,0,4.0,Automatic,4x4,4-5,Left wheel,Blue,12,0,0 km,Zero mileage treated as missing
+45752288,2587,880,NISSAN,Versa,2018,Sedan,Yes,Petrol,1.6,0,4.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45812569,1254,1051,CHEVROLET,Equinox,2016,Jeep,Yes,Petrol,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45788451,6272,,BMW,318,1998,Sedan,No,Petrol,1.9,0,4.0,Manual,Rear,4-5,Left wheel,Black,4,1,0 km,Zero mileage treated as missing
+45450459,7213,,OPEL,Astra,2000,Hatchback,No,Petrol,1.6,0,4.0,Manual,Front,4-5,Left wheel,Blue,12,1,0 km,Zero mileage treated as missing
+45742505,4200,,MERCEDES-BENZ,A 160,2002,Hatchback,Yes,Petrol,1.6,0,4.0,Automatic,Front,4-5,Left wheel,White,6,1,0 km,Zero mileage treated as missing
+45806369,26030,530,PORSCHE,Panamera,2015,Sedan,Yes,Hybrid,3,0,6.0,Automatic,Rear,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45764276,1500,,VAZ,2121 (Niva),1995,Jeep,No,CNG,1.7,0,4.0,Manual,4x4,2-3,Left wheel,Red,0,1,0 km,Zero mileage treated as missing
+45814389,16308,645,HYUNDAI,Elantra,2011,Sedan,Yes,Petrol,1.8,0,4.0,Tiptronic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45660209,34811,690,LEXUS,RX 450,2016,Jeep,Yes,Hybrid,3.5,0,6.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45750657,1960,779,CHEVROLET,Malibu,2013,Sedan,Yes,Petrol,2.5,0,4.0,Automatic,Front,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45793107,5959,,MERCEDES-BENZ,C 180,1995,Sedan,No,CNG,1.8,2147483647,4.0,Manual,Rear,4-5,Left wheel,Blue,5,1,2147483647 km,Suspicious 32-bit integer maximum
+45813517,470,1308,BMW,650,2012,Coupe,Yes,Petrol,4.4,0,8.0,Automatic,Rear,2-3,Left wheel,Blue,12,0,0 km,Zero mileage treated as missing
+45758106,549,2455,LEXUS,GX 470,2008,Jeep,Yes,Petrol,4.7,0,8.0,Automatic,4x4,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45642720,392,333,FORD,Fusion,2014,Sedan,Yes,Hybrid,2,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45788289,9722,,OPEL,Vectra c,2005,Sedan,No,Petrol,2.2,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,1,0 km,Zero mileage treated as missing
+45776501,9095,,BMW,318,2003,Sedan,No,Petrol,2,0,4.0,Tiptronic,Rear,4-5,Right-hand drive,Blue,6,1,0 km,Zero mileage treated as missing
+45755519,392,1080,CHEVROLET,Impala,2014,Sedan,Yes,Petrol,3.6,0,6.0,Automatic,Front,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45776700,11604,,FORD,Transit,2000,Microbus,No,Diesel,2.0 Turbo,0,4.0,Manual,Front,2-3,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45796801,2195,,FORD,Fiesta,1998,Sedan,No,Petrol,1,0,4.0,Manual,Front,2-3,Left wheel,Blue,2,1,0 km,Zero mileage treated as missing
+45772163,3293,1659,TOYOTA,Tundra,2014,Sedan,Yes,Petrol,5.7,0,8.0,Automatic,4x4,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45651907,1019,333,FORD,Fusion,2014,Sedan,Yes,Hybrid,2,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45520980,18189,,BMW,335,2008,Coupe,Yes,Petrol,3.0 Turbo,0,6.0,Tiptronic,4x4,2-3,Left wheel,Black,4,1,0 km,Zero mileage treated as missing
+45752261,314,3739,FORD,F150,2004,Sedan,Yes,Petrol,4.6,0,8.0,Automatic,Rear,4-5,Left wheel,Red,12,0,0 km,Zero mileage treated as missing
+45796841,45009,681,SUZUKI,Swift,2019,Hatchback,No,Petrol,1.2,0,4.0,Variator,Front,4-5,Left wheel,Red,0,0,0 km,Zero mileage treated as missing
+45776587,5331,,NISSAN,March,2004,Hatchback,No,Petrol,1.2,0,4.0,Automatic,Front,4-5,Right-hand drive,Grey,2,1,0 km,Zero mileage treated as missing
+45812616,10036,,MITSUBISHI,Pajero IO,2001,Jeep,Yes,Petrol,2,0,4.0,Automatic,4x4,4-5,Left wheel,White,3,1,0 km,Zero mileage treated as missing
+45762429,5018,1292,BMW,X5,2016,Jeep,Yes,Petrol,3,0,6.0,Automatic,4x4,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45792577,4077,,OPEL,Vectra,1997,Sedan,No,CNG,1.6,0,4.0,Manual,Front,4-5,Left wheel,Carnelian red,2,1,0 km,Zero mileage treated as missing
+45769476,1019,765,HYUNDAI,Tucson,2015,Jeep,Yes,Petrol,2,0,4.0,Automatic,Front,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45656699,2666,1018,MERCEDES-BENZ,ML 350,2011,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45809453,392,1086,CADILLAC,SRX,2012,Jeep,Yes,Petrol,3.6,0,6.0,Automatic,4x4,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45800769,7213,,SUZUKI,Grand Vitara,2002,Jeep,Yes,Petrol,2,0,4.0,Manual,4x4,4-5,Left wheel,Silver,4,1,0 km,Zero mileage treated as missing
+45652836,706,751,HYUNDAI,Sonata,2013,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45805637,8781,,MERCEDES-BENZ,E 220,1998,Sedan,No,Diesel,2.2,0,4.0,Manual,Rear,4-5,Left wheel,Blue,4,1,0 km,Zero mileage treated as missing
+45780832,6586,,TOYOTA,Vitz,1999,Hatchback,No,Petrol,1,0,4.0,Automatic,Front,4-5,Right-hand drive,Red,2,1,0 km,Zero mileage treated as missing
+45637904,25086,,TOYOTA,Prius,2015,Hatchback,No,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Silver,12,1,0 km,Zero mileage treated as missing
+45571319,6272,,VOLKSWAGEN,Jetta,1999,Sedan,No,CNG,2,0,4.0,Manual,Front,4-5,Left wheel,Red,4,1,0 km,Zero mileage treated as missing
+45728317,29166,604,PORSCHE,Cayenne,2016,Jeep,Yes,Hybrid,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45789791,4704,,OPEL,Astra,1997,Goods wagon,No,Petrol,1.6,0,4.0,Manual,Front,4-5,Left wheel,Green,2,1,0 km,Zero mileage treated as missing
+44828493,4234,,MERCEDES-BENZ,190,1989,Sedan,No,Petrol,2,0,4.0,Manual,Rear,4-5,Left wheel,White,0,1,0 km,Zero mileage treated as missing
+45753662,7840,,OPEL,Astra,2001,Goods wagon,No,Petrol,1.6,0,4.0,Manual,Front,4-5,Left wheel,White,0,1,0 km,Zero mileage treated as missing
+45795523,16935,663,NISSAN,Juke,2015,Jeep,No,Petrol,1.7,0,4.0,Automatic,Front,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45810047,11290,,FORD,Transit,1997,Microbus,No,Diesel,2.5,0,4.0,Manual,Rear,4-5,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45807762,15500,,MERCEDES-BENZ,Sprinter,1998,Microbus,No,Diesel,2.9 Turbo,0,5.0,Manual,Rear,2-3,Left wheel,Blue,0,1,0 km,Zero mileage treated as missing
+44846855,25089,,AUDI,A7,2011,Hatchback,Yes,Petrol,3.0 Turbo,0,6.0,Tiptronic,4x4,4-5,Left wheel,White,8,1,0 km,Zero mileage treated as missing
+45763666,2500,,OPEL,Astra td,1998,Universal,No,Diesel,1.7 Turbo,0,4.0,Manual,Front,4-5,Left wheel,Black,2,1,0 km,Zero mileage treated as missing
+45768206,1333,585,LEXUS,CT 200h,2013,Sedan,Yes,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Red,0,0,0 km,Zero mileage treated as missing
+45793443,4077,,GAZ,3110,1997,Sedan,No,CNG,2.4,0,4.0,Manual,Rear,4-5,Left wheel,Black,0,1,0 km,Zero mileage treated as missing
+45759875,5700,,MERCEDES-BENZ,A 160,2001,Sedan,No,Petrol,1.6,0,4.0,Automatic,Front,4-5,Right-hand drive,Black,4,1,0 km,Zero mileage treated as missing
+45650457,2666,1018,MERCEDES-BENZ,ML 350,2011,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45777353,87497,1275,HONDA,Cr-v,2019,Sedan,No,Petrol,2.4,0,4.0,Variator,4x4,4-5,Left wheel,Silver,6,0,0 km,Zero mileage treated as missing
+43526115,250,,TOYOTA,Land Cruiser Prado,2019,Jeep,No,Diesel,3.0 Turbo,0,6.0,Automatic,4x4,4-5,Left wheel,White,12,1,0 km,Zero mileage treated as missing
+44702416,6899,,MITSUBISHI,Pajero,1997,Jeep,Yes,Petrol,3.5,0,6.0,Tiptronic,4x4,2-3,Right-hand drive,Silver,8,1,0 km,Zero mileage treated as missing
+45720197,8467,994,TOYOTA,Prius,2008,Hatchback,Yes,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Grey,10,0,0 km,Zero mileage treated as missing
+45813358,4704,,MERCEDES-BENZ,C 220,1994,Sedan,No,CNG,2.2,0,4.0,Manual,Rear,4-5,Left wheel,Black,2,1,0 km,Zero mileage treated as missing
+45646864,10349,915,BMW,X5,2014,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+44120119,2509,,AUDI,Allroad,2004,Universal,Yes,Petrol,2.7 Turbo,0,6.0,Tiptronic,4x4,4-5,Left wheel,Blue,8,1,0 km,Zero mileage treated as missing
+45685525,5000,,CITROEN,C5,2006,Sedan,No,Diesel,1.6,0,4.0,Manual,Front,4-5,Left wheel,Blue,4,1,0 km,Zero mileage treated as missing
+45814973,6586,,MERCEDES-BENZ,C 200,1996,Sedan,No,CNG,2,0,4.0,Manual,Rear,4-5,Left wheel,Black,4,1,0 km,Zero mileage treated as missing
+45808745,7000,,MERCEDES-BENZ,C 200,1995,Sedan,No,Petrol,2,0,4.0,Manual,Rear,4-5,Left wheel,Blue,6,1,0 km,Zero mileage treated as missing
+45768931,220,1273,FORD,Explorer,2015,Jeep,Yes,Petrol,3.5,0,6.0,Automatic,Front,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45796770,61951,780,SUZUKI,Vitara GL+,2019,Jeep,No,Petrol,1.4 Turbo,0,4.0,Automatic,Front,4-5,Left wheel,Red,0,0,0 km,Zero mileage treated as missing
+45772003,470,382,FORD,Fusion,2015,Sedan,Yes,Hybrid,2,0,4.0,Automatic,Front,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45759871,549,2455,LEXUS,GX 470,2008,Jeep,Yes,Petrol,4.7,0,8.0,Automatic,4x4,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45750972,1803,2073,CHEVROLET,Silverado,2010,Sedan,Yes,Petrol,5.3,0,8.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+43104819,10976,1268,TOYOTA,Aqua,2012,Hatchback,No,Hybrid,1.5,0,4.0,Variator,Front,4-5,Right-hand drive,Orange,2,0,0 km,Zero mileage treated as missing
+45755924,21953,,MERCEDES-BENZ,Vito,2004,Minivan,No,Diesel,2.2 Turbo,0,4.0,Manual,Front,4-5,Left wheel,White,4,1,0 km,Zero mileage treated as missing
+45816595,3600,,MERCEDES-BENZ,190,1992,Sedan,No,Petrol,1.8,0,4.0,Manual,Front,4-5,Left wheel,Black,2,1,0 km,Zero mileage treated as missing
+45793492,3763,,VOLKSWAGEN,Golf 4,1997,Sedan,No,CNG,1.6,0,4.0,Manual,Front,4-5,Left wheel,Silver,2,1,0 km,Zero mileage treated as missing
+45654631,314,382,KIA,Optima,2014,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+43150401,12300,583,MINI,Cooper,2011,Sedan,Yes,Petrol,1.6,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45813626,1176,1399,LEXUS,RX 450,2010,Jeep,Yes,Hybrid,3.5,0,6.0,Automatic,4x4,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45775430,10976,,BMW,525,2003,Sedan,Yes,Petrol,2.5,0,6.0,Tiptronic,Rear,4-5,Right-hand drive,Black,6,1,0 km,Zero mileage treated as missing
+45807638,20385,,MITSUBISHI,Outlander,2008,Jeep,No,Petrol,3,0,6.0,Tiptronic,4x4,4-5,Left wheel,Silver,4,1,0 km,Zero mileage treated as missing
+45815008,392,777,TOYOTA,Camry,2014,Sedan,Yes,Petrol,2.5,0,4.0,Automatic,Front,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45664407,10349,915,BMW,X5,2014,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45814769,10663,,MERCEDES-BENZ,Vito,2001,Minivan,No,CNG,2.3,0,6.0,Manual,Front,4-5,Left wheel,Black,6,1,0 km,Zero mileage treated as missing
+45420138,4300,1363,OPEL,Astra,2000,Sedan,No,Petrol,1.6,0,4.0,Manual,Front,4-5,Left wheel,White,2,0,0 km,Zero mileage treated as missing
+45792022,13956,781,CHEVROLET,Cruze,2018,Sedan,No,Petrol,1.4,0,4.0,Automatic,Front,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45512493,13485,,TOYOTA,Camry,2009,Sedan,Yes,Hybrid,2.4,0,4.0,Tiptronic,Front,4-5,Left wheel,White,12,1,0 km,Zero mileage treated as missing
+45651997,34811,690,LEXUS,RX 450,2016,Jeep,Yes,Hybrid,3.5,0,6.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45768684,188,986,ACURA,TSX,2010,Sedan,Yes,Petrol,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45775390,7840,,BMW,730,1995,Sedan,Yes,Petrol,3,0,8.0,Automatic,Rear,4-5,Left wheel,Green,6,1,0 km,Zero mileage treated as missing
+45791655,10349,,TOYOTA,Prius,2008,Hatchback,No,Hybrid,1.5,0,4.0,Automatic,Front,4-5,Left wheel,White,8,1,0 km,Zero mileage treated as missing
+45776767,4704,,TOYOTA,RAV 4,1996,Jeep,No,Petrol,2,0,4.0,Automatic,4x4,2-3,Right-hand drive,Blue,4,1,0 km,Zero mileage treated as missing
+45783583,7840,,MERCEDES-BENZ,E 200 w210,1997,Sedan,No,Petrol,2,0,4.0,Manual,Rear,4-5,Left wheel,Blue,4,1,0 km,Zero mileage treated as missing
+43294188,17900,645,TOYOTA,Prius,2011,Sedan,No,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45814733,9400,,BMW,528,2000,Sedan,Yes,LPG,2.8 Turbo,0,6.0,Tiptronic,Rear,4-5,Left wheel,Black,6,1,0 km,Zero mileage treated as missing
+45799454,8781,,MERCEDES-BENZ,C 180,1998,Goods wagon,No,Petrol,1.8,0,6.0,Manual,Rear,4-5,Left wheel,Silver,8,1,0 km,Zero mileage treated as missing
+45766822,6272,,MITSUBISHI,Pajero IO,2000,Jeep,No,Petrol,1.8,0,6.0,Automatic,4x4,4-5,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45624774,314,1750,TOYOTA,Highlander,2008,Jeep,Yes,Hybrid,3.3,0,6.0,Automatic,4x4,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45755990,8781,645,CHEVROLET,Cruze,2011,Sedan,No,Petrol,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45793030,5000,,OPEL,Combo,1998,Goods wagon,No,Diesel,1.7 Turbo,0,4.0,Manual,Front,2-3,Left wheel,White,1,1,0 km,Zero mileage treated as missing
+45805883,14740,,TOYOTA,Prius,2010,Sedan,No,Hybrid,1.8,0,6.0,Variator,Front,4-5,Left wheel,Red,6,1,0 km,Zero mileage treated as missing
+45787260,5802,,HONDA,FIT,2003,Sedan,No,Petrol,1.3,0,4.0,Variator,Front,4-5,Right-hand drive,Black,6,1,0 km,Zero mileage treated as missing
+45806009,3000,,AUDI,A4 B5,2000,Sedan,Yes,Petrol,1.8 Turbo,0,4.0,Manual,4x4,4-5,Left wheel,Black,4,1,0 km,Zero mileage treated as missing
+45798345,11604,,BMW,530,2005,Sedan,Yes,Petrol,3,0,6.0,Tiptronic,Rear,4-5,Left wheel,Black,6,1,0 km,Zero mileage treated as missing
+44818869,3763,,VAZ,2106,1996,Sedan,No,Petrol,1.6,0,4.0,Manual,Rear,4-5,Left wheel,Beige,0,1,0 km,Zero mileage treated as missing
+43077049,3763,,MITSUBISHI,Pajero,2002,Jeep,No,Diesel,3.2 Turbo,0,4.0,Tiptronic,4x4,2-3,Left wheel,Silver,4,1,0 km,Zero mileage treated as missing
+45806851,62722,,MERCEDES-BENZ,GLE 350,2015,Jeep,Yes,Petrol,3.5,0,8.0,Tiptronic,4x4,4-5,Right-hand drive,Black,0,1,0 km,Zero mileage treated as missing
+45801023,15000,,MERCEDES-BENZ,Sprinter,2005,Goods wagon,No,Diesel,2.2 Turbo,0,4.0,Manual,Rear,4-5,Left wheel,White,1,1,0 km,Zero mileage treated as missing
+45781873,6900,,HONDA,Odyssey,2002,Minivan,No,Petrol,2.3,0,4.0,Automatic,Front,4-5,Right-hand drive,Black,4,1,0 km,Zero mileage treated as missing
+45766539,188,333,SUBARU,XV,2014,Jeep,Yes,Hybrid,2,0,4.0,Automatic,4x4,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45798446,3500,,OPEL,Vectra,1998,Sedan,No,CNG,2,0,4.0,Manual,Front,4-5,Left wheel,Green,2,1,0 km,Zero mileage treated as missing
+45654922,2666,1018,MERCEDES-BENZ,ML 350,2011,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45771291,36065,1055,LEXUS,RX 450,2013,Jeep,No,Hybrid,3.5,0,6.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45768913,314,583,KIA,RIO,2011,Sedan,Yes,Petrol,1.6,0,4.0,Automatic,Front,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45761485,1700,,OPEL,Astra,1994,Sedan,No,CNG,1.6,0,4.0,Manual,Front,4-5,Left wheel,Green,2,1,0 km,Zero mileage treated as missing
+45806180,101923,,JAGUAR,E-pace p200,2020,Jeep,No,Petrol,2,0,4.0,Tiptronic,4x4,4-5,Left wheel,Black,12,1,0 km,Zero mileage treated as missing
+45781832,6899,,MAZDA,Demio,2003,Hatchback,No,Diesel,1.4 Turbo,0,4.0,Manual,Front,4-5,Left wheel,Silver,0,1,0 km,Zero mileage treated as missing
+45653896,784,917,BMW,X5,2013,Sedan,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45815739,5645,,VOLKSWAGEN,Jetta,1997,Sedan,No,Petrol,2,0,2.0,Manual,Front,4-5,Left wheel,Black,2,1,0 km,Zero mileage treated as missing
+45773537,10349,394,TOYOTA,Camry,2014,Sedan,Yes,Hybrid,2.5,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45757881,5331,,OPEL,Corsa,2000,Sedan,No,Petrol,1.2,0,4.0,Manual,Front,4-5,Left wheel,Silver,2,1,0 km,Zero mileage treated as missing
+45329787,5488,,TOYOTA,Vitz,2000,Hatchback,Yes,Petrol,1,0,4.0,Automatic,Front,4-5,Right-hand drive,Silver,2,1,0 km,Zero mileage treated as missing
+45761804,7840,1436,OPEL,Astra H,2005,Hatchback,No,Diesel,1.7 Turbo,0,4.0,Manual,Front,4-5,Left wheel,Grey,5,0,0 km,Zero mileage treated as missing
+45598183,7527,,UAZ,31514,1957,Jeep,No,Petrol,2,0,4.0,Manual,4x4,2-3,Left wheel,Yellow,0,1,0 km,Zero mileage treated as missing
+45780546,10036,,UAZ,31514,1987,Jeep,Yes,Petrol,2,0,4.0,Manual,4x4,4-5,Left wheel,Green,4,1,0 km,Zero mileage treated as missing
+45642122,18817,765,MERCEDES-BENZ,C 300,2015,Sedan,Yes,Petrol,2,0,4.0,Automatic,4x4,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45787051,5331,,UAZ,31514,1990,Jeep,No,Petrol,2.4,0,4.0,Manual,4x4,4-5,Left wheel,Black,0,1,0 km,Zero mileage treated as missing
+45808611,7056,1668,DODGE,RAM,2012,Sedan,Yes,Petrol,5.7,0,8.0,Automatic,Front,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45789252,11290,,MERCEDES-BENZ,Viano,2004,Minivan,Yes,CNG,3.2,0,6.0,Tiptronic,Rear,4-5,Right-hand drive,Carnelian red,8,1,0 km,Zero mileage treated as missing
+45797947,19444,,TOYOTA,Highlander,2006,Jeep,Yes,Hybrid,3.3,0,6.0,Automatic,Front,4-5,Left wheel,Grey,5,1,0 km,Zero mileage treated as missing
+45525662,13485,,TOYOTA,Prius,2012,Sedan,No,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,White,12,1,0 km,Zero mileage treated as missing
+45621666,7213,915,BMW,X5,2014,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45776894,4704,1529,MERCEDES-BENZ,C 180,1995,Sedan,No,CNG,1.8,0,4.0,Manual,Rear,4-5,Left wheel,Purple,4,0,0 km,Zero mileage treated as missing
+45788724,7527,,MERCEDES-BENZ,C 180 2.0,1998,Sedan,No,CNG,2,0,4.0,Manual,Rear,4-5,Left wheel,Silver,4,1,0 km,Zero mileage treated as missing
+45792220,16935,1051,HYUNDAI,Sonata,2016,Sedan,No,Petrol,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Beige,0,0,0 km,Zero mileage treated as missing
+45810731,7840,,BMW,325,2000,Sedan,Yes,Petrol,2.5 Turbo,0,6.0,Tiptronic,Rear,4-5,Left wheel,Purple,6,1,0 km,Zero mileage treated as missing
+45811394,470,753,KIA,Optima,2012,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45774650,15053,738,CHEVROLET,Cruze,2017,Sedan,No,Petrol,1.4,0,4.0,Automatic,Front,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45799078,6000,,AUDI,A4,2003,Sedan,Yes,Petrol,1.8 Turbo,0,4.0,Tiptronic,4x4,4-5,Left wheel,Grey,6,1,0 km,Zero mileage treated as missing
+45793518,9722,,MITSUBISHI,Pajero,1995,Jeep,Yes,CNG,3.5,0,6.0,Automatic,4x4,4-5,Left wheel,White,0,1,0 km,Zero mileage treated as missing
+45675730,10976,,MERCEDES-BENZ,E 320,2000,Sedan,Yes,CNG,3.2,0,6.0,Tiptronic,Rear,4-5,Left wheel,Silver,6,1,0 km,Zero mileage treated as missing
+45767046,549,1288,NISSAN,Sentra,2007,Sedan,Yes,Petrol,2,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45768783,4391,,FORD,Transit,1992,Microbus,No,Diesel,2.5,0,4.0,Manual,Rear,4-5,Left wheel,White,0,1,0 km,Zero mileage treated as missing
+45805051,35124,1017,AUDI,Q5,2017,Jeep,Yes,Petrol,2,0,4.0,Automatic,4x4,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45813081,10000,,NISSAN,Presage,2004,Minivan,No,LPG,2.5,0,4.0,Automatic,4x4,4-5,Right-hand drive,Beige,4,1,0 km,Zero mileage treated as missing
+45798518,12544,,TOYOTA,Prius,2007,Hatchback,Yes,Petrol,1.5,0,4.0,Variator,Front,4-5,Left wheel,White,12,1,0 km,Zero mileage treated as missing
+45774495,12800,,FORD,Transit,2001,Microbus,No,Diesel,2,0,4.0,Manual,Front,2-3,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45761589,8781,,MERCEDES-BENZ,C 180,1998,Sedan,No,Petrol,1.8,0,4.0,Manual,Rear,4-5,Left wheel,Silver,2,1,0 km,Zero mileage treated as missing
+45807612,2000,3273,FORD,Explorer,2001,Jeep,No,Petrol,4,0,6.0,Automatic,4x4,4-5,Left wheel,Red,2,0,0 km,Zero mileage treated as missing
+45786987,6272,1437,OPEL,Combo,2004,Goods wagon,No,Diesel,1.7,0,4.0,Manual,Front,4-5,Left wheel,White,4,0,0 km,Zero mileage treated as missing
+45773959,26657,,BMW,335,2007,Sedan,Yes,Petrol,3,0,6.0,Manual,Rear,2-3,Left wheel,Blue,8,1,0 km,Zero mileage treated as missing
+45757543,14897,585,TOYOTA,Prius,2013,Hatchback,No,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Blue,0,0,0 km,Zero mileage treated as missing
+45816133,43905,,BMW,535,2012,Sedan,Yes,Petrol,3.0 Turbo,0,6.0,Tiptronic,Rear,4-5,Left wheel,Brown,12,1,0 km,Zero mileage treated as missing
+45783959,18817,,TOYOTA,Hilux,2004,Pickup,No,Diesel,2.5 Turbo,0,4.0,Manual,4x4,4-5,Left wheel,White,0,1,0 km,Zero mileage treated as missing
+45816542,5645,,BMW,525,1996,Sedan,No,CNG,2.5,0,6.0,Manual,Rear,4-5,Left wheel,Sky blue,2,1,0 km,Zero mileage treated as missing
+44676404,78403,,MITSUBISHI,Outlander,2020,Jeep,Yes,Petrol,2.4,0,4.0,Automatic,4x4,4-5,Left wheel,Black,12,1,0 km,Zero mileage treated as missing
+43877204,10976,1268,TOYOTA,Aqua,2012,Hatchback,No,Hybrid,1.5,0,4.0,Variator,Front,4-5,Right-hand drive,Black,2,0,0 km,Zero mileage treated as missing
+45757531,12231,87,TOYOTA,Prius,2010,Hatchback,No,Hybrid,0,0,4.0,Automatic,Front,4-5,Left wheel,Golden,0,0,0 km,Zero mileage treated as missing
+45647039,862,1481,BMW,X5,2017,Jeep,Yes,Petrol,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45656324,1176,753,HYUNDAI,Sonata,2012,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Red,0,0,0 km,Zero mileage treated as missing
+43264187,21953,,BMW,550,2012,Sedan,Yes,Petrol,4.4,0,8.0,Tiptronic,Rear,4-5,Left wheel,Black,6,1,0 km,Zero mileage treated as missing
+45792290,4704,,AUDI,A6,1998,Sedan,No,Petrol,2.4,0,6.0,Manual,Front,4-5,Left wheel,Blue,6,1,0 km,Zero mileage treated as missing
+45768501,157,784,CHEVROLET,Malibu,2017,Sedan,Yes,Petrol,1.5,0,4.0,Automatic,Front,4-5,Left wheel,Red,12,0,0 km,Zero mileage treated as missing
+45624822,8624,175,TOYOTA,Vitz,2011,Hatchback,No,Petrol,0.1,0,3.0,Automatic,Front,4-5,Right-hand drive,Black,2,0,0 km,Zero mileage treated as missing
+45797388,251,1855,DODGE,RAM,2011,Sedan,Yes,Petrol,5.7,0,8.0,Automatic,Front,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45631400,7213,915,BMW,X5,2014,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45787917,3500,,VAZ,2106,1991,Sedan,No,Petrol,1.3,0,4.0,Manual,Rear,4-5,Left wheel,White,0,1,0 km,Zero mileage treated as missing
+45804565,5331,,MAZDA,Demio,2003,Sedan,No,Petrol,1.5,0,4.0,Automatic,Front,4-5,Right-hand drive,Blue,2,1,0 km,Zero mileage treated as missing
+45767314,5331,,VOLKSWAGEN,Passat,1998,Sedan,No,Diesel,1.9 Turbo,0,4.0,Manual,Front,4-5,Left wheel,Blue,4,1,0 km,Zero mileage treated as missing
+45757709,627,924,NISSAN,Sentra,2017,Sedan,Yes,Petrol,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45552228,8154,1486,HONDA,FIT,2010,Sedan,Yes,Hybrid,1.3,0,4.0,Tiptronic,Front,4-5,Right-hand drive,Silver,2,0,0 km,Zero mileage treated as missing
+45768465,110,2225,LEXUS,GX 460,2017,Jeep,Yes,Petrol,4.6,0,8.0,Automatic,4x4,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45772103,6586,1190,TOYOTA,Tacoma,2014,Sedan,Yes,Petrol,4,0,6.0,Automatic,Rear,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45802185,15681,,BMW,328,2005,Sedan,Yes,Petrol,3,0,6.0,Tiptronic,Rear,4-5,Left wheel,Black,10,1,0 km,Zero mileage treated as missing
+45764340,10100,,MITSUBISHI,Pajero,1998,Jeep,No,Petrol,3,0,6.0,Manual,4x4,4-5,Left wheel,Blue,2,1,0 km,Zero mileage treated as missing
+45798749,20385,,MITSUBISHI,Outlander,2009,Jeep,Yes,Petrol,3,0,6.0,Tiptronic,4x4,4-5,Left wheel,Silver,10,1,0 km,Zero mileage treated as missing
+45801383,8154,,FORD,Tourneo Connect,2003,Goods wagon,No,Diesel,1.8 Turbo,0,4.0,Manual,Front,2-3,Left wheel,Blue,1,1,0 km,Zero mileage treated as missing
+45784641,3300,,VOLKSWAGEN,Golf 3,1996,Goods wagon,No,Diesel,1.7 Turbo,0,4.0,Manual,Front,4-5,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45661152,2666,1018,MERCEDES-BENZ,ML 350,2011,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45651782,706,753,HYUNDAI,Sonata,2012,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Red,0,0,0 km,Zero mileage treated as missing
+45776747,9408,,MERCEDES-BENZ,S 430,2000,Sedan,Yes,Petrol,4.3,0,8.0,Tiptronic,Rear,4-5,Left wheel,Silver,0,1,0 km,Zero mileage treated as missing
+45775425,8467,,MAZDA,MPV,2004,Minivan,No,Petrol,2.3,0,5.0,Manual,Front,4-5,Left wheel,Silver,4,1,0 km,Zero mileage treated as missing
+45788550,7840,1132,TOYOTA,Prius,2006,Sedan,No,Hybrid,1.5,0,4.0,Automatic,Front,4-5,Left wheel,Silver,6,0,0 km,Zero mileage treated as missing
+45806949,12231,,MERCEDES-BENZ,ML 320,2007,Jeep,Yes,Diesel,3.2 Turbo,0,6.0,Automatic,4x4,4-5,Left wheel,White,8,1,0 km,Zero mileage treated as missing
+45646981,627,765,MERCEDES-BENZ,GLA 250,2015,Jeep,Yes,Petrol,2,0,4.0,Automatic,4x4,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45759819,4234,,VOLKSWAGEN,Jetta,2002,Sedan,No,CNG,2,0,6.0,Manual,Front,4-5,Left wheel,Blue,6,1,0 km,Zero mileage treated as missing
+45796892,4704,,OPEL,Corsa,1997,Hatchback,No,CNG,1.4,0,4.0,Manual,Front,4-5,Left wheel,Purple,2,1,0 km,Zero mileage treated as missing
+45772720,1960,830,TOYOTA,Yaris,2019,Sedan,Yes,Petrol,1.5,0,4.0,Automatic,Front,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45816283,25716,1292,BMW,X5,2016,Jeep,Yes,Petrol,3,0,6.0,Automatic,4x4,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45806862,28225,911,MERCEDES-BENZ,C 220,2010,Sedan,Yes,Diesel,2.2 Turbo,0,4.0,Tiptronic,Rear,4-5,Left wheel,Black,6,0,0 km,Zero mileage treated as missing
+45814768,1300,,VOLKSWAGEN,T3 0000,1985,Microbus,No,Petrol,1.7,0,4.0,Manual,Rear,4-5,Left wheel,Brown,0,1,0 km,Zero mileage treated as missing
+45809816,10349,,MERCEDES-BENZ,E 320,2001,Sedan,Yes,CNG,3.2,0,6.0,Tiptronic,Rear,4-5,Left wheel,Grey,8,1,0 km,Zero mileage treated as missing
+45755941,14113,,TOYOTA,Prius,2007,Hatchback,No,Hybrid,1.5,0,4.0,Automatic,Front,4-5,Left wheel,Sky blue,4,1,0 km,Zero mileage treated as missing
+45646707,87027,1572,MERCEDES-BENZ,CLS 55 AMG,2019,Coupe,Yes,Petrol,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45764816,3293,1659,TOYOTA,Tundra,2014,Sedan,Yes,Petrol,5.7,0,8.0,Automatic,4x4,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45668904,11604,475,CHEVROLET,Volt,2012,Sedan,Yes,Plug-in Hybrid,1.4,0,4.0,Automatic,Front,4-5,Left wheel,Silver,10,0,0 km,Zero mileage treated as missing
+45794280,9408,,MERCEDES-BENZ,S 430,2000,Sedan,Yes,Petrol,4.3,0,8.0,Tiptronic,Rear,4-5,Left wheel,Silver,0,1,0 km,Zero mileage treated as missing
+45591643,14113,,TOYOTA,Prius,2006,Sedan,No,Hybrid,1.5,0,4.0,Variator,Front,4-5,Left wheel,Silver,12,1,0 km,Zero mileage treated as missing
+45760862,4391,456,TOYOTA,Avalon,2015,Sedan,Yes,Hybrid,2.5,0,4.0,Automatic,Front,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45762441,1333,585,LEXUS,CT 200h,2013,Sedan,Yes,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Red,0,0,0 km,Zero mileage treated as missing
+45647069,26971,2067,MERCEDES-BENZ,CLS 55 AMG,2019,Coupe,Yes,Petrol,4,0,8.0,Automatic,4x4,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45654431,1176,753,HYUNDAI,Sonata,2012,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Red,0,0,0 km,Zero mileage treated as missing
+45782276,4704,,HYUNDAI,Getz,2008,Hatchback,No,Petrol,1.4,0,4.0,Manual,Front,4-5,Left wheel,Blue,2,1,0 km,Zero mileage treated as missing
+45624964,7213,915,BMW,X5,2014,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45776058,6115,,OPEL,Zafira,1999,Universal,No,Petrol,1.6,0,4.0,Manual,Front,4-5,Left wheel,Black,4,1,0 km,Zero mileage treated as missing
+45794150,15681,934,SUBARU,Forester,2015,Jeep,Yes,Petrol,2.5,0,4.0,Variator,4x4,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+40423642,12544,,TOYOTA,Camry,2007,Sedan,No,Hybrid,2.4,0,4.0,Variator,Front,4-5,Left wheel,Grey,8,1,0 km,Zero mileage treated as missing
+45787560,4704,,OPEL,Vectra,1999,Sedan,No,CNG,2,0,4.0,Manual,Front,4-5,Left wheel,Blue,4,1,0 km,Zero mileage treated as missing
+45679200,5645,,MERCEDES-BENZ,E 280,1997,Sedan,No,CNG,2.8,0,6.0,Manual,Rear,4-5,Left wheel,Blue,2,1,0 km,Zero mileage treated as missing
+45773340,5959,394,TOYOTA,Camry,2014,Sedan,Yes,Hybrid,2.5,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45774608,15837,730,FORD,Escape,2016,Jeep,No,Petrol,1.6,0,4.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45332500,10036,,SUBARU,Forester,2005,Jeep,No,Petrol,2,2147483647,4.0,Tiptronic,4x4,4-5,Right-hand drive,White,12,1,2147483647 km,Suspicious 32-bit integer maximum
+45808499,862,530,MINI,Cooper S Cabrio,2013,Hatchback,Yes,Petrol,1.6,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45772903,1333,585,LEXUS,CT 200h,2013,Sedan,Yes,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Red,0,0,0 km,Zero mileage treated as missing
+45791976,7840,,GAZ,21,1964,Sedan,No,Petrol,2.4,0,4.0,Manual,Rear,4-5,Left wheel,Sky blue,0,1,0 km,Zero mileage treated as missing
+45813314,17249,1058,LEXUS,RX 350,2012,Jeep,Yes,Petrol,3.5,0,6.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45766711,3293,761,TOYOTA,Prius,2010,Jeep,Yes,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45795671,3136,,NISSAN,Almera,1996,Sedan,No,Petrol,1.4,0,4.0,Manual,Front,4-5,Left wheel,Green,5,1,0 km,Zero mileage treated as missing
+45813436,1019,1736,BMW,X6,2010,Jeep,Yes,Petrol,4.4,0,8.0,Automatic,4x4,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45766473,15681,,MERCEDES-BENZ,ML 500,2002,Jeep,Yes,CNG,5,0,8.0,Tiptronic,4x4,4-5,Left wheel,Black,12,1,0 km,Zero mileage treated as missing
+45784214,2700,,OPEL,Astra,1996,Sedan,No,LPG,2,0,4.0,Manual,Front,4-5,Left wheel,Green,2,1,0 km,Zero mileage treated as missing
+45786848,10976,988,TOYOTA,Prius,2007,Sedan,No,Hybrid,1.5,0,4.0,Variator,Front,4-5,Left wheel,Silver,10,0,0 km,Zero mileage treated as missing
+31881664,3700,,MERCEDES-BENZ,E 220 CDI,2001,Sedan,Yes,Diesel,2.2,0,4.0,Automatic,Rear,4-5,Right-hand drive,Blue,4,1,0 km,Zero mileage treated as missing
+45782659,5959,,MERCEDES-BENZ,CLK 200,2000,Coupe,Yes,Petrol,2.0 Turbo,0,6.0,Manual,Rear,2-3,Left wheel,Black,6,1,0 km,Zero mileage treated as missing
+45750735,314,629,FORD,Fiesta,2015,Sedan,Yes,Petrol,1.6,0,4.0,Automatic,Front,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45780676,10976,,FORD,Transit,1997,Microbus,No,Diesel,2.5,0,4.0,Manual,Rear,4-5,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45771414,4234,,VOLKSWAGEN,Jetta,2000,Sedan,Yes,Petrol,2.8,0,6.0,Manual,Front,4-5,Left wheel,Black,2,1,0 km,Zero mileage treated as missing
+45741264,17249,585,TOYOTA,Prius,2013,Hatchback,Yes,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45643390,34497,,BMW,X1,2013,Jeep,Yes,Petrol,2,0,8.0,Tiptronic,Front,4-5,Left wheel,White,9,1,0 km,Zero mileage treated as missing
+45809692,2195,749,HONDA,Cr-v,2014,Jeep,Yes,Petrol,2.4,0,4.0,Automatic,4x4,4-5,Left wheel,Carnelian red,12,0,0 km,Zero mileage treated as missing
+43348558,26657,,MASERATI,Quattroporte,2009,Sedan,Yes,Petrol,4,0,8.0,Tiptronic,4x4,4-5,Left wheel,Black,6,1,0 km,Zero mileage treated as missing
+44676343,94083,,MITSUBISHI,Pajero,2020,Jeep,Yes,Diesel,3.0 Turbo,0,6.0,Automatic,4x4,4-5,Left wheel,Black,12,1,0 km,Zero mileage treated as missing
+45759240,549,2455,LEXUS,GX 470,2008,Jeep,Yes,Petrol,4.7,0,8.0,Automatic,4x4,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45765690,1882,831,LEXUS,HS 250h,2011,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45645939,1019,333,FORD,Fusion,2014,Sedan,Yes,Hybrid,2,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45773942,5959,394,TOYOTA,Camry,2014,Sedan,Yes,Hybrid,2.5,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45816448,2200,,UAZ,31514,1968,Jeep,Yes,CNG,2.4,2147483647,4.0,Manual,4x4,4-5,Left wheel,Black,10,1,2147483647 km,Suspicious 32-bit integer maximum
+45772044,14269,1053,TOYOTA,Sienna,2014,Sedan,Yes,Petrol,3.5,0,6.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45805257,15053,749,TOYOTA,Camry,2014,Sedan,No,Petrol,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45767738,4704,,VOLKSWAGEN,Passat,2001,Sedan,Yes,LPG,1.8 Turbo,0,4.0,Manual,Front,4-5,Left wheel,Grey,0,1,0 km,Zero mileage treated as missing
+44874446,23834,1141,FORD,Transit,2009,Microbus,No,Diesel,2.4 Turbo,0,4.0,Manual,Rear,4-5,Left wheel,Yellow,2,0,0 km,Zero mileage treated as missing
+45793529,9408,,BMW,520,2001,Sedan,Yes,Diesel,2.0 Turbo,0,4.0,Manual,Rear,4-5,Left wheel,Silver,10,1,0 km,Zero mileage treated as missing
+45794054,13172,,FORD,Fusion,2010,Sedan,No,Petrol,2.5,0,4.0,Automatic,Front,4-5,Left wheel,Red,6,1,0 km,Zero mileage treated as missing
+45797202,6272,,OPEL,Astra,2000,Goods wagon,No,Diesel,2.0 Turbo,0,4.0,Manual,Front,4-5,Left wheel,Silver,2,1,0 km,Zero mileage treated as missing
+45814561,10036,,NISSAN,Tiida,2005,Hatchback,Yes,Petrol,1.5,0,4.0,Automatic,Front,4-5,Left wheel,Silver,4,1,0 km,Zero mileage treated as missing
+45645423,2666,1018,MERCEDES-BENZ,ML 350,2011,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45656224,706,751,HYUNDAI,Sonata,2013,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45775556,4234,,OPEL,Corsa,2000,Hatchback,No,Petrol,1.2,0,4.0,Manual,Front,2-3,Left wheel,Black,2,1,0 km,Zero mileage treated as missing
+45813477,11917,,FORD,Transit,1998,Microbus,No,Diesel,2.5 Turbo,0,6.0,Manual,Rear,>5,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45794605,7213,,TOYOTA,Vitz,2005,Hatchback,No,Petrol,1,0,3.0,Automatic,Front,4-5,Right-hand drive,Silver,4,1,0 km,Zero mileage treated as missing
+45749193,4234,,MERCEDES-BENZ,E 230,1995,Sedan,Yes,CNG,2.3,0,4.0,Manual,Rear,4-5,Left wheel,Blue,2,1,0 km,Zero mileage treated as missing
+45761546,2500,,VOLKSWAGEN,Golf,1998,Sedan,No,Petrol,1.6,0,4.0,Manual,Front,4-5,Left wheel,Black,2,1,0 km,Zero mileage treated as missing
+45806138,3763,,VOLKSWAGEN,Passat,1999,Sedan,No,Petrol,1.8 Turbo,0,4.0,Tiptronic,Front,4-5,Left wheel,Black,4,1,0 km,Zero mileage treated as missing
+44063459,7500,1031,NISSAN,Note,2013,Hatchback,No,Petrol,1.2,0,3.0,Variator,Front,4-5,Right-hand drive,Grey,2,0,0 km,Zero mileage treated as missing
+45328661,74639,,MITSUBISHI,L 200,2019,Pickup,No,Diesel,2.5 Turbo,0,4.0,Manual,4x4,4-5,Left wheel,Grey,4,1,0 km,Zero mileage treated as missing
+45788431,18189,,HYUNDAI,Sonata,2011,Sedan,Yes,Petrol,2.4,0,1.0,Tiptronic,Rear,4-5,Left wheel,Silver,12,1,0 km,Zero mileage treated as missing
+45796472,800,,VAZ,2109,1990,Sedan,No,Petrol,1.5,0,4.0,Manual,Front,4-5,Left wheel,Blue,0,1,0 km,Zero mileage treated as missing
+45664442,784,917,BMW,X5,2013,Sedan,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45791770,11917,,TOYOTA,Prius,2008,Hatchback,No,Hybrid,1.5,0,4.0,Automatic,Front,4-5,Left wheel,Grey,6,1,0 km,Zero mileage treated as missing
+44839957,23834,,BMW,328,2012,Sedan,Yes,Petrol,2.0 Turbo,0,6.0,Tiptronic,Rear,4-5,Left wheel,Grey,6,1,0 km,Zero mileage treated as missing
+45769023,5331,,NISSAN,March,2002,Sedan,No,Petrol,1.2,0,4.0,Automatic,Front,4-5,Right-hand drive,Yellow,2,1,0 km,Zero mileage treated as missing
+45784404,4704,,HONDA,Civic,1992,Sedan,No,Petrol,1.5,0,4.0,Manual,Front,4-5,Left wheel,White,0,1,0 km,Zero mileage treated as missing
+45794537,21953,,BMW,530,2004,Sedan,Yes,Petrol,3,0,6.0,Tiptronic,Rear,4-5,Left wheel,Black,10,1,0 km,Zero mileage treated as missing
+45813591,706,579,TOYOTA,RAV 4,2017,Jeep,Yes,Hybrid,2.5,0,4.0,Automatic,4x4,4-5,Left wheel,Blue,12,0,0 km,Zero mileage treated as missing
+45774892,5331,,MERCEDES-BENZ,C 180,1996,Sedan,No,CNG,1.8,0,4.0,Manual,Rear,4-5,Left wheel,Red,4,1,0 km,Zero mileage treated as missing
+44921503,13172,,TOYOTA,Prius,2007,Hatchback,No,Petrol,1.5,0,4.0,Automatic,Front,>5,Left wheel,Blue,4,1,0 km,Zero mileage treated as missing
+45653305,1019,333,FORD,Fusion,2014,Sedan,Yes,Hybrid,2,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45763169,5645,,OPEL,Corsa,2003,Sedan,No,Petrol,1,0,3.0,Manual,Front,2-3,Left wheel,Silver,2,1,0 km,Zero mileage treated as missing
+45798209,10976,,KIA,Sorento,2004,Jeep,Yes,LPG,2.4,0,4.0,Manual,4x4,4-5,Left wheel,Black,8,1,0 km,Zero mileage treated as missing
+45660665,706,751,HYUNDAI,Sonata,2013,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45805497,5018,,OPEL,Corsa,2001,Hatchback,No,Petrol,1.4,0,4.0,Automatic,Front,4-5,Right-hand drive,Silver,2,1,0 km,Zero mileage treated as missing
+45776655,31361,,MERCEDES-BENZ,Sprinter,2005,Microbus,Yes,Diesel,2.2 Turbo,0,4.0,Manual,Rear,4-5,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45785791,21953,,LAND ROVER,Land Rover Sport,2006,Jeep,Yes,Diesel,2.7,0,6.0,Automatic,4x4,4-5,Left wheel,Black,12,1,0 km,Zero mileage treated as missing
+45810884,12544,1832,MERCEDES-BENZ,Sprinter,2005,Microbus,No,Diesel,2.2 Turbo,0,5.0,Manual,Rear,2-3,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45813303,392,831,KIA,Optima,2011,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45791836,16151,382,FORD,C-MAX,2015,Hatchback,No,Plug-in Hybrid,2,0,4.0,Automatic,Front,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45796360,10976,308,TOYOTA,Prius,2014,Hatchback,Yes,Hybrid,1.8,0,4.0,Variator,Front,4-5,Left wheel,White,6,0,0 km,Zero mileage treated as missing
+45760385,188,333,SUBARU,XV,2014,Jeep,Yes,Hybrid,2,0,4.0,Automatic,4x4,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45756872,470,382,FORD,Fusion,2015,Sedan,Yes,Hybrid,2,0,4.0,Automatic,Front,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45793669,7683,,NISSAN,Note,2005,Hatchback,No,Petrol,1.5,0,4.0,Automatic,Front,4-5,Right-hand drive,Grey,4,1,0 km,Zero mileage treated as missing
+45772362,392,585,HYUNDAI,Elantra,2013,Jeep,Yes,Petrol,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45788962,500,,NISSAN,Tiida,2007,Hatchback,Yes,Petrol,1.8,0,4.0,Variator,Front,4-5,Right-hand drive,Grey,6,1,0 km,Zero mileage treated as missing
+45652524,2666,1018,MERCEDES-BENZ,ML 350,2011,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45801230,6272,,BMW,318 318,1998,Sedan,No,Petrol,1.8,0,4.0,Manual,Rear,4-5,Left wheel,Silver,4,1,0 km,Zero mileage treated as missing
+45811143,23834,,NISSAN,Silvia,1999,Coupe,Yes,Petrol,2.0 Turbo,0,4.0,Manual,Rear,2-3,Right-hand drive,White,2,1,0 km,Zero mileage treated as missing
+45625933,7213,915,BMW,X5,2014,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45793351,3450,,OPEL,Vectra,1996,Sedan,No,Petrol,2,0,4.0,Manual,Front,4-5,Left wheel,Green,4,1,0 km,Zero mileage treated as missing
+45757668,6743,,OPEL,Astra gi,1999,Goods wagon,No,CNG,1.6,0,4.0,Manual,Front,4-5,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+37596022,23521,,FIAT,500 Abarth,2018,Hatchback,Yes,Petrol,1.4 Turbo,0,4.0,Variator,Front,2-3,Left wheel,Black,12,1,0 km,Zero mileage treated as missing
+45525725,19757,,KIA,Optima,2014,Sedan,No,Hybrid,2.4,0,4.0,Tiptronic,Front,4-5,Left wheel,Blue,12,1,0 km,Zero mileage treated as missing
+45787239,11604,,MERCEDES-BENZ,GL 500,2005,Sedan,Yes,Petrol,5,0,8.0,Tiptronic,Rear,4-5,Left wheel,Black,8,1,0 km,Zero mileage treated as missing
+45773208,627,562,CHEVROLET,Cruze,2015,Sedan,Yes,Petrol,1.4,0,4.0,Automatic,Front,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45793537,3763,,VOLKSWAGEN,Golf,1996,Sedan,No,Petrol,2,0,4.0,Manual,Front,4-5,Left wheel,Silver,0,1,0 km,Zero mileage treated as missing
+45769463,6429,749,HYUNDAI,Tucson,2014,Jeep,Yes,Petrol,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45808156,2200,,VAZ,2106,1997,Sedan,No,Diesel,1.9 Turbo,0,4.0,Manual,Front,4-5,Left wheel,Green,2,1,0 km,Zero mileage treated as missing
+45794554,9408,,MITSUBISHI,Eclipse,2003,Coupe,Yes,Petrol,3,0,6.0,Manual,Front,2-3,Left wheel,Grey,6,1,0 km,Zero mileage treated as missing
+45720083,5331,,OPEL,Astra,2000,Coupe,No,Petrol,1.6,0,4.0,Manual,Front,2-3,Left wheel,Blue,6,1,0 km,Zero mileage treated as missing
+45795547,15053,528,FORD,Escape,2014,Jeep,No,Petrol,1.6,0,4.0,Automatic,4x4,4-5,Left wheel,Blue,0,0,0 km,Zero mileage treated as missing
+45815175,314,2070,TOYOTA,4Runner,2018,Jeep,Yes,Petrol,4,0,6.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45792747,4600,,BMW,528,1996,Sedan,Yes,Petrol,2.8,0,6.0,Manual,Rear,4-5,Left wheel,Silver,4,1,0 km,Zero mileage treated as missing
+45661008,784,917,BMW,X5,2013,Sedan,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45640532,282,333,FORD,Fusion,2014,Sedan,Yes,Hybrid,2,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45651733,2666,1018,MERCEDES-BENZ,ML 350,2011,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45781673,2000,,VOLKSWAGEN,Golf,1986,Coupe,No,Petrol,1.8,0,4.0,Manual,Front,2-3,Left wheel,Green,0,1,0 km,Zero mileage treated as missing
+45804020,18189,456,LEXUS,ES 300,2015,Hatchback,Yes,Hybrid,2.5,0,6.0,Tiptronic,Rear,4-5,Left wheel,Black,8,0,0 km,Zero mileage treated as missing
+45809333,1098,1018,AUDI,A6,2011,Sedan,Yes,Petrol,3,0,6.0,Automatic,4x4,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45771430,13799,308,FORD,C-MAX,2014,Hatchback,No,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45776726,3800,,OPEL,Vectra b,1997,Sedan,No,CNG,1.6,0,4.0,Manual,Front,4-5,Left wheel,Green,2,1,0 km,Zero mileage treated as missing
+45788407,10976,,NISSAN,X-Terra,2003,Jeep,No,Petrol,3.3,0,6.0,Automatic,4x4,4-5,Left wheel,Silver,6,1,0 km,Zero mileage treated as missing
+45765646,6586,1190,TOYOTA,Tacoma,2014,Sedan,Yes,Petrol,4,0,6.0,Automatic,Rear,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45778143,5018,,VOLKSWAGEN,Passat,2003,Sedan,Yes,Petrol,1.8 Turbo,0,4.0,Automatic,Front,4-5,Left wheel,Black,4,1,0 km,Zero mileage treated as missing
+45802668,11917,,VOLKSWAGEN,Jetta,2005,Sedan,Yes,CNG,2.5,0,5.0,Tiptronic,Front,4-5,Left wheel,Silver,8,1,0 km,Zero mileage treated as missing
+45781417,5959,,VOLKSWAGEN,Bora,2000,Sedan,No,Diesel,1.9 Turbo,0,4.0,Manual,Front,4-5,Left wheel,Silver,4,1,0 km,Zero mileage treated as missing
+45647822,784,917,BMW,X5,2013,Sedan,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45779591,15524,528,FORD,Escape,2014,Jeep,No,Petrol,1.6,0,4.0,Automatic,4x4,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45797339,470,1017,HONDA,Civic,2017,Sedan,Yes,Petrol,2,0,4.0,Automatic,Front,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+37779467,13000,,MERCEDES-BENZ,Sprinter 308 CDI,2003,Microbus,No,Diesel,2.2,0,4.0,Manual,Rear,4-5,Left wheel,White,4,1,0 km,Zero mileage treated as missing
+45754857,4391,1053,ACURA,RDX,2014,Jeep,Yes,Petrol,3.5,0,6.0,Automatic,Front,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45773791,1646,779,TOYOTA,Camry,2013,Sedan,Yes,Petrol,2.5,0,4.0,Automatic,Front,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45647798,10349,915,BMW,X5,2014,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45805001,64604,1493,LEXUS,RX 350,2016,Jeep,No,Petrol,3.5,0,6.0,Automatic,4x4,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+44588603,5331,,FORD,Galaxy,1999,Minivan,No,Diesel,1.8,0,1.0,Manual,Rear,4-5,Left wheel,White,0,1,0 km,Zero mileage treated as missing
+45766742,3500,,MERCEDES-BENZ,C 180,1995,Sedan,No,Petrol,2.2,0,4.0,Manual,Rear,4-5,Left wheel,Red,0,1,0 km,Zero mileage treated as missing
+45648513,549,1058,TOYOTA,Highlander,2012,Jeep,Yes,Hybrid,3.5,0,6.0,Automatic,4x4,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45648159,392,831,HYUNDAI,Sonata,2011,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45757571,862,394,TOYOTA,Camry,2014,Sedan,Yes,Hybrid,2.5,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45773285,10976,2715,CHEVROLET,Silverado,2018,Sedan,Yes,Petrol,5.3,0,8.0,Automatic,Front,4-5,Left wheel,Blue,12,0,0 km,Zero mileage treated as missing
+45651695,392,831,HYUNDAI,Sonata,2011,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45788396,9722,,FORD,Transit,2003,Microbus,No,Diesel,2.0 Turbo,0,4.0,Manual,Front,4-5,Left wheel,Red,2,1,0 km,Zero mileage treated as missing
+44063175,18000,1552,TOYOTA,Sienta,2015,Minivan,No,Hybrid,1.5,0,4.0,Automatic,Front,4-5,Right-hand drive,White,2,0,0 km,Zero mileage treated as missing
+45773874,1019,1307,CHRYSLER,Town and Country,2015,Sedan,Yes,Petrol,3.6,0,6.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45479836,14113,,MERCEDES-BENZ,Vito,2005,Minivan,No,Diesel,2.2 Turbo,0,4.0,Manual,Rear,>5,Left wheel,White,4,1,0 km,Zero mileage treated as missing
+45760360,12544,,FORD,Transit,2000,Microbus,No,Diesel,2.4 Turbo,0,4.0,Manual,Rear,>5,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45654368,392,831,HYUNDAI,Sonata,2011,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45224267,21012,,FORD,C-MAX,2015,Sedan,No,Hybrid,2,0,4.0,Automatic,Front,4-5,Left wheel,Black,8,1,0 km,Zero mileage treated as missing
+45808282,2352,586,HYUNDAI,Elantra,2012,Sedan,Yes,Petrol,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45811212,13172,,TOYOTA,Prius,2008,Sedan,No,Hybrid,1.6,0,4.0,Automatic,Front,4-5,Left wheel,Silver,6,1,0 km,Zero mileage treated as missing
+44950219,8781,,MITSUBISHI,Airtrek,2002,Jeep,No,CNG,2,0,4.0,Tiptronic,4x4,4-5,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45771510,110,2225,LEXUS,GX 460,2017,Jeep,Yes,Petrol,4.6,0,8.0,Automatic,4x4,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45773342,470,382,FORD,Fusion,2015,Sedan,Yes,Hybrid,2,0,4.0,Automatic,Front,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45762319,15681,,TOYOTA,Prius,2008,Sedan,No,Petrol,2,2147483647,4.0,Automatic,Front,4-5,Left wheel,Blue,0,1,2147483647 km,Suspicious 32-bit integer maximum
+45786490,2979,,OPEL,Vectra,1995,Sedan,No,Petrol,2,0,4.0,Manual,Front,4-5,Left wheel,Blue,0,1,0 km,Zero mileage treated as missing
+45787209,5018,,OPEL,Astra,1998,Sedan,Yes,Petrol,1.6,0,4.0,Manual,Front,2-3,Left wheel,Silver,2,1,0 km,Zero mileage treated as missing
+45788554,13485,,MERCEDES-BENZ,Sprinter,2005,Microbus,No,Diesel,2.2 Turbo,0,4.0,Manual,Rear,2-3,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45640890,8624,915,BMW,X5,2014,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45646908,784,917,BMW,X5,2013,Sedan,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45795275,75300,830,SUZUKI,Jimny GLX,2019,Jeep,No,Petrol,1.5,0,4.0,Automatic,4x4,2-3,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45798498,2998,,PEUGEOT,206 CC,2003,Hatchback,Yes,Petrol,1.6,0,4.0,Manual,Front,2-3,Right-hand drive,Silver,2,1,0 km,Zero mileage treated as missing
+45751087,21953,,MERCEDES-BENZ,Vito,2008,Minivan,No,Diesel,2.2 Turbo,0,4.0,Manual,Front,4-5,Right-hand drive,Silver,0,1,0 km,Zero mileage treated as missing
+45767378,3293,761,TOYOTA,Prius,2010,Jeep,Yes,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45776951,11604,,JEEP,Liberty,2003,Jeep,Yes,Petrol,2.4,0,4.0,Manual,4x4,4-5,Left wheel,Blue,8,1,0 km,Zero mileage treated as missing
+45757536,12000,640,KIA,Optima,2013,Sedan,Yes,Petrol,2,0,4.0,Tiptronic,Front,4-5,Left wheel,Grey,0,0,0 km,Zero mileage treated as missing
+45793390,15681,,MERCEDES-BENZ,E 220 211,2008,Sedan,Yes,Diesel,2.2 Turbo,0,4.0,Automatic,Rear,4-5,Left wheel,Beige,8,1,0 km,Zero mileage treated as missing
+45813703,470,1661,JAGUAR,XF,2010,Sedan,Yes,Petrol,4.2,0,8.0,Automatic,Rear,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45774627,16308,730,FORD,Escape,2016,Jeep,No,Petrol,1.6,0,4.0,Automatic,4x4,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45715432,12544,586,HYUNDAI,Elantra,2012,Sedan,Yes,Petrol,1.8,0,4.0,Tiptronic,Front,4-5,Left wheel,Grey,10,0,0 km,Zero mileage treated as missing
+45664740,1176,753,HYUNDAI,Sonata,2012,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Red,0,0,0 km,Zero mileage treated as missing
+45766621,470,1024,TOYOTA,Camry,2010,Sedan,Yes,Petrol,2.5,0,4.0,Automatic,Front,4-5,Left wheel,Red,12,0,0 km,Zero mileage treated as missing
+45773678,5959,394,TOYOTA,Camry,2014,Sedan,Yes,Hybrid,2.5,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45805297,3450,,MERCEDES-BENZ,E 260,1992,Sedan,No,CNG,2.6,0,6.0,Manual,Rear,4-5,Left wheel,Beige,4,1,0 km,Zero mileage treated as missing
+45771101,470,583,NISSAN,Juke,2011,Jeep,Yes,Petrol,1.6,0,4.0,Automatic,Front,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45809401,3136,1058,HONDA,Odyssey,2012,Sedan,Yes,Petrol,3.5,0,6.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45789321,8154,,MAZDA,Verisa,2005,Sedan,Yes,Petrol,1.5,0,4.0,Automatic,4x4,4-5,Right-hand drive,Carnelian red,4,1,0 km,Zero mileage treated as missing
+45791597,11917,,MERCEDES-BENZ,E 320,2003,Sedan,Yes,CNG,3.2,0,6.0,Automatic,Rear,4-5,Left wheel,Silver,8,1,0 km,Zero mileage treated as missing
+45787679,7840,,FORD,Transit,1996,Microbus,No,Diesel,2.5,0,4.0,Manual,Rear,4-5,Left wheel,White,0,1,0 km,Zero mileage treated as missing
+45661670,1646,1053,MERCEDES-BENZ,ML 350,2014,Jeep,Yes,Diesel,3.5,0,6.0,Automatic,4x4,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45773126,314,2472,JAGUAR,S-type,2003,Sedan,Yes,Petrol,3,0,6.0,Automatic,Rear,4-5,Left wheel,Blue,12,0,0 km,Zero mileage treated as missing
+45813053,10000,,NISSAN,Presage,2004,Minivan,No,CNG,2.5,0,4.0,Automatic,4x4,4-5,Right-hand drive,Beige,4,1,0 km,Zero mileage treated as missing
+45624733,10192,1187,HONDA,FIT,2014,Hatchback,No,Hybrid,1.4 Turbo,0,4.0,Automatic,Front,4-5,Right-hand drive,Yellow,2,0,0 km,Zero mileage treated as missing
+45811790,9500,,MERCEDES-BENZ,E 320,2000,Sedan,Yes,Petrol,3.2,0,6.0,Tiptronic,Rear,4-5,Left wheel,Black,0,1,0 km,Zero mileage treated as missing
+45805892,6899,,VOLKSWAGEN,Passat,2001,Sedan,No,CNG,1.8 Turbo,0,4.0,Manual,Front,4-5,Left wheel,Blue,4,1,0 km,Zero mileage treated as missing
+45808764,7056,1668,DODGE,RAM,2012,Sedan,Yes,Petrol,5.7,0,8.0,Automatic,Front,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45776413,4861,,OPEL,Astra,1999,Universal,No,Diesel,2.0 Turbo,0,4.0,Automatic,Front,4-5,Left wheel,Silver,4,1,0 km,Zero mileage treated as missing
+45809363,1803,749,HYUNDAI,Sonata,2014,Sedan,Yes,Petrol,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Blue,12,0,0 km,Zero mileage treated as missing
+45816446,6272,,OPEL,Astra,2000,Sedan,Yes,CNG,2,0,4.0,Manual,Front,4-5,Left wheel,Blue,6,1,0 km,Zero mileage treated as missing
+45761031,470,583,NISSAN,Juke,2011,Jeep,Yes,Petrol,1.6,0,4.0,Automatic,Front,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45789481,14500,765,KIA,Optima,2015,Sedan,Yes,Petrol,2,0,4.0,Tiptronic,Front,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45484768,14113,934,TOYOTA,Camry,2015,Sedan,No,Petrol,2.5,0,4.0,Tiptronic,Front,4-5,Left wheel,Black,8,0,0 km,Zero mileage treated as missing
+45791962,3293,891,HYUNDAI,Elantra,2016,Sedan,Yes,Petrol,2,0,4.0,Automatic,Front,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45802281,8311,,VOLKSWAGEN,Passat,2006,Sedan,Yes,Petrol,2.0 Turbo,0,8.0,Automatic,Front,4-5,Left wheel,Silver,8,1,0 km,Zero mileage treated as missing
+45651671,706,751,HYUNDAI,Sonata,2013,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45700586,6586,706,SUBARU,Stella,2011,Hatchback,No,Petrol,0.7,0,3.0,Variator,Front,4-5,Right-hand drive,Golden,2,0,0 km,Zero mileage treated as missing
+45813065,6500,,NISSAN,Presage,2004,Minivan,No,Petrol,2.5,0,4.0,Automatic,Front,4-5,Right-hand drive,White,4,1,0 km,Zero mileage treated as missing
+45755504,862,784,HONDA,Civic,2017,Sedan,Yes,Petrol,1.5,0,4.0,Automatic,Front,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45769859,110,2225,LEXUS,GX 460,2017,Jeep,Yes,Petrol,4.6,0,8.0,Automatic,4x4,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45757231,4234,900,CHRYSLER,200,2015,Sedan,Yes,Petrol,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45784433,6899,,MERCEDES-BENZ,E 200,1998,Sedan,Yes,Petrol,2,0,4.0,Automatic,Rear,4-5,Left wheel,Silver,4,1,0 km,Zero mileage treated as missing
+44489566,17000,1488,NISSAN,Note,2016,Hatchback,Yes,Hybrid,1.2 Turbo,0,3.0,Variator,Front,4-5,Right-hand drive,White,2,0,0 km,Zero mileage treated as missing
+45806768,6586,690,HONDA,FIT,2016,Hatchback,Yes,Petrol,1.5,0,4.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45763365,1019,765,HYUNDAI,Tucson,2015,Jeep,Yes,Petrol,2,0,4.0,Automatic,Front,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45759306,20385,,BMW,335 ტურბო,2007,Sedan,Yes,Petrol,3.5 Turbo,0,6.0,Tiptronic,Rear,4-5,Left wheel,Blue,8,1,0 km,Zero mileage treated as missing
+45652867,392,831,HYUNDAI,Sonata,2011,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45773531,5959,394,TOYOTA,Camry,2014,Sedan,Yes,Hybrid,2.5,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45765428,6586,1190,TOYOTA,Tacoma,2014,Sedan,Yes,Petrol,4,0,6.0,Automatic,Rear,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45791780,26657,1399,LEXUS,RX 450,2010,Jeep,No,Hybrid,3.5,0,6.0,Automatic,4x4,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45525043,13485,,TOYOTA,Prius,2009,Sedan,No,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,White,12,1,0 km,Zero mileage treated as missing
+45798734,7840,,MERCEDES-BENZ,E 320,2002,Sedan,Yes,Diesel,3.2 Turbo,0,8.0,Tiptronic,Rear,4-5,Left wheel,Blue,6,1,0 km,Zero mileage treated as missing
+45801624,11604,586,TOYOTA,Prius,2012,Hatchback,Yes,Hybrid,1.8,0,4.0,Variator,Front,4-5,Left wheel,Black,10,0,0 km,Zero mileage treated as missing
+45810508,17249,,MERCEDES-BENZ,E 220,2007,Sedan,No,Diesel,2.2 Turbo,0,4.0,Automatic,Rear,4-5,Left wheel,Black,0,1,0 km,Zero mileage treated as missing
+45776844,10000,,MERCEDES-BENZ,ML 320,1999,Jeep,Yes,CNG,3.5,0,6.0,Automatic,4x4,4-5,Left wheel,Black,2,1,0 km,Zero mileage treated as missing
+45808533,941,831,KIA,Sorento,2011,Jeep,Yes,Petrol,2.4,0,4.0,Automatic,4x4,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45769300,110,2225,LEXUS,GX 460,2017,Jeep,Yes,Petrol,4.6,0,8.0,Automatic,4x4,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45650333,549,1058,TOYOTA,Highlander,2012,Jeep,Yes,Hybrid,3.5,0,6.0,Automatic,4x4,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45813148,392,761,TOYOTA,Prius,2010,Hatchback,Yes,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45741520,16621,,MITSUBISHI,Lancer GTS,2009,Sedan,Yes,Petrol,2.4,0,4.0,Variator,Front,4-5,Left wheel,Blue,8,1,0 km,Zero mileage treated as missing
+45571485,8467,,MERCEDES-BENZ,E 220,1998,Sedan,No,Diesel,2.2,0,4.0,Manual,Rear,4-5,Left wheel,Silver,6,1,0 km,Zero mileage treated as missing
+45806602,4234,333,FORD,C-MAX,2014,Hatchback,Yes,Hybrid,2,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45795054,7840,,BMW,318,2000,Sedan,Yes,Petrol,2,0,4.0,Manual,Rear,4-5,Left wheel,Grey,4,1,0 km,Zero mileage treated as missing
+45648379,9408,1267,TOYOTA,Aqua,2013,Hatchback,No,Hybrid,1.5,0,4.0,Variator,Front,4-5,Right-hand drive,Red,5,0,0 km,Zero mileage treated as missing
+45772853,4547,1017,KIA,Avella,2017,Sedan,Yes,Petrol,2,0,4.0,Automatic,Front,4-5,Left wheel,Blue,12,0,0 km,Zero mileage treated as missing
+45771257,941,1493,HONDA,Pilot,2016,Jeep,Yes,Petrol,3.5,0,6.0,Automatic,4x4,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45756579,8467,,OPEL,Zafira,1999,Minivan,No,LPG,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,1,0 km,Zero mileage treated as missing
+45773479,1646,779,TOYOTA,Camry,2013,Sedan,Yes,Petrol,2.5,0,4.0,Automatic,Front,4-5,Left wheel,Silver,12,0,0 km,Zero mileage treated as missing
+45816623,1700,,VAZ,2106,1988,Sedan,No,Petrol,1.6,0,2.0,Manual,Front,4-5,Left wheel,Black,2,1,0 km,Zero mileage treated as missing
+45787126,1150,,VAZ,2111,1980,Sedan,No,Petrol,1.1,0,4.0,Manual,Rear,4-5,Left wheel,White,0,1,0 km,Zero mileage treated as missing
+45785275,4077,1369,BMW,316 1995,1995,Sedan,No,Petrol,1.6,0,4.0,Manual,Rear,4-5,Left wheel,Red,4,0,0 km,Zero mileage treated as missing
+45651249,34811,690,LEXUS,RX 450,2016,Jeep,Yes,Hybrid,3.5,0,6.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45808601,1960,777,TOYOTA,Camry,2014,Sedan,Yes,Petrol,2.5,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45816268,1176,1736,BMW,X6,2010,Jeep,Yes,Petrol,4.4,0,8.0,Automatic,4x4,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45813168,300,,MERCEDES-BENZ,Sprinter,2020,Microbus,No,Petrol,0.1,0,1.0,Manual,Rear,4-5,Left wheel,Beige,0,1,0 km,Zero mileage treated as missing
+45539071,10349,988,TOYOTA,Prius,2007,Hatchback,No,Hybrid,1.5,0,4.0,Automatic,Front,4-5,Left wheel,Green,8,0,0 km,Zero mileage treated as missing
+45806547,6429,463,TOYOTA,Prius,2018,Hatchback,Yes,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45743608,7150,,NISSAN,Tiida,2005,Hatchback,No,Petrol,1.5,0,4.0,Variator,Front,4-5,Right-hand drive,Black,6,1,0 km,Zero mileage treated as missing
+45791559,3000,,VOLKSWAGEN,Polo,1995,Sedan,No,Petrol,1.4,0,4.0,Manual,Front,2-3,Left wheel,Blue,2,1,0 km,Zero mileage treated as missing
+45801022,5331,,SUBARU,Forester,2001,Universal,No,Petrol,2.0 Turbo,0,4.0,Automatic,4x4,4-5,Right-hand drive,Silver,2,1,0 km,Zero mileage treated as missing
+45794573,1882,3112,HONDA,FIT,2001,Hatchback,No,Petrol,1.3,0,6.0,Automatic,Front,4-5,Right-hand drive,White,4,0,0 km,Zero mileage treated as missing
+45654595,34811,690,LEXUS,RX 450,2016,Jeep,Yes,Hybrid,3.5,0,6.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45787078,20385,,FORD,Transit,2007,Microbus,No,Diesel,2.4,0,2.0,Manual,Front,4-5,Left wheel,Silver,0,1,0 km,Zero mileage treated as missing
+45768035,5488,,MERCEDES-BENZ,200,2000,Sedan,No,CNG,2,0,4.0,Manual,Rear,4-5,Left wheel,Black,2,1,0 km,Zero mileage treated as missing
+45703501,9408,640,FORD,Fusion,2013,Sedan,Yes,Hybrid,2,0,4.0,Automatic,Front,4-5,Left wheel,Golden,8,0,0 km,Zero mileage treated as missing
+45730616,2587,474,CHEVROLET,Volt,2013,Hatchback,Yes,Hybrid,1.4,0,4.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45814686,27500,,MERCEDES-BENZ,Vito,2008,Minivan,No,Diesel,2.2 Turbo,0,4.0,Manual,Rear,4-5,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45770576,4704,,VOLKSWAGEN,Golf,1997,Coupe,No,Petrol,1.8,0,4.0,Manual,Front,2-3,Left wheel,Black,2,1,0 km,Zero mileage treated as missing
+45780123,9408,,TOYOTA,Prius,2005,Sedan,No,Petrol,1.5,0,4.0,Automatic,Front,4-5,Left wheel,White,6,1,0 km,Zero mileage treated as missing
+45750668,6429,1055,FORD,Explorer,2013,Jeep,Yes,Petrol,3.5,0,6.0,Automatic,Front,4-5,Left wheel,Purple,12,0,0 km,Zero mileage treated as missing
+45773477,8781,,MERCEDES-BENZ,C 180,1999,Sedan,No,Petrol,1.8,0,4.0,Manual,Rear,4-5,Left wheel,Blue,4,1,0 km,Zero mileage treated as missing
+45788150,12500,,MERCEDES-BENZ,E 320,1999,Sedan,No,Diesel,3.2 Turbo,0,6.0,Automatic,Rear,4-5,Left wheel,Silver,0,1,0 km,Zero mileage treated as missing
+45659047,2666,1018,MERCEDES-BENZ,ML 350,2011,Jeep,Yes,Diesel,3,0,6.0,Automatic,4x4,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45779745,15053,781,CHEVROLET,Cruze,2018,Sedan,No,Petrol,1.4,0,4.0,Automatic,Front,4-5,Left wheel,Black,0,0,0 km,Zero mileage treated as missing
+45652694,1019,333,FORD,Fusion,2014,Sedan,Yes,Hybrid,2,0,4.0,Automatic,Front,4-5,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45756044,17249,441,KIA,Optima,2015,Sedan,No,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+45809725,4391,1058,TOYOTA,Camry,2012,Sedan,Yes,Petrol,3.5,0,6.0,Automatic,Front,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45804813,5959,,BMW,320,2002,Hatchback,No,Petrol,2,0,4.0,Manual,Rear,2-3,Left wheel,Grey,4,1,0 km,Zero mileage treated as missing
+45795370,10036,,BMW,330,2003,Sedan,Yes,Petrol,3,0,6.0,Manual,Rear,4-5,Left wheel,Black,6,1,0 km,Zero mileage treated as missing
+45797483,470,900,CHRYSLER,200,2015,Sedan,Yes,Petrol,2.4,0,4.0,Automatic,Front,4-5,Left wheel,White,12,0,0 km,Zero mileage treated as missing
+45750636,314,1172,NISSAN,Murano,2011,Jeep,Yes,Petrol,3.5,0,6.0,Automatic,4x4,4-5,Left wheel,Black,12,0,0 km,Zero mileage treated as missing
+45798554,6899,,MERCEDES-BENZ,A 160,2004,Hatchback,No,Petrol,1.6,0,4.0,Tiptronic,Front,4-5,Left wheel,Black,6,1,0 km,Zero mileage treated as missing
+45759889,23521,,BMW,530,2009,Sedan,Yes,Diesel,3.0 Turbo,0,6.0,Tiptronic,Rear,4-5,Left wheel,Black,12,1,0 km,Zero mileage treated as missing
+45644960,549,1058,TOYOTA,Highlander,2012,Jeep,Yes,Hybrid,3.5,0,6.0,Automatic,4x4,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45789486,12600,640,KIA,Optima,2013,Sedan,Yes,Petrol,2,0,4.0,Tiptronic,Front,4-5,Left wheel,White,0,0,0 km,Zero mileage treated as missing
+44994621,13172,,VOLKSWAGEN,CC,2010,Sedan,Yes,Petrol,2,0,4.0,Tiptronic,Rear,4-5,Left wheel,White,4,1,0 km,Zero mileage treated as missing
+45779799,17249,1202,HYUNDAI,Sonata,2017,Sedan,No,Petrol,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Grey,0,0,0 km,Zero mileage treated as missing
+45785915,11604,,MERCEDES-BENZ,Sprinter,2002,Microbus,No,Diesel,2.2 Turbo,0,4.0,Manual,Rear,>5,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45549637,17876,642,VOLKSWAGEN,Golf,2012,Hatchback,No,Diesel,2.0 Turbo,0,4.0,Manual,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45648267,706,753,HYUNDAI,Sonata,2012,Sedan,Yes,Hybrid,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Red,0,0,0 km,Zero mileage treated as missing
+45561360,9408,,MITSUBISHI,Minica,2006,Pickup,No,Petrol,0.7,0,3.0,Manual,4x4,2-3,Right-hand drive,White,0,1,0 km,Zero mileage treated as missing
+45815566,8467,,MERCEDES-BENZ,E 280,1999,Sedan,Yes,Petrol,2.8,0,6.0,Manual,Rear,4-5,Left wheel,Blue,6,1,0 km,Zero mileage treated as missing
+45810739,8800,,MERCEDES-BENZ,C 240,2000,Hatchback,Yes,CNG,2.4,0,4.0,Manual,Front,4-5,Left wheel,Carnelian red,2,1,0 km,Zero mileage treated as missing
+45781786,4500,,VOLVO,S70,1998,Sedan,No,Petrol,2.4,0,5.0,Automatic,Front,4-5,Left wheel,Red,4,1,0 km,Zero mileage treated as missing
+45433464,9722,1515,FORD,Transit Connect,2005,Goods wagon,No,Diesel,1.8,0,4.0,Manual,Front,2-3,Left wheel,Silver,0,0,0 km,Zero mileage treated as missing
+45813952,549,639,MERCEDES-BENZ,CLA 250,2014,Sedan,Yes,Petrol,2,0,4.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45788608,4077,,HONDA,Civic,1995,Hatchback,No,CNG,1.5,0,5.0,Manual,Front,4-5,Left wheel,Red,0,1,0 km,Zero mileage treated as missing
+45776225,5959,,BMW,318,1997,Sedan,No,Petrol,1.8,0,4.0,Manual,Rear,4-5,Left wheel,Silver,2,1,0 km,Zero mileage treated as missing
+45656453,941,308,TOYOTA,Prius,2014,Hatchback,Yes,Hybrid,1.8,0,4.0,Automatic,Front,4-5,Left wheel,Grey,12,0,0 km,Zero mileage treated as missing
+45791823,2900,,BMW,320,1994,Sedan,Yes,Petrol,2,0,6.0,Manual,Rear,4-5,Left wheel,Green,2,1,0 km,Zero mileage treated as missing
+45782030,2200,,PEUGEOT,406,2001,Sedan,No,Petrol,2,0,4.0,Manual,Front,4-5,Left wheel,White,2,1,0 km,Zero mileage treated as missing
+45799423,18817,1995,FORD,Transit,2003,Microbus,No,Diesel,2.4 Turbo,2147483647,4.0,Manual,Front,2-3,Left wheel,White,2,0,2147483647 km,Suspicious 32-bit integer maximum
+44571028,8781,,DODGE,Caliber,2008,Hatchback,No,Petrol,2.4,0,4.0,Automatic,Front,4-5,Left wheel,Blue,4,1,0 km,Zero mileage treated as missing
