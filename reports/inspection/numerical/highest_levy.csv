@@ -1,0 +1,21 @@
+ID,Price,Levy,Manufacturer,Model,Prod. year,Category,Leather interior,Fuel type,Engine volume,Mileage,Cylinders,Gear box type,Drive wheels,Doors,Wheel,Color,Airbags,_Levy_numeric
+45534351,11917,11714,MERCEDES-BENZ,E 500 AMG,2003,Sedan,Yes,Petrol,5,150000 km,12.0,Tiptronic,Rear,04-May,Right-hand drive,White,12,11714
+45221191,11917,11714,MERCEDES-BENZ,E 500,2003,Sedan,Yes,Petrol,5,150000 km,12.0,Tiptronic,Rear,04-May,Right-hand drive,White,12,11714
+44674964,14740,11706,MERCEDES-BENZ,E 500 AVG,2005,Sedan,Yes,Petrol,5,56000 km,12.0,Tiptronic,Rear,04-May,Right-hand drive,Black,12,11706
+45781442,7213,7536,MITSUBISHI,Pajero,2000,Jeep,Yes,CNG,3.2,210000 km,6.0,Automatic,4x4,04-May,Right-hand drive,Black,2,7536
+45782188,13172,7063,TOYOTA,Alphard,2003,Minivan,Yes,LPG,3,190000 km,6.0,Automatic,4x4,04-May,Right-hand drive,Golden,8,7063
+45804871,10349,7058,SUBARU,Legacy,2005,Sedan,Yes,Petrol,3,147000 km,6.0,Tiptronic,4x4,04-May,Right-hand drive,Black,6,7058
+45777845,5645,5908,BMW,520,1999,Sedan,No,Petrol,2.5,0 km,6.0,Tiptronic,Rear,04-May,Right-hand drive,Silver,4,5908
+45785703,7840,5877,MERCEDES-BENZ,CLK 430,2005,Cabriolet,No,Petrol,7.3,156470 km,12.0,Automatic,Rear,04-May,Left wheel,Black,12,5877
+45813625,10349,5681,MITSUBISHI,Pajero,1996,Jeep,No,Petrol,2.4,169800 km,4.0,Automatic,4x4,02-Mar,Right-hand drive,Red,2,5681
+45801599,3150,5679,TOYOTA,Estima,1997,Minivan,No,Petrol,2.4,230000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Silver,2,5679
+45220321,7840,5679,MERCEDES-BENZ,C 240,1997,Universal,Yes,Petrol,2.4,60000 km,6.0,Automatic,Rear,04-May,Right-hand drive,Blue,12,5679
+45810227,12544,5666,TOYOTA,Ipsum,2004,Minivan,No,Petrol,2.4,133000 km,4.0,Automatic,Front,04-May,Right-hand drive,White,5,5666
+45803214,10036,5603,HYUNDAI,Sonata,2014,Sedan,Yes,LPG,20,333686 km,4.0,Automatic,Front,04-May,Left wheel,Silver,4,5603
+45732659,10036,5603,HYUNDAI,Sonata,2014,Sedan,Yes,LPG,20,333686 km,4.0,Automatic,Front,04-May,Left wheel,Silver,4,5603
+44675141,14113,5332,MERCEDES-BENZ,E 300 AVANTGARDE-LTD,2007,Universal,Yes,Petrol,3,75000 km,8.0,Tiptronic,Rear,04-May,Right-hand drive,White,12,5332
+45770541,14113,4860,MERCEDES-BENZ,CL 600,2002,Coupe,Yes,Petrol,6,127000 km,12.0,Tiptronic,Rear,02-Mar,Left wheel,Silver,12,4860
+45815413,4704,4741,VOLKSWAGEN,Jetta,2001,Sedan,No,Petrol,2,111111 km,4.0,Manual,Front,04-May,Right-hand drive,Black,0,4741
+45808698,627,4736,SUBARU,Legacy,2004,Sedan,Yes,Petrol,2,256000 km,4.0,Manual,4x4,04-May,Right-hand drive,White,6,4736
+45793645,7840,4508,BMW,320 M,2001,Universal,No,Petrol,1.9,183000 km,4.0,Tiptronic,Rear,04-May,Right-hand drive,Black,6,4508
+44063335,10000,4283,HONDA,Elysion,2007,Minivan,No,Petrol,2.4,141000 km,4.0,Automatic,Front,04-May,Right-hand drive,White,2,4283

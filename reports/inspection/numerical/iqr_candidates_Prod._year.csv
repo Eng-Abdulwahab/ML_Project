@@ -1,0 +1,983 @@
+ID,Inspected_Value,Price,Levy,Manufacturer,Model,Prod. year,Category,Leather interior,Fuel type,Engine volume,Mileage,Cylinders,Gear box type,Drive wheels,Doors,Wheel,Color,Airbags
+45814819,1999,8781,-,FORD,Transit,1999,Microbus,No,CNG,4,0 km,8.0,Manual,Rear,02-Mar,Left wheel,Blue,0
+45815568,1997,3000,-,OPEL,Vectra,1997,Goods wagon,No,CNG,1.6,350000 km,4.0,Manual,Front,04-May,Left wheel,White,4
+45813492,1995,4704,-,OPEL,Vectra,1995,Sedan,No,Petrol,1.8,0 km,4.0,Automatic,Front,04-May,Left wheel,Green,4
+45765301,1998,8154,-,HONDA,Cr-v,1998,Jeep,No,Petrol,2,0 km,4.0,Automatic,4x4,04-May,Right-hand drive,White,2
+45733554,1995,2822,-,BMW,520 Vanos,1995,Sedan,Yes,Petrol,2,350000 km,6.0,Manual,Rear,04-May,Left wheel,Blue,2
+45776745,1990,18817,-,NISSAN,Patrol,1990,Jeep,No,Diesel,2.8 Turbo,333333 km,4.0,Manual,Rear,04-May,Left wheel,Black,0
+45749534,1997,4234,-,HONDA,Civic,1997,Hatchback,Yes,Petrol,1.4,0 km,4.0,Manual,Front,02-Mar,Left wheel,Blue,6
+45753393,1997,1254,-,MITSUBISHI,Lancer,1997,Sedan,No,Petrol,1.3,100000 km,4.0,Manual,Rear,04-May,Left wheel,Red,0
+45787329,1995,3450,-,RENAULT,Clio,1995,Hatchback,No,Petrol,1.2,50000 km,3.0,Manual,Front,02-Mar,Left wheel,Green,0
+45801896,1999,9408,-,MERCEDES-BENZ,C 220,1999,Sedan,No,Diesel,2.2 Turbo,111111 km,4.0,Manual,Rear,04-May,Left wheel,Silver,4
+45766794,1997,15681,-,MITSUBISHI,Pajero,1997,Jeep,No,Petrol,2.4,142000 km,4.0,Automatic,4x4,02-Mar,Left wheel,Blue,6
+45759786,1985,4300,-,MERCEDES-BENZ,208,1985,Universal,No,Diesel,2.5,1111111 km,4.0,Manual,Rear,04-May,Left wheel,Black,1
+45811318,1997,4547,-,OPEL,Vectra,1997,Sedan,No,Petrol,1.6,15000 km,4.0,Manual,Front,04-May,Left wheel,Beige,2
+45798511,1998,7840,-,MERCEDES-BENZ,E 240 E 240,1998,Sedan,Yes,Petrol,2.4,777777 km,6.0,Manual,Rear,04-May,Left wheel,Blue,4
+45793851,1995,3450,-,OPEL,Vectra,1995,Sedan,No,CNG,2,0 km,4.0,Manual,Front,04-May,Left wheel,White,2
+45805913,1998,9408,-,MITSUBISHI,Pajero,1998,Jeep,No,Petrol,3.5 Turbo,11000 km,6.0,Tiptronic,4x4,04-May,Right-hand drive,Silver,4
+45792823,1996,2300,-,VOLKSWAGEN,Golf,1996,Sedan,No,CNG,2,0 km,4.0,Manual,Front,04-May,Left wheel,Green,0
+45776729,1990,19757,-,NISSAN,Patrol Y60,1990,Jeep,No,Diesel,2.8 Turbo,222222 km,4.0,Manual,Rear,04-May,Left wheel,Black,0
+45805683,1998,4391,-,NISSAN,Altima,1998,Sedan,No,Petrol,2.4,358400 km,4.0,Manual,Front,04-May,Left wheel,Brown,2
+45788888,1993,6000,-,JEEP,Grand Cherokee,1993,Jeep,No,Petrol,4,240000 km,6.0,Automatic,4x4,04-May,Left wheel,Green,5
+45622835,1998,8781,-,NISSAN,Elgrand,1998,Minivan,Yes,Diesel,3.2 Turbo,230000 km,4.0,Automatic,4x4,04-May,Right-hand drive,White,4
+45786030,1992,700,-,OPEL,Astra,1992,Sedan,No,Petrol,1.1,0 km,4.0,Manual,Front,04-May,Left wheel,White,2
+45812786,1998,2352,-,MAZDA,323,1998,Hatchback,No,Petrol,1.5,300000 km,4.0,Manual,Front,04-May,Left wheel,Silver,2
+43353662,1997,6586,-,BMW,318,1997,Sedan,No,LPG,1.8,270000 km,4.0,Manual,Rear,04-May,Left wheel,Green,2
+45815372,1998,7840,-,MERCEDES-BENZ,E 200,1998,Sedan,No,CNG,2,180003 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45761649,1995,7840,-,MERCEDES-BENZ,E 250,1995,Sedan,No,Diesel,2.5,410918 km,2.0,Manual,Front,04-May,Left wheel,White,2
+45815372,1998,7840,-,MERCEDES-BENZ,E 200,1998,Sedan,No,CNG,2,180003 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45782195,1988,2800,-,BMW,325,1988,Sedan,No,Diesel,2.4,455680 km,6.0,Manual,Rear,04-May,Left wheel,Blue,4
+45773548,1997,6899,-,MERCEDES-BENZ,C 180,1997,Sedan,No,CNG,1.8,0 km,4.0,Manual,Front,04-May,Left wheel,Black,4
+45815832,1988,4000,-,VAZ,1111,1988,Sedan,Yes,Petrol,1.3,1000 km,4.0,Manual,Rear,04-May,Left wheel,Green,6
+45775203,1977,15681,-,GAZ,32214,1977,Limousine,No,Petrol,2.4,11111 km,6.0,Manual,Rear,04-May,Left wheel,Black,0
+45810778,1995,2500,-,RENAULT,Laguna,1995,Sedan,No,Petrol,2,32000 km,4.0,Manual,Front,04-May,Left wheel,Blue,0
+45793471,1996,5600,-,BMW,318,1996,Sedan,No,Petrol,1.8,1000 km,4.0,Manual,Rear,04-May,Left wheel,Grey,2
+45757260,1998,5175,-,MERCEDES-BENZ,E 240,1998,Sedan,Yes,CNG,2.4,0 km,4.0,Automatic,Rear,04-May,Right-hand drive,Black,2
+45798590,1993,9408,-,MITSUBISHI,Pajero,1993,Jeep,No,CNG,3,430000 km,6.0,Manual,4x4,04-May,Left wheel,Blue,0
+45801997,1997,10976,-,MERCEDES-BENZ,S 500 long,1997,Sedan,Yes,Petrol,5,167000 km,8.0,Automatic,Rear,04-May,Left wheel,Black,8
+45781318,1997,5000,-,BMW,318,1997,Coupe,No,Petrol,1.8,545654 km,4.0,Manual,Rear,02-Mar,Left wheel,Black,4
+45793446,1989,3763,-,BMW,520,1989,Sedan,No,Petrol,2,199000 km,6.0,Manual,Rear,04-May,Left wheel,White,0
+45787465,1997,5645,-,OPEL,Vectra,1997,Universal,No,Petrol,2,200000 km,4.0,Manual,Front,04-May,Left wheel,White,4
+45792539,1998,1800,-,VOLKSWAGEN,Golf 4,1998,Hatchback,No,Petrol,1.8,30000 km,4.0,Automatic,Front,04-May,Right-hand drive,Red,4
+45793873,1995,10976,-,LAND ROVER,Discovery,1995,Jeep,No,Diesel,2.5 Turbo,200000 km,4.0,Manual,4x4,04-May,Right-hand drive,Blue,0
+45682814,1994,4391,-,VOLKSWAGEN,Vento,1994,Sedan,No,Diesel,1.9 Turbo,85000 km,4.0,Manual,Front,04-May,Left wheel,Black,1
+45776659,1999,348,-,VOLKSWAGEN,Jetta,1999,Sedan,No,CNG,2,284000 km,4.0,Manual,Front,04-May,Left wheel,White,4
+45701090,1993,10976,-,MERCEDES-BENZ,E 200,1993,Sedan,No,CNG,2,0 km,4.0,Manual,Rear,04-May,Left wheel,Black,2
+45788394,1995,7213,-,MERCEDES-BENZ,C 220,1995,Sedan,Yes,Petrol,2.2,444000 km,4.0,Automatic,Front,04-May,Left wheel,Black,6
+45778474,1999,12544,-,FORD,Transit,1999,Microbus,No,Diesel,2.4,0 km,4.0,Manual,Rear,02-Mar,Left wheel,White,0
+45700038,1998,7213,-,MITSUBISHI,Pajero IO,1998,Jeep,No,Petrol,1.8,200000 km,4.0,Automatic,4x4,02-Mar,Left wheel,Silver,2
+45793937,1999,6586,-,MERCEDES-BENZ,E 200,1999,Sedan,Yes,Petrol,2,318406 km,4.0,Manual,Rear,04-May,Left wheel,Blue,6
+45776506,1996,2500,-,OPEL,Corsa,1996,Coupe,No,Petrol,1.4,280000 km,4.0,Manual,Front,02-Mar,Left wheel,Blue,0
+45800055,1998,7213,-,BMW,525,1998,Sedan,No,Petrol,2.5,100000 km,6.0,Manual,Rear,>5,Left wheel,Silver,6
+45815760,1997,7840,-,MERCEDES-BENZ,E 320,1997,Sedan,Yes,CNG,3.2,111111 km,6.0,Automatic,Rear,04-May,Left wheel,Black,6
+44727071,1998,9408,-,MITSUBISHI,Pajero,1998,Jeep,No,Petrol,3.5,212000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Silver,2
+44765366,1998,13172,-,MERCEDES-BENZ,SLK 230,1998,Cabriolet,No,Petrol,2.3,130000 km,4.0,Automatic,Rear,02-Mar,Left wheel,White,4
+45800821,1994,4800,-,MERCEDES-BENZ,C 180,1994,Sedan,No,Petrol,1.8,0 km,4.0,Automatic,Rear,04-May,Left wheel,Black,4
+45815573,1999,14426,-,FORD,Transit,1999,Microbus,No,Diesel,2.5,123000 km,4.0,Manual,Rear,04-May,Left wheel,White,4
+45795966,1999,12544,-,NISSAN,Elgrand,1999,Minivan,No,Petrol,3.5,150000 km,6.0,Tiptronic,Rear,04-May,Right-hand drive,Beige,12
+45703116,1999,4500,-,VOLKSWAGEN,Jetta,1999,Sedan,Yes,Petrol,2,252026 km,4.0,Manual,Front,04-May,Left wheel,Black,4
+45807165,1997,2700,-,OPEL,Vectra,1997,Sedan,No,CNG,1.6,777777777 km,4.0,Automatic,Front,04-May,Left wheel,Beige,2
+45816345,1996,4704,-,OPEL,Vectra B,1996,Hatchback,No,Petrol,1.8,260000 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45770268,1998,6272,-,OPEL,Astra,1998,Goods wagon,No,Diesel,2.0 Turbo,300000 km,4.0,Manual,Front,04-May,Left wheel,Carnelian red,4
+45798476,1997,3000,-,MERCEDES-BENZ,E 230,1997,Sedan,No,Petrol,2.2,111111 km,4.0,Manual,Rear,04-May,Left wheel,Grey,0
+45794472,1999,8154,-,OPEL,Astra,1999,Universal,No,CNG,1.6,21000 km,4.0,Manual,Front,04-May,Left wheel,Black,4
+45796571,1998,8154,-,MERCEDES-BENZ,E 230,1998,Sedan,Yes,CNG,2.3,200000 km,4.0,Automatic,Rear,04-May,Left wheel,Green,4
+45779423,1998,3000,-,OPEL,Sintra,1998,Minivan,No,Petrol,2.2,30000 km,4.0,Manual,Front,>5,Left wheel,Red,6
+45748982,1999,6586,-,OPEL,Vectra,1999,Sedan,No,CNG,1.8,0 km,4.0,Manual,Front,04-May,Left wheel,Silver,6
+45785315,1992,7840,-,MITSUBISHI,Pajero,1992,Jeep,No,Petrol,3,123000 km,6.0,Manual,4x4,02-Mar,Left wheel,Silver,0
+45765804,1993,2500,-,MERCEDES-BENZ,E 220,1993,Coupe,No,Petrol,2.2,450000 km,4.0,Manual,Rear,02-Mar,Left wheel,Silver,2
+45342076,1996,3763,-,MITSUBISHI,Delica,1996,Minivan,No,Petrol,2.4,111000 km,4.0,Automatic,Rear,02-Mar,Left wheel,Green,2
+45796568,1998,2195,-,NISSAN,March,1998,Hatchback,No,Petrol,1,157000 km,4.0,Automatic,Front,04-May,Right-hand drive,Black,2
+45758493,1998,7840,-,OPEL,Astra,1998,Hatchback,No,Petrol,1.6,200000 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45788238,1998,5331,-,TOYOTA,Harrier,1998,Jeep,No,Petrol,3,220000 km,6.0,Automatic,Front,04-May,Right-hand drive,Black,4
+45210294,1996,14113,-,LAND ROVER,Range Rover,1996,Jeep,Yes,Diesel,2.5 Turbo,888888 km,4.0,Manual,4x4,04-May,Left wheel,Blue,0
+45802032,1996,8781,1719,MITSUBISHI,Minica,1996,Pickup,No,Petrol,0.7,60600 km,3.0,Manual,4x4,02-Mar,Right-hand drive,White,0
+45701145,1998,900,-,FORD,Transit,1998,Microbus,No,Diesel,2.5 Turbo,1234 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45759761,1996,7527,1848,MERCEDES-BENZ,E 220,1996,Sedan,No,Diesel,2.2,380000 km,4.0,Manual,Rear,04-May,Left wheel,Green,4
+45816574,1999,3000,-,VOLKSWAGEN,Golf,1999,Hatchback,No,Petrol,1.4,217000 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45789784,1996,6500,-,MERCEDES-BENZ,C 180,1996,Sedan,No,Petrol,1.8,230000 km,4.0,Manual,Rear,04-May,Left wheel,Red,2
+45788701,1995,5331,-,BMW,325,1995,Sedan,Yes,Petrol,2.5,300000 km,6.0,Manual,Rear,04-May,Left wheel,Black,9
+45788475,1995,6272,-,HONDA,Civic,1995,Hatchback,No,Petrol,1.5,272000 km,4.0,Manual,Front,02-Mar,Left wheel,Red,2
+45755638,1996,4547,-,OPEL,Vectra B,1996,Sedan,No,CNG,1.8,0 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45703533,1996,1700,-,RENAULT,Laguna,1996,Universal,No,Petrol,1.6,10000 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45671004,1996,5175,-,HONDA,Cr-v,1996,Jeep,No,CNG,2,240000 km,4.0,Automatic,Front,04-May,Right-hand drive,Carnelian red,4
+45739714,1998,9408,-,MERCEDES-BENZ,E 320,1998,Sedan,Yes,CNG,3.2,230000 km,6.0,Automatic,Rear,04-May,Left wheel,Black,6
+45795999,1999,6272,-,OPEL,Astra 1600,1999,Sedan,No,Petrol,1.6,100000 km,4.0,Manual,Front,04-May,Left wheel,Blue,3
+45805633,1999,7213,-,MERCEDES-BENZ,CLK 430,1999,Coupe,Yes,Petrol,4.3,115000 km,8.0,Tiptronic,Rear,02-Mar,Left wheel,Silver,4
+45789478,1997,5331,-,OPEL,Astra,1997,Goods wagon,No,CNG,1.6,0 km,4.0,Manual,Front,04-May,Left wheel,White,2
+45809058,1995,2700,-,FORD,Mondeo,1995,Hatchback,No,Petrol,1.8,135000 km,4.0,Manual,Front,04-May,Left wheel,Red,2
+45789862,1996,5645,-,BMW,316 i,1996,Sedan,No,Petrol,1.6,300000 km,4.0,Manual,Rear,04-May,Left wheel,Red,2
+45808092,1992,3136,3301,JEEP,Cherokee,1992,Jeep,Yes,Petrol,4,4512 km,8.0,Manual,4x4,04-May,Left wheel,Black,11
+45804681,1995,1500,-,OPEL,Omega 1,1995,Goods wagon,No,Petrol,2,700000 km,1.0,Manual,Rear,04-May,Left wheel,Green,0
+45773711,1996,8467,-,BMW,740,1996,Sedan,Yes,CNG,4,14000 km,8.0,Tiptronic,Rear,04-May,Left wheel,Blue,6
+45799205,1992,1700,-,FORD,Escort,1992,Hatchback,No,Diesel,1.8,111111 km,6.0,Manual,Front,04-May,Left wheel,Sky blue,0
+45775009,1996,6272,-,MERCEDES-BENZ,230,1996,Sedan,No,CNG,2.3,4000000 km,6.0,Automatic,Rear,04-May,Left wheel,Green,4
+45787449,1997,4704,-,BMW,318,1997,Sedan,Yes,Petrol,1.8,211000 km,4.0,Automatic,Rear,04-May,Right-hand drive,Blue,2
+45794001,1997,3500,-,OPEL,Corsa,1997,Sedan,No,Petrol,1.4,11111 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+44143440,1997,5331,-,MERCEDES-BENZ,C 280,1997,Sedan,Yes,Petrol,2.8,100000 km,6.0,Automatic,Rear,04-May,Left wheel,Black,10
+45798259,1998,6899,-,HONDA,Passport,1998,Jeep,No,Petrol,3.2,0 km,6.0,Automatic,4x4,04-May,Left wheel,White,4
+45780403,1988,600,-,FORD,Sierra,1988,Sedan,No,Petrol,2,300000 km,4.0,Manual,Rear,04-May,Left wheel,Grey,0
+45785610,1997,7213,-,MERCEDES-BENZ,C 180,1997,Sedan,No,Petrol,1.8,11111111 km,4.0,Manual,Rear,04-May,Left wheel,Silver,2
+45787366,1999,9408,-,MERCEDES-BENZ,E 430,1999,Sedan,Yes,Petrol,4.3,333333 km,8.0,Automatic,Rear,04-May,Left wheel,Purple,4
+45805252,1995,9500,-,FORD,Transit,1995,Microbus,No,Diesel,2.5 Turbo,150000 km,5.0,Manual,Rear,04-May,Left wheel,White,2
+45294085,1988,8467,-,MERCEDES-BENZ,E 200,1988,Sedan,No,Petrol,2,1000 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45796251,1999,8154,-,OPEL,Vectra,1999,Sedan,No,Petrol,1.6,266342 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45762131,1999,5959,-,OPEL,Astra,1999,Goods wagon,No,Petrol,1.6,258000 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45762994,1998,4500,-,OPEL,Vectra,1998,Sedan,No,Petrol,1.6,214000 km,4.0,Automatic,Front,04-May,Left wheel,Brown,4
+45786780,1995,10349,-,FORD,Transit,1995,Microbus,No,Diesel,2.5,327389 km,4.0,Manual,Rear,04-May,Left wheel,Blue,2
+45810474,1994,7840,-,MERCEDES-BENZ,E 200,1994,Sedan,No,Petrol,2,368268 km,4.0,Manual,Rear,04-May,Left wheel,Grey,4
+45761979,1997,4234,-,OPEL,Vectra,1997,Sedan,No,Petrol,2,0 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45709629,1995,47042,3292,BMW,540 I,1995,Sedan,Yes,Petrol,4,173000 km,8.0,Manual,Rear,04-May,Left wheel,Black,12
+45799431,1998,4000,-,OPEL,Astra,1998,Hatchback,No,Petrol,1.6,20400 km,4.0,Manual,Front,02-Mar,Left wheel,Black,2
+45815156,1984,750,-,GAZ,24 10,1984,Sedan,No,Petrol,2.4,86632 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45810719,1998,16935,-,MITSUBISHI,L 200,1998,Pickup,No,Diesel,2.5 Turbo,0 km,4.0,Manual,4x4,04-May,Left wheel,Blue,2
+45691177,1996,4547,-,OPEL,Vectra,1996,Sedan,No,Petrol,1.6,157000 km,4.0,Manual,Front,04-May,Left wheel,Blue,0
+45779042,1999,7840,-,MERCEDES-BENZ,Vito,1999,Minivan,Yes,CNG,2.8,280000 km,6.0,Automatic,Rear,04-May,Right-hand drive,Grey,4
+45810603,1986,4704,-,VAZ,2106,1986,Sedan,No,CNG,1.3,1000 km,2.0,Manual,Front,04-May,Left wheel,Blue,0
+45767202,1998,7527,-,OPEL,Astra,1998,Hatchback,No,LPG,1.6,225000 km,4.0,Manual,Front,04-May,Left wheel,White,4
+45745013,1998,6429,-,OPEL,Astra,1998,Hatchback,No,Petrol,1.6,0 km,4.0,Manual,Front,04-May,Left wheel,Green,4
+45346940,1999,6899,-,VOLKSWAGEN,Golf,1999,Sedan,No,Petrol,1.6,2147483647 km,4.0,Manual,Front,04-May,Left wheel,Black,4
+45698031,1998,4077,-,NISSAN,Micra,1998,Coupe,No,Petrol,1,130000 km,4.0,Manual,Front,02-Mar,Left wheel,Silver,2
+45800776,1998,7524,-,MERCEDES-BENZ,C 180,1998,Universal,No,CNG,1.8,333000 km,4.0,Manual,Rear,04-May,Left wheel,Black,6
+45801599,1997,3150,5679,TOYOTA,Estima,1997,Minivan,No,Petrol,2.4,230000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Silver,2
+45776665,1997,18503,-,MITSUBISHI,Pajero,1997,Jeep,No,Diesel,2.8 Turbo,155000 km,4.0,Tiptronic,4x4,02-Mar,Right-hand drive,Silver,2
+45801168,1999,8781,-,MERCEDES-BENZ,C 220,1999,Sedan,No,Diesel,2.2 Turbo,319990 km,4.0,Manual,Rear,04-May,Left wheel,Silver,2
+45798729,1999,5200,-,VOLKSWAGEN,Passat,1999,Sedan,Yes,CNG,1.8 Turbo,0 km,4.0,Manual,Front,04-May,Left wheel,Black,2
+45770294,1997,7840,-,MERCEDES-BENZ,E 320,1997,Sedan,Yes,LPG,3.2,170000 km,6.0,Manual,Rear,04-May,Left wheel,Green,4
+45788534,1988,2500,-,VAZ,2106,1988,Sedan,No,Petrol,0.3,0 km,4.0,Manual,Rear,04-May,Left wheel,Yellow,0
+45460793,1999,9408,-,FORD,Transit,1999,Microbus,No,Diesel,2.5,270000 km,4.0,Manual,Rear,02-Mar,Right-hand drive,Blue,2
+44824360,1998,10976,-,FORD,Transit,1998,Microbus,No,Diesel,2.5 Turbo,235000 km,4.0,Manual,Front,04-May,Left wheel,Grey,4
+28135943,1998,3136,-,AUDI,A6,1998,Sedan,Yes,Petrol,2.8,299689 km,6.0,Tiptronic,Front,04-May,Left wheel,Silver,6
+45516064,1999,5000,-,OPEL,Astra,1999,Goods wagon,No,Diesel,2.0 Turbo,0 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45793407,1997,3763,-,VOLKSWAGEN,Golf,1997,Hatchback,No,Petrol,1.8,0 km,4.0,Automatic,Front,04-May,Left wheel,Blue,0
+45683846,1995,12544,-,FORD,Transit,1995,Goods wagon,No,Diesel,2.5 Turbo,207888 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45778360,1992,8500,-,FORD,Transit CL,1992,Microbus,No,Diesel,2.5,2582 km,4.0,Manual,Rear,02-Mar,Left wheel,Blue,0
+45776190,1998,4704,-,OPEL,Corsa,1998,Hatchback,No,Petrol,1.4,0 km,4.0,Manual,Front,04-May,Left wheel,Carnelian red,3
+45790604,1995,17249,2971,MERCEDES-BENZ,C 36 AMG,1995,Sedan,Yes,Petrol,3.6,150000 km,6.0,Automatic,Rear,04-May,Left wheel,Silver,2
+45765767,1991,7213,-,FORD,Transit Fff,1991,Microbus,No,Diesel,2.5,111111 km,7.0,Manual,Rear,04-May,Left wheel,White,1
+45773638,1999,14740,-,FORD,Transit,1999,Microbus,No,Diesel,2.5 Turbo,326432 km,4.0,Manual,Rear,02-Mar,Left wheel,Red,2
+45782945,1996,5331,-,MERCEDES-BENZ,C 200,1996,Sedan,No,CNG,2,305222 km,4.0,Manual,Rear,04-May,Left wheel,Black,2
+45492034,1996,4861,-,OPEL,Vectra,1996,Sedan,No,Petrol,1.8,319000 km,4.0,Manual,Front,04-May,Left wheel,Golden,2
+45787909,1995,4077,-,BMW,316,1995,Hatchback,No,Petrol,1.6,250000 km,4.0,Automatic,Rear,02-Mar,Left wheel,Black,1
+45761514,1997,4234,-,BMW,325,1997,Sedan,No,Petrol,2.5,225142 km,6.0,Automatic,Rear,04-May,Left wheel,Black,2
+45775402,1995,3000,-,VOLKSWAGEN,Jetta,1995,Sedan,No,CNG,1.8,1101001 km,4.0,Manual,Front,04-May,Left wheel,White,1
+45758933,1999,9095,-,MERCEDES-BENZ,E 240,1999,Sedan,Yes,Petrol,2.4,26200 km,6.0,Manual,Rear,04-May,Left wheel,Silver,6
+45002347,1999,8467,-,JEEP,Grand Cherokee Saiubileo,1999,Jeep,Yes,Petrol,5.9,20000 km,8.0,Automatic,4x4,04-May,Left wheel,Black,12
+45776012,1998,8000,-,MERCEDES-BENZ,Vito,1998,Minivan,No,CNG,2.3,300000 km,4.0,Manual,Front,>5,Left wheel,Silver,5
+45760004,1998,7840,-,OPEL,Astra,1998,Goods wagon,No,Petrol,1.6,230000 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45778048,1998,3200,-,FORD,Taurus,1998,Sedan,No,CNG,3,160000 km,6.0,Automatic,Front,04-May,Left wheel,Golden,4
+45757108,1998,14740,-,LINCOLN,Navigator,1998,Jeep,Yes,CNG,5.4,116800 km,8.0,Automatic,4x4,04-May,Left wheel,White,8
+45793860,1999,19200,-,JAGUAR,XJ,1999,Sedan,Yes,Petrol,4,1000 km,8.0,Tiptronic,4x4,04-May,Left wheel,Green,7
+45799852,1994,3000,-,OPEL,Astra,1994,Sedan,No,Petrol,1.4,1111 km,4.0,Manual,Front,04-May,Left wheel,Green,0
+45792637,1997,4077,-,VOLKSWAGEN,Caddy,1997,Goods wagon,No,Diesel,1.9,194000 km,4.0,Manual,Front,02-Mar,Left wheel,Blue,2
+45776472,1997,7840,-,NISSAN,Micra,1997,Sedan,No,CNG,1,2888 km,4.0,Manual,Front,02-Mar,Left wheel,Black,2
+45776496,1997,3763,-,MERCEDES-BENZ,E 230,1997,Sedan,Yes,Petrol,2.3,105000 km,4.0,Automatic,Rear,04-May,Left wheel,Silver,4
+45807316,1998,19757,-,LEXUS,LX 470,1998,Jeep,Yes,Petrol,4.7,404800 km,8.0,Automatic,4x4,04-May,Left wheel,Black,2
+45781926,1999,2800,-,VAZ,2107,1999,Sedan,No,Petrol,1.6,10000 km,9.0,Manual,4x4,02-Mar,Left wheel,White,6
+45776167,1994,9408,-,JEEP,Grand Cherokee,1994,Jeep,Yes,Petrol,4,335000 km,6.0,Automatic,4x4,04-May,Left wheel,Green,0
+45798874,1999,9408,-,MERCEDES-BENZ,E 550,1999,Sedan,Yes,Petrol,3.2,150000 km,6.0,Tiptronic,Rear,04-May,Left wheel,Silver,6
+45117624,1999,5331,-,VOLKSWAGEN,Caddy,1999,Pickup,No,Diesel,1.9,260000 km,4.0,Manual,Front,02-Mar,Left wheel,White,2
+45804181,1984,10976,-,SUZUKI,Samurai,1984,Jeep,Yes,CNG,1.6,100000 km,4.0,Manual,4x4,02-Mar,Left wheel,Green,0
+45774803,1999,11290,-,MERCEDES-BENZ,CLK 320,1999,Coupe,Yes,Petrol,3.2,237000 km,6.0,Tiptronic,Rear,02-Mar,Left wheel,Silver,12
+45808090,1991,2352,-,VOLKSWAGEN,Golf,1991,Sedan,No,CNG,1.8,234000 km,4.0,Manual,Front,04-May,Left wheel,White,0
+45801749,1998,8938,-,MERCEDES-BENZ,Vito,1998,Minivan,Yes,Diesel,2.3 Turbo,222000 km,4.0,Manual,Front,02-Mar,Left wheel,Green,4
+45800887,1995,11917,-,FORD,Transit,1995,Microbus,No,Diesel,2.5 Turbo,0 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45793248,1996,6899,-,MERCEDES-BENZ,C 230,1996,Sedan,No,Petrol,2.3,210456 km,4.0,Manual,Rear,04-May,Left wheel,Silver,2
+45796744,1998,6586,-,MERCEDES-BENZ,E 320,1998,Sedan,Yes,CNG,3.2,0 km,6.0,Automatic,Rear,04-May,Left wheel,White,6
+45786319,1983,1000,-,VAZ,2121 (Niva),1983,Sedan,No,Petrol,1.3,0 km,4.0,Manual,4x4,02-Mar,Left wheel,Beige,0
+45798484,1953,51746,-,GAZ,20,1953,Sedan,No,Petrol,2,0 km,4.0,Manual,Rear,04-May,Left wheel,Beige,0
+45776533,1998,10976,-,TOYOTA,Hilux Surf,1998,Jeep,No,Petrol,3.4,262000 km,6.0,Automatic,4x4,04-May,Right-hand drive,Black,0
+45778609,1998,10976,-,MERCEDES-BENZ,200,1998,Sedan,No,Petrol,1.8,0 km,4.0,Manual,Rear,04-May,Left wheel,Black,2
+45785103,1999,9408,-,ISUZU,VehiCross,1999,Jeep,No,Petrol,3.2,170000 km,6.0,Automatic,4x4,02-Mar,Right-hand drive,Blue,4
+45806424,1995,4391,-,VOLKSWAGEN,Vento,1995,Sedan,No,Petrol,1.8,107000 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45795572,1999,13328,-,FORD,Transit,1999,Microbus,No,Diesel,2.5,395000 km,4.0,Manual,Rear,04-May,Left wheel,Carnelian red,2
+45816499,1991,4391,-,FORD,Transit,1991,Microbus,No,Diesel,2.5,0 km,4.0,Manual,Rear,02-Mar,Left wheel,White,1
+44983029,1998,7527,-,TOYOTA,Hilux,1998,Pickup,No,Petrol,2,123000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45811161,1995,9408,-,MITSUBISHI,Pajero,1995,Jeep,No,Diesel,2.5 Turbo,205000 km,4.0,Manual,4x4,02-Mar,Left wheel,Blue,0
+45794331,1999,7370,-,MITSUBISHI,Pajero IO,1999,Jeep,No,Petrol,1.8,156000 km,4.0,Automatic,4x4,04-May,Left wheel,White,2
+43652825,1988,15681,-,MERCEDES-BENZ,G 300,1988,Jeep,No,Diesel,2.9 Turbo,138000 km,4.0,Manual,4x4,02-Mar,Left wheel,Black,2
+45622826,1995,4077,-,MERCEDES-BENZ,C 180,1995,Sedan,No,CNG,1.8,200000 km,4.0,Manual,Rear,04-May,Left wheel,Silver,2
+45775406,1997,7527,-,FORD,Transit,1997,Microbus,Yes,Diesel,2.5,1000 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45787588,1998,9408,-,FORD,Transit,1998,Microbus,No,Diesel,2.5,11111 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45779454,1998,8154,-,MERCEDES-BENZ,E 320,1998,Sedan,Yes,CNG,3.2,220000 km,6.0,Tiptronic,Rear,04-May,Left wheel,Black,6
+45766068,1995,4077,1529,MERCEDES-BENZ,C 180,1995,Sedan,No,Petrol,1.8,2014 km,4.0,Manual,Rear,04-May,Left wheel,Black,2
+45800897,1998,20385,-,MERCEDES-BENZ,Sprinter,1998,Microbus,Yes,Diesel,2.9 Turbo,111111 km,5.0,Manual,Rear,04-May,Left wheel,White,1
+45778106,1999,6272,-,BMW,320 Gran Turismo,1999,Sedan,Yes,Petrol,2.2,55000 km,6.0,Manual,Rear,04-May,Left wheel,Blue,2
+45776408,1997,2500,-,OPEL,Astra astra,1997,Goods wagon,No,Petrol,2,290000 km,4.0,Manual,Front,04-May,Left wheel,Red,2
+45480875,1998,15994,-,MERCEDES-BENZ,311,1998,Goods wagon,No,Diesel,2.8 Turbo,0 km,6.0,Manual,Rear,02-Mar,Left wheel,Blue,2
+45775451,1998,4077,-,FORD,Fiesta,1998,Sedan,No,Petrol,1.5,11580 km,4.0,Manual,Front,>5,Left wheel,Blue,2
+45769313,1995,7213,-,MITSUBISHI,Pajero,1995,Jeep,No,Diesel,2.5 Turbo,1958 km,4.0,Automatic,4x4,04-May,Left wheel,Blue,2
+44962338,1999,11000,-,MERCEDES-BENZ,E 320,1999,Sedan,Yes,CNG,3.5,0 km,6.0,Automatic,4x4,04-May,Left wheel,Black,2
+45783468,1998,6586,-,OPEL,Vectra,1998,Sedan,No,Petrol,1.6,195256 km,4.0,Automatic,Front,04-May,Left wheel,Blue,4
+45790794,1997,3450,-,JEEP,Grand Cherokee,1997,Jeep,Yes,Petrol,4,0 km,6.0,Automatic,4x4,04-May,Left wheel,Red,2
+45782558,1999,6272,-,OPEL,Astra,1999,Goods wagon,No,Petrol,1.6,1650 km,4.0,Manual,Front,04-May,Left wheel,Red,4
+45760820,1999,7683,-,OPEL,Astra,1999,Hatchback,No,Petrol,1.6,19066 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45486386,1993,3000,-,BMW,528,1993,Sedan,Yes,Petrol,2.8,111000 km,6.0,Manual,Rear,04-May,Left wheel,White,1
+45796616,1999,11290,-,MERCEDES-BENZ,290,1999,Microbus,No,Diesel,2.9 Turbo,370000 km,6.0,Manual,Rear,04-May,Left wheel,White,0
+45786777,1998,7840,-,FORD,Transit,1998,Goods wagon,No,Diesel,2.5,1000 km,1.0,Manual,Rear,04-May,Left wheel,White,1
+45805650,1999,9722,-,HONDA,Cr-v,1999,Jeep,No,Petrol,2,145785 km,4.0,Manual,4x4,04-May,Left wheel,Blue,2
+45781231,1998,9408,-,FORD,Transit,1998,Microbus,No,Diesel,2.5 Turbo,2222222 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+44517523,1999,6899,-,AUDI,A4,1999,Sedan,Yes,Petrol,1.9,193243 km,4.0,Manual,Front,04-May,Left wheel,Silver,6
+45550381,1992,6272,-,NISSAN,Patrol,1992,Jeep,No,Diesel,4.2,1000 km,6.0,Manual,4x4,04-May,Left wheel,Silver,0
+45813037,1998,9408,-,VOLKSWAGEN,Golf,1998,Hatchback,Yes,Petrol,2,132085 km,4.0,Automatic,Front,04-May,Left wheel,Black,4
+45788780,1999,1000,-,FORD,KA,1999,Coupe,No,Petrol,1.3,13222 km,4.0,Manual,Front,02-Mar,Left wheel,Sky blue,3
+45601360,1998,7527,-,BMW,328,1998,Sedan,No,Petrol,2.8,123000 km,6.0,Manual,Rear,04-May,Left wheel,Blue,6
+45758649,1997,10036,-,FORD,Transit,1997,Microbus,Yes,Diesel,2.5 Turbo,280000 km,2.0,Manual,Rear,02-Mar,Left wheel,White,2
+45794568,1997,8467,-,FORD,Transit,1997,Microbus,No,Diesel,2.5,250000 km,6.0,Manual,Rear,02-Mar,Left wheel,White,1
+45801724,1999,10976,-,MERCEDES-BENZ,C 200,1999,Sedan,No,Petrol,2,150000 km,4.0,Tiptronic,Rear,04-May,Left wheel,Silver,4
+45815284,1997,10976,-,FORD,Transit,1997,Microbus,No,Diesel,2.5 Turbo,200000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45776841,1995,5300,-,MERCEDES-BENZ,C 200,1995,Sedan,No,Petrol,2,1000 km,4.0,Manual,Rear,04-May,Left wheel,Sky blue,3
+45759480,1995,6272,-,MERCEDES-BENZ,200,1995,Sedan,No,Petrol,1.8,0 km,4.0,Automatic,Front,04-May,Left wheel,Blue,2
+45797297,1999,6272,-,BMW,520,1999,Sedan,No,Petrol,2,300000 km,6.0,Manual,Rear,04-May,Left wheel,Black,6
+45794538,1984,1800,-,VAZ,2121 (Niva),1984,Jeep,No,Petrol,1.6,200000 km,4.0,Manual,4x4,04-May,Left wheel,White,10
+45787152,1998,11917,-,MERCEDES-BENZ,Vito,1998,Minivan,Yes,LPG,2.3,188000 km,4.0,Automatic,Front,04-May,Left wheel,Silver,6
+45798582,1994,2300,-,OPEL,Astra,1994,Sedan,No,Petrol,1.6,0 km,4.0,Manual,Front,02-Mar,Left wheel,Green,2
+45801277,1996,4391,-,OPEL,Vectra,1996,Sedan,No,Petrol,1.8,442000 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45775328,1993,2600,1452,OPEL,Vectra,1993,Sedan,No,Diesel,1.7,0 km,4.0,Manual,Front,04-May,Left wheel,Grey,0
+45781574,1998,8154,-,OPEL,Astra,1998,Universal,No,Petrol,1.6,260000 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45806340,1996,2000,1368,RENAULT,Megane 19,1996,Coupe,No,Petrol,1.6,170000 km,4.0,Manual,Front,02-Mar,Left wheel,Red,2
+45774065,1999,7840,-,MERCEDES-BENZ,E 200,1999,Sedan,No,CNG,2,165000 km,4.0,Manual,Rear,04-May,Left wheel,White,6
+45786991,1995,4077,-,BMW,520,1995,Sedan,No,Petrol,2,1111111 km,6.0,Manual,Rear,04-May,Left wheel,Black,2
+45781968,1996,6272,-,MERCEDES-BENZ,200,1996,Sedan,No,CNG,2,233000 km,4.0,Manual,Rear,04-May,Left wheel,Green,6
+45808178,1995,7370,-,FORD,Maverick,1995,Jeep,No,CNG,2.4,239000 km,4.0,Manual,4x4,04-May,Left wheel,Carnelian red,2
+45758715,1999,10976,-,MERCEDES-BENZ,C 180,1999,Sedan,No,Petrol,1.8,214500 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45787737,1994,3800,-,OPEL,Vectra,1994,Sedan,No,Petrol,1.6,270000 km,4.0,Manual,Front,04-May,Left wheel,Red,2
+45764998,1998,7840,-,BMW,525,1998,Sedan,Yes,Petrol,2.5,220000 km,6.0,Manual,Rear,04-May,Left wheel,Silver,0
+45783372,1997,5331,-,TOYOTA,RAV 4,1997,Jeep,No,Petrol,2,80000 km,4.0,Automatic,Front,02-Mar,Right-hand drive,White,8
+45776502,1998,7840,-,OPEL,Astra,1998,Goods wagon,No,CNG,1.8,240000 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45756534,1997,7213,-,LAND ROVER,Discovery,1997,Jeep,Yes,Diesel,2.5 Turbo,423232 km,6.0,Manual,4x4,04-May,Left wheel,Black,10
+45770498,1997,400,-,VOLKSWAGEN,Golf,1997,Hatchback,No,CNG,1.6,9300 km,4.0,Manual,Front,04-May,Left wheel,White,2
+45785545,1984,4704,-,GAZ,3796,1984,Goods wagon,No,Petrol,5,100000 km,6.0,Manual,Rear,02-Mar,Left wheel,Brown,0
+45744453,1999,4704,-,MERCEDES-BENZ,Smart,1999,Sedan,No,Petrol,0.6 Turbo,142000 km,4.0,Tiptronic,Rear,02-Mar,Left wheel,Black,2
+45769195,1998,4704,-,OPEL,Omega B,1998,Sedan,No,Petrol,2,213000 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45758603,1991,9408,-,VAZ,2121 (Niva),1991,Jeep,No,Petrol,1.6,10000 km,4.0,Manual,4x4,02-Mar,Left wheel,Red,0
+45797015,1998,7840,1525,MERCEDES-BENZ,C 180,1998,Sedan,Yes,Petrol,1.8,0 km,4.0,Automatic,Rear,04-May,Left wheel,Black,3
+45814776,1983,1700,-,VAZ,2121 (Niva),1983,Jeep,No,Petrol,1.6,1000 km,4.0,Manual,4x4,04-May,Left wheel,Blue,0
+44588441,1997,5331,-,HONDA,Cr-v,1997,Jeep,No,Petrol,2,1972 km,1.0,Automatic,4x4,04-May,Left wheel,Golden,0
+45758388,1994,43905,-,MERCEDES-BENZ,G 320,1994,Jeep,Yes,Petrol,3.2,200000 km,6.0,Automatic,4x4,04-May,Left wheel,Black,0
+45774942,1999,6272,-,OPEL,Astra,1999,Hatchback,No,CNG,1.6,200000 km,4.0,Automatic,Front,04-May,Left wheel,Silver,4
+45814380,1998,5018,-,OPEL,Vectra,1998,Sedan,No,Petrol,1.6,277545 km,4.0,Manual,Front,04-May,Left wheel,Red,4
+45760131,1999,7527,-,OPEL,Astra,1999,Goods wagon,No,CNG,1.6,151692 km,4.0,Manual,Front,04-May,Left wheel,Black,6
+45813571,1999,7213,-,BMW,328,1999,Sedan,Yes,Petrol,2.8,9401 km,6.0,Tiptronic,Rear,04-May,Left wheel,Silver,8
+45781944,1995,5645,-,MERCEDES-BENZ,C 200,1995,Sedan,Yes,Petrol,2,0 km,4.0,Manual,Rear,04-May,Left wheel,Silver,4
+45793937,1999,6586,-,MERCEDES-BENZ,E 200,1999,Sedan,Yes,Petrol,2,318406 km,4.0,Manual,Rear,04-May,Left wheel,Blue,6
+45781727,1998,2100,-,DODGE,Caravan,1998,Minivan,No,CNG,3,1000 km,6.0,Manual,Front,04-May,Left wheel,Grey,4
+45811477,1991,3000,-,UAZ,31514,1991,Coupe,No,Petrol,1.8,12648846 km,4.0,Manual,4x4,02-Mar,Left wheel,Green,0
+45760676,1996,3300,-,OPEL,Astra,1996,Goods wagon,No,Petrol,1.6,0 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45801388,1996,7840,-,BMW,735,1996,Sedan,Yes,Petrol,4,0 km,8.0,Tiptronic,Front,04-May,Left wheel,Blue,8
+45793553,1997,6272,-,MERCEDES-BENZ,E 200,1997,Sedan,No,CNG,2,165000 km,4.0,Automatic,Rear,04-May,Left wheel,Blue,6
+45756447,1995,6272,-,MERCEDES-BENZ,C 180,1995,Sedan,No,Petrol,1.8,100000 km,4.0,Manual,Rear,04-May,Left wheel,Green,0
+45798435,1994,11604,-,MERCEDES-BENZ,E 280,1994,Sedan,No,Petrol,2.8,248000 km,6.0,Manual,Rear,04-May,Left wheel,Grey,2
+45784865,1994,6899,-,FORD,Transit,1994,Microbus,No,Diesel,2.5,98521 km,4.0,Manual,Rear,02-Mar,Left wheel,Red,6
+45668012,1993,1254,-,FORD,Escort,1993,Hatchback,No,Petrol,1.6,200000 km,4.0,Manual,Front,04-May,Left wheel,Carnelian red,1
+45710264,1999,7840,-,OPEL,Astra,1999,Hatchback,No,Petrol,1.8,253000 km,4.0,Manual,Front,04-May,Left wheel,Silver,4
+45807595,1998,10976,-,FORD,Transit,1998,Universal,No,Diesel,2.5,135000 km,6.0,Manual,Rear,02-Mar,Right-hand drive,Red,2
+45806383,1996,40769,-,MERCEDES-BENZ,G 55 AMG,1996,Jeep,Yes,Petrol,5.5,180000 km,8.0,Automatic,4x4,02-Mar,Left wheel,Black,8
+45814690,1996,3500,-,OPEL,Vectra,1996,Sedan,No,CNG,2,23000 km,4.0,Manual,Rear,04-May,Left wheel,Green,3
+45801267,1998,5331,-,MITSUBISHI,Pajero IO,1998,Jeep,No,Petrol,1.8,250000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Silver,2
+45787284,1997,5000,-,OPEL,Omega,1997,Universal,No,LPG,2,0 km,4.0,Manual,Rear,04-May,Left wheel,Golden,2
+45815331,1999,5800,-,OPEL,Zafira,1999,Minivan,No,CNG,1.8,0 km,4.0,Manual,Front,04-May,Left wheel,White,2
+45794183,1999,3900,-,HONDA,Odyssey,1999,Minivan,No,Petrol,2.3,68000 km,4.0,Automatic,Front,04-May,Right-hand drive,Silver,4
+45797842,1996,4391,-,OPEL,Astra,1996,Hatchback,No,Petrol,1.6,111112 km,4.0,Manual,Front,04-May,Left wheel,Black,2
+45796522,1992,9408,-,FORD,Transit,1992,Microbus,No,Diesel,2.5,111111 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45675591,1997,4391,-,VOLKSWAGEN,Vento,1997,Sedan,No,CNG,1.8,174000 km,4.0,Manual,Front,04-May,Left wheel,Silver,4
+45800997,1999,2509,-,DODGE,Intrepid,1999,Sedan,No,Petrol,2.7,215064 km,6.0,Automatic,Front,04-May,Left wheel,Beige,5
+45781831,1998,7000,-,BMW,528,1998,Sedan,Yes,Petrol,2.8,124000 km,6.0,Manual,Rear,04-May,Left wheel,Black,0
+45760001,1989,2000,-,ZAZ,969 968m,1989,Coupe,No,Petrol,0.8,201000 km,3.0,Manual,Front,02-Mar,Left wheel,Blue,0
+45759679,1999,2800,-,HYUNDAI,Elantra,1999,Sedan,No,Petrol,2,1111 km,4.0,Automatic,Front,04-May,Left wheel,Silver,4
+45801783,1995,6272,-,TOYOTA,RAV 4,1995,Jeep,No,CNG,2,0 km,4.0,Automatic,4x4,02-Mar,Right-hand drive,Blue,0
+45774871,1999,3700,-,VAZ,2107 07,1999,Sedan,No,Petrol,1.7,1000 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45772435,1996,3000,-,OPEL,Astra,1996,Universal,No,CNG,1.6,600000 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45781584,1995,6272,-,VOLVO,960,1995,Sedan,Yes,Petrol,2.5,253442 km,6.0,Automatic,Rear,04-May,Left wheel,White,2
+45800806,1995,7527,-,FORD,Transit,1995,Microbus,No,Diesel,2.5,111111 km,4.0,Manual,Rear,04-May,Left wheel,Yellow,2
+45783822,1998,7840,-,MERCEDES-BENZ,E 280,1998,Sedan,Yes,CNG,2.8,3200 km,6.0,Automatic,4x4,04-May,Left wheel,Black,6
+45800811,1998,3000,-,ROVER,200,1998,Coupe,No,Petrol,1.4,0 km,4.0,Manual,Front,02-Mar,Left wheel,Silver,3
+45786982,1996,9722,-,FORD,Transit,1996,Microbus,No,Diesel,2.5,270000 km,4.0,Manual,Rear,04-May,Left wheel,Sky blue,2
+45789343,1996,3000,-,OPEL,Astra,1996,Sedan,No,CNG,1.6,1111 km,4.0,Manual,Front,04-May,Left wheel,Black,4
+45814759,1996,3000,1688,VOLKSWAGEN,Vento,1996,Sedan,No,Petrol,2,203658 km,4.0,Manual,Front,04-May,Left wheel,Black,2
+45783249,1998,5645,-,OPEL,Vectra,1998,Sedan,No,Petrol,1.6,3500 km,4.0,Manual,Front,04-May,Left wheel,Blue,6
+45767115,1995,2509,-,BMW,318,1995,Hatchback,No,Petrol,2,0 km,6.0,Manual,Rear,02-Mar,Left wheel,Black,0
+45776884,1999,5331,-,MERCEDES-BENZ,C 180,1999,Sedan,No,CNG,1.8,0 km,4.0,Tiptronic,Rear,04-May,Right-hand drive,Blue,2
+45610723,1998,6272,-,DAIHATSU,Terios,1998,Jeep,No,Petrol,1.3,1000 km,4.0,Manual,4x4,04-May,Left wheel,Purple,0
+45781938,1988,2195,-,VAZ,2107,1988,Sedan,No,Petrol,1.5,150000 km,4.0,Manual,Rear,04-May,Left wheel,Blue,0
+45776750,1964,5331,-,UAZ,Patriot,1964,Jeep,No,Petrol,2.4,50000 km,4.0,Manual,4x4,02-Mar,Left wheel,Green,0
+45573337,1998,10036,-,MITSUBISHI,Pajero IO,1998,Jeep,No,Petrol,1.8,130000 km,4.0,Automatic,4x4,04-May,Left wheel,Blue,0
+24940334,1999,25089,-,LINCOLN,Navigator,1999,Limousine,Yes,Petrol,5.4,99000 km,8.0,Automatic,4x4,04-May,Left wheel,White,4
+45777845,1999,5645,5908,BMW,520,1999,Sedan,No,Petrol,2.5,0 km,6.0,Tiptronic,Rear,04-May,Right-hand drive,Silver,4
+45776908,1993,8467,-,SUZUKI,Escudo,1993,Jeep,No,Petrol,1.6,170000 km,4.0,Manual,4x4,04-May,Right-hand drive,Grey,2
+45776706,1994,9408,-,MITSUBISHI,Pajero,1994,Jeep,Yes,Diesel,2.5 Turbo,211433 km,4.0,Manual,4x4,02-Mar,Left wheel,White,2
+45625688,1999,5645,-,VOLKSWAGEN,Golf 4,1999,Universal,No,LPG,1.6,180056 km,4.0,Manual,Front,04-May,Right-hand drive,White,4
+45791438,1999,4704,-,VOLKSWAGEN,Passat,1999,Sedan,No,CNG,1.8 Turbo,200000 km,4.0,Tiptronic,Front,04-May,Right-hand drive,Silver,4
+45748270,1999,19444,-,MERCEDES-BENZ,Sprinter,1999,Microbus,No,Diesel,2.9,0 km,4.0,Manual,Rear,>5,Left wheel,White,2
+45793128,1992,17249,-,BMW,528,1992,Sedan,Yes,Petrol,2.8,1000 km,6.0,Manual,Rear,04-May,Left wheel,Black,2
+45793032,1997,13000,-,MERCEDES-BENZ,Vito,1997,Microbus,No,LPG,2,170000 km,6.0,Manual,Front,02-Mar,Left wheel,Red,2
+45768807,1995,2500,-,AUDI,A6,1995,Sedan,Yes,CNG,2.8,0 km,6.0,Automatic,Front,04-May,Left wheel,Grey,4
+45801109,1974,2437,-,VAZ,2106,1974,Sedan,No,Petrol,0.6,5200 km,1.0,Manual,Rear,02-Mar,Left wheel,White,10
+45770711,1995,6272,-,BMW,320 I,1995,Sedan,No,Petrol,2,354000 km,6.0,Manual,Rear,04-May,Left wheel,Blue,2
+45720490,1998,7840,1685,BMW,320,1998,Universal,Yes,LPG,2,0 km,6.0,Automatic,Rear,04-May,Left wheel,Silver,4
+45792996,1999,4704,-,VOLKSWAGEN,Jetta,1999,Sedan,Yes,Petrol,2,185000 km,4.0,Manual,Front,04-May,Left wheel,Silver,0
+45794246,1996,4704,-,MERCEDES-BENZ,E 200,1996,Sedan,No,CNG,2,777777 km,4.0,Manual,Rear,04-May,Left wheel,Silver,4
+45789598,1998,6000,-,VOLKSWAGEN,Golf 4,1998,Hatchback,No,CNG,1.6,272000 km,4.0,Manual,Front,04-May,Left wheel,Silver,0
+45804081,1998,4704,-,SUZUKI,Grand Vitara,1998,Jeep,Yes,Petrol,2.5,320000 km,6.0,Automatic,Rear,04-May,Left wheel,Black,0
+45701453,1997,6893,-,MERCEDES-BENZ,CLK 200,1997,Coupe,No,Petrol,2,14000 km,4.0,Manual,Rear,02-Mar,Left wheel,Black,2
+45120849,1992,3450,-,VOLKSWAGEN,Golf,1992,Hatchback,No,CNG,2,111111 km,4.0,Manual,Front,04-May,Left wheel,Black,4
+45786809,1998,7213,-,BMW,528,1998,Sedan,No,Petrol,2.8,290000 km,6.0,Manual,Rear,04-May,Left wheel,Green,4
+45503635,1994,6272,-,FORD,Transit,1994,Microbus,No,Diesel,2.5,111000 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45787320,1998,1700,-,TOYOTA,Corolla spacio,1998,Hatchback,No,Petrol,1.6,299999 km,4.0,Automatic,Front,04-May,Right-hand drive,White,0
+44284487,1995,54882,-,MERCEDES-BENZ,G 350,1995,Jeep,Yes,Diesel,3.2 Turbo,213700 km,6.0,Tiptronic,4x4,04-May,Left wheel,Silver,8
+45683846,1995,12544,-,FORD,Transit,1995,Goods wagon,No,Diesel,2.5 Turbo,207888 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45788451,1998,6272,-,BMW,318,1998,Sedan,No,Petrol,1.9,0 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45757478,1996,40769,-,MERCEDES-BENZ,C 180,1996,Sedan,No,Petrol,1.8,212485 km,8.0,Manual,Rear,04-May,Left wheel,Green,2
+42204519,1998,37354,-,PORSCHE,911 meqanika,1998,Coupe,Yes,Petrol,3.4,105498 km,6.0,Manual,Rear,02-Mar,Left wheel,Silver,8
+45794879,1998,5645,-,VAZ,2121 (Niva),1998,Jeep,No,Petrol,1.7,50000 km,4.0,Manual,4x4,02-Mar,Left wheel,Green,0
+45812939,1990,5331,-,GAZ,24,1990,Universal,Yes,Petrol,6.3,2000 km,8.0,Manual,4x4,02-Mar,Left wheel,Green,0
+45778055,1999,5018,-,MERCEDES-BENZ,C 240,1999,Sedan,Yes,CNG,2.4,300800 km,6.0,Tiptronic,Rear,04-May,Left wheel,Black,6
+45816600,1997,9408,-,BMW,3.20E+38,1997,Sedan,No,Petrol,2,25000 km,6.0,Manual,Rear,04-May,Left wheel,White,2
+45764276,1995,1500,-,VAZ,2121 (Niva),1995,Jeep,No,CNG,1.7,0 km,4.0,Manual,4x4,02-Mar,Left wheel,Red,0
+45804899,1998,11290,-,MERCEDES-BENZ,Sprinter,1998,Microbus,No,Diesel,2.9 Turbo,270000 km,5.0,Manual,Rear,04-May,Right-hand drive,White,1
+45776723,1996,4704,-,OPEL,Vectra B,1996,Sedan,No,Petrol,1.8,260000 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45793107,1995,5959,-,MERCEDES-BENZ,C 180,1995,Sedan,No,CNG,1.8,2147483647 km,4.0,Manual,Rear,04-May,Left wheel,Blue,5
+45808746,1995,1000,-,FIAT,Panda,1995,Sedan,No,Petrol,1,1300 km,4.0,Manual,Front,02-Mar,Left wheel,Red,0
+45789758,1997,4391,-,OPEL,Astra,1997,Universal,No,CNG,1.6,294271 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45747500,1996,7527,-,BMW,520,1996,Sedan,No,Petrol,2,44444 km,6.0,Manual,Rear,04-May,Left wheel,Blue,2
+45814872,1987,6899,-,UAZ,31514,1987,Microbus,No,CNG,2.4,354000 km,4.0,Manual,4x4,04-May,Left wheel,Green,6
+45778114,1996,15367,-,MITSUBISHI,Delica,1996,Minivan,No,Diesel,2.8 Turbo,160000 km,4.0,Automatic,4x4,02-Mar,Right-hand drive,Green,1
+45772240,1999,6272,-,OPEL,Astra,1999,Goods wagon,No,Petrol,1.6,223000 km,4.0,Manual,Front,04-May,Left wheel,Black,8
+45549874,1998,9408,-,FORD,Transit,1998,Goods wagon,No,Diesel,2.5,228000 km,4.0,Manual,Rear,02-Mar,Left wheel,White,2
+45808689,1997,6900,-,VAZ,2121 (Niva),1997,Jeep,No,Petrol,1.7,200000 km,4.0,Manual,4x4,02-Mar,Left wheel,Green,0
+45788161,1998,6272,-,HONDA,Cr-v Cr-v,1998,Jeep,No,CNG,2,20000 km,4.0,Automatic,4x4,04-May,Left wheel,Silver,5
+45796801,1998,2195,-,FORD,Fiesta,1998,Sedan,No,Petrol,1,0 km,4.0,Manual,Front,02-Mar,Left wheel,Blue,2
+45788531,1999,7840,-,MITSUBISHI,Pajero IO,1999,Jeep,No,Petrol,1.8,225000 km,4.0,Automatic,4x4,04-May,Left wheel,Blue,2
+45800281,1998,6586,-,OPEL,Astra,1998,Goods wagon,No,CNG,1.6,200000 km,4.0,Manual,Front,04-May,Left wheel,Silver,2
+45805884,1995,3400,-,MERCEDES-BENZ,C 180,1995,Sedan,No,Petrol,1.8,333333 km,4.0,Manual,Front,04-May,Left wheel,White,0
+45786643,1999,7683,-,MERCEDES-BENZ,C 180,1999,Sedan,No,CNG,1.8,250000 km,4.0,Manual,Rear,04-May,Left wheel,Blue,4
+45808194,1997,2600,-,VOLKSWAGEN,T3,1997,Hatchback,No,Petrol,1.6,3568 km,4.0,Manual,Front,04-May,Left wheel,Red,2
+45523519,1992,3700,-,OPEL,Astra,1992,Sedan,No,Petrol,1.8,11111 km,4.0,Automatic,Front,04-May,Left wheel,Carnelian red,3
+32171534,1943,119172,-,MERCEDES-BENZ,230 W153,1943,Sedan,Yes,Petrol,2.2,69000 km,4.0,Automatic,Rear,04-May,Left wheel,White,0
+45788638,1989,2500,-,VOLKSWAGEN,Golf 2,1989,Hatchback,Yes,Petrol,1.8,123457 km,4.0,Manual,Front,02-Mar,Left wheel,Blue,0
+45761034,1999,4700,-,OPEL,Omega,1999,Sedan,Yes,CNG,3,180000 km,6.0,Manual,Rear,04-May,Left wheel,Black,12
+45802096,1999,8467,-,MERCEDES-BENZ,C 220,1999,Sedan,No,Diesel,2.2 Turbo,1111 km,4.0,Manual,Rear,04-May,Left wheel,Beige,6
+45760061,1998,4391,-,OPEL,Vectra,1998,Sedan,No,CNG,1.6,30000 km,4.0,Manual,Front,04-May,Left wheel,White,2
+45761507,1996,2822,-,VOLKSWAGEN,Golf 3,1996,Hatchback,No,CNG,2,111111 km,4.0,Manual,Front,04-May,Left wheel,Black,2
+45781677,1993,7527,-,MITSUBISHI,Pajero,1993,Jeep,No,CNG,3,1111 km,6.0,Manual,4x4,02-Mar,Left wheel,Grey,0
+45776565,1999,2300,-,FORD,Cougar,1999,Coupe,Yes,Petrol,2.5,130000 km,6.0,Manual,Front,02-Mar,Left wheel,Silver,6
+45781952,1996,15681,-,MERCEDES-BENZ,E 420,1996,Sedan,Yes,LPG,4.2,125000 km,8.0,Automatic,Rear,04-May,Left wheel,Black,12
+45792577,1997,4077,-,OPEL,Vectra,1997,Sedan,No,CNG,1.6,0 km,4.0,Manual,Front,04-May,Left wheel,Carnelian red,2
+45804895,1999,9095,-,MERCEDES-BENZ,S 320,1999,Sedan,Yes,LPG,3.2,157000 km,6.0,Tiptronic,Rear,04-May,Left wheel,White,8
+45808858,1994,2500,-,DAIHATSU,Feroza,1994,Jeep,No,Petrol,1.6,100000 km,4.0,Manual,4x4,02-Mar,Left wheel,Green,0
+45747443,1978,1500,-,MOSKVICH,2140,1978,Goods wagon,No,Petrol,1.5 Turbo,654675 km,4.0,Manual,Rear,02-Mar,Left wheel,Blue,0
+45798604,1989,3450,-,OPEL,Vectra,1989,Sedan,No,Petrol,2,300000 km,4.0,Manual,Front,04-May,Left wheel,White,0
+45803981,1998,6899,-,OPEL,Astra,1998,Universal,No,Petrol,1.6,100000 km,4.0,Manual,Front,04-May,Left wheel,Grey,4
+45805637,1998,8781,-,MERCEDES-BENZ,E 220,1998,Sedan,No,Diesel,2.2,0 km,4.0,Manual,Rear,04-May,Left wheel,Blue,4
+45787163,1986,3450,-,FORD,Transit,1986,Microbus,No,Diesel,2.5,99999 km,4.0,Manual,Rear,04-May,Left wheel,Blue,0
+45780832,1999,6586,-,TOYOTA,Vitz,1999,Hatchback,No,Petrol,1,0 km,4.0,Automatic,Front,04-May,Right-hand drive,Red,2
+45800989,1999,2822,-,MITSUBISHI,Pajero,1999,Jeep,No,Petrol,1.8,1000 km,4.0,Automatic,4x4,02-Mar,Left wheel,Blue,2
+45813093,1996,5959,-,MERCEDES-BENZ,C 180,1996,Sedan,No,CNG,1.8,280000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45571319,1999,6272,-,VOLKSWAGEN,Jetta,1999,Sedan,No,CNG,2,0 km,4.0,Manual,Front,04-May,Left wheel,Red,4
+45448691,1999,8154,-,OPEL,Astra,1999,Universal,No,Petrol,1.6,157000 km,4.0,Manual,Front,04-May,Left wheel,White,4
+45775869,1996,4500,-,FORD,Transit,1996,Goods wagon,No,Diesel,2.5,11000 km,4.0,Manual,Rear,04-May,Left wheel,Blue,1
+45789791,1997,4704,-,OPEL,Astra,1997,Goods wagon,No,Petrol,1.6,0 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45801041,1997,16308,-,TOYOTA,Land Cruiser Prado RX,1997,Jeep,No,Petrol,2.7,213700 km,4.0,Automatic,4x4,02-Mar,Right-hand drive,Green,2
+45814388,1996,4077,-,OPEL,Astra,1996,Goods wagon,No,Petrol,1.6,304000 km,4.0,Manual,Front,04-May,Left wheel,Carnelian red,4
+45798737,1995,4701,-,OPEL,Astra,1995,Hatchback,No,Petrol,1.6,231000 km,4.0,Automatic,Front,02-Mar,Left wheel,Carnelian red,2
+45765367,1997,4000,-,VOLKSWAGEN,Golf,1997,Sedan,No,Petrol,1.8,111111 km,4.0,Manual,Front,02-Mar,Left wheel,Blue,2
+44828493,1989,4234,-,MERCEDES-BENZ,190,1989,Sedan,No,Petrol,2,0 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45788882,1996,5331,-,MERCEDES-BENZ,C 180,1996,Sedan,No,Petrol,1.8,290000 km,6.0,Automatic,Rear,04-May,Left wheel,Silver,4
+45799983,1983,1200,-,VAZ,2106,1983,Sedan,No,Petrol,1.6,10000 km,4.0,Manual,Rear,04-May,Left wheel,Green,0
+45801007,1998,15053,-,MERCEDES-BENZ,Sprinter,1998,Microbus,No,Diesel,3.5,7563145 km,4.0,Manual,Rear,04-May,Left wheel,Yellow,2
+44802910,1993,20385,-,JEEP,Wrangler,1993,Jeep,Yes,Petrol,4,1000 km,6.0,Manual,4x4,02-Mar,Left wheel,White,0
+45637397,1999,8450,-,MERCEDES-BENZ,C 180,1999,Sedan,No,Petrol,1.8,218374 km,4.0,Manual,Rear,04-May,Left wheel,Silver,12
+45775284,1996,3000,-,RENAULT,Twingo,1996,Hatchback,No,Petrol,1.2,111000 km,4.0,Manual,Front,02-Mar,Left wheel,Blue,2
+45810047,1997,11290,-,FORD,Transit,1997,Microbus,No,Diesel,2.5,0 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45815372,1998,7840,-,MERCEDES-BENZ,E 200,1998,Sedan,No,CNG,2,180003 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45792716,1993,3136,-,VOLKSWAGEN,Vento,1993,Sedan,No,Petrol,1.8,245000 km,4.0,Automatic,Front,04-May,Left wheel,Carnelian red,2
+45816187,1998,7213,-,MERCEDES-BENZ,E 320,1998,Sedan,Yes,Petrol,3.2,253000 km,6.0,Automatic,Rear,04-May,Left wheel,Silver,6
+45781772,1995,3500,-,OPEL,Tigra,1995,Coupe,No,Petrol,1.6,1000 km,4.0,Manual,Front,02-Mar,Left wheel,Black,2
+45776831,1997,13500,-,MERCEDES-BENZ,A 140 140,1997,Microbus,No,Diesel,2.9,111000 km,1.0,Manual,Rear,04-May,Left wheel,Carnelian red,1
+45806681,1995,8781,-,BMW,328 DRIFT CAR,1995,Coupe,No,Petrol,3.1,177000 km,6.0,Manual,Rear,02-Mar,Left wheel,Red,0
+45773581,1994,3136,-,OPEL,Vectra,1994,Sedan,No,Petrol,2,2697 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45788496,1989,5331,-,MERCEDES-BENZ,E 300,1989,Sedan,No,Petrol,3,367000 km,6.0,Automatic,Rear,04-May,Left wheel,Grey,0
+45781829,1996,9408,-,MITSUBISHI,Pajero,1996,Jeep,No,CNG,2.4,198000 km,6.0,Automatic,4x4,02-Mar,Left wheel,Blue,2
+45807762,1998,15500,-,MERCEDES-BENZ,Sprinter,1998,Microbus,No,Diesel,2.9 Turbo,0 km,5.0,Manual,Rear,02-Mar,Left wheel,Blue,0
+45793459,1990,3000,-,VAZ,2107,1990,Sedan,No,Petrol,0.3,18101 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45763666,1998,2500,-,OPEL,Astra td,1998,Universal,No,Diesel,1.7 Turbo,0 km,4.0,Manual,Front,04-May,Left wheel,Black,2
+45793443,1997,4077,-,GAZ,3110,1997,Sedan,No,CNG,2.4,0 km,4.0,Manual,Rear,04-May,Left wheel,Black,0
+45787361,1995,3136,-,FORD,Mondeo,1995,Hatchback,No,CNG,1.6,250000 km,4.0,Manual,Front,04-May,Left wheel,Silver,2
+44896056,1999,8154,-,OPEL,Astra G,1999,Sedan,No,Petrol,1.6,200000 km,4.0,Manual,Front,04-May,Left wheel,Silver,4
+45815779,1999,6899,-,OPEL,Astra,1999,Goods wagon,No,Petrol,1.6,202966 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45769131,1999,8467,-,NISSAN,Pathfinder,1999,Jeep,No,CNG,3.3,1600 km,6.0,Automatic,4x4,04-May,Left wheel,Black,16
+45801392,1994,4500,-,OPEL,Astra,1994,Sedan,No,Petrol,1.6,250000 km,4.0,Manual,Front,04-May,Left wheel,Green,0
+45787171,1999,6272,-,MERCEDES-BENZ,Vito,1999,Minivan,No,Diesel,2.3,5555551 km,4.0,Manual,Front,02-Mar,Left wheel,White,1
+45807541,1994,5645,-,VOLKSWAGEN,Golf Gti,1994,Hatchback,No,Petrol,2,126000 km,4.0,Manual,Front,02-Mar,Left wheel,Grey,0
+45432915,1998,6899,-,HONDA,Cr-v,1998,Jeep,No,Petrol,2,282099 km,4.0,Automatic,Front,04-May,Left wheel,Black,0
+45793049,1996,6115,-,VOLKSWAGEN,Vento,1996,Sedan,No,Petrol,1.8,32585 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+44702416,1997,6899,-,MITSUBISHI,Pajero,1997,Jeep,Yes,Petrol,3.5,0 km,6.0,Tiptronic,4x4,02-Mar,Right-hand drive,Silver,8
+45810658,1998,6272,-,HONDA,Cr-v,1998,Jeep,No,Petrol,2,111111 km,4.0,Automatic,4x4,04-May,Right-hand drive,Green,2
+45771216,1999,7840,-,MERCEDES-BENZ,C 230,1999,Sedan,Yes,CNG,2.3,300000 km,4.0,Automatic,Rear,04-May,Left wheel,Silver,4
+45788304,1992,3293,-,VOLKSWAGEN,Golf,1992,Hatchback,No,CNG,1.8,288094 km,4.0,Manual,Front,04-May,Left wheel,Black,1
+45788525,1999,9408,-,HONDA,Cr-v,1999,Jeep,No,Petrol,2,1700 km,4.0,Automatic,4x4,04-May,Right-hand drive,White,3
+45784854,1999,6272,2082,SUBARU,Forester,1999,Jeep,No,Petrol,2.5,26000 km,4.0,Automatic,4x4,04-May,Left wheel,Grey,4
+45786214,1992,7840,-,VOLKSWAGEN,Golf,1992,Hatchback,No,Petrol,1.8,100000 km,4.0,Manual,Front,04-May,Left wheel,Black,1
+45813358,1994,4704,-,MERCEDES-BENZ,C 220,1994,Sedan,No,CNG,2.2,0 km,4.0,Manual,Rear,04-May,Left wheel,Black,2
+45765077,1997,7840,-,BMW,528,1997,Sedan,Yes,Petrol,2.8,455855 km,6.0,Manual,Rear,04-May,Left wheel,Black,6
+45798721,1965,65858,-,FORD,Mustang,1965,Coupe,Yes,Petrol,4.7,68800 km,8.0,Automatic,Front,02-Mar,Left wheel,Red,2
+45801253,1998,1882,-,PEUGEOT,206,1998,Sedan,No,Petrol,1.4,100000 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45810867,1999,4800,-,OPEL,Corsa,1999,Sedan,No,Petrol,1.2,1234567899 km,4.0,Manual,Front,04-May,Left wheel,Silver,2
+45781892,1998,4704,-,MITSUBISHI,Eclipse,1998,Cabriolet,No,Petrol,2.4,214400 km,4.0,Automatic,Front,02-Mar,Left wheel,Black,0
+45777489,1999,3300,-,VAZ,2121 (Niva),1999,Jeep,No,Petrol,1.7,10000 km,4.0,Manual,4x4,02-Mar,Left wheel,White,0
+45765106,1994,5488,-,BMW,3.18E+38,1994,Coupe,No,Petrol,2.5,240000 km,6.0,Manual,Rear,02-Mar,Left wheel,Black,0
+45815571,1998,10036,-,LINCOLN,Navigator,1998,Jeep,Yes,Petrol,5.4,155200 km,8.0,Automatic,4x4,04-May,Left wheel,Black,6
+45761961,1993,2822,-,VOLKSWAGEN,Vento,1993,Sedan,No,CNG,1.8,1000 km,4.0,Manual,Front,04-May,Left wheel,Silver,2
+45814973,1996,6586,-,MERCEDES-BENZ,C 200,1996,Sedan,No,CNG,2,0 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45815366,1996,23521,-,FORD,Transit,1996,Microbus,No,Diesel,2.5,123000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45815372,1998,7840,-,MERCEDES-BENZ,E 200,1998,Sedan,No,CNG,2,180003 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45765120,1998,6272,-,OPEL,Vectra,1998,Sedan,No,Petrol,1.6,21000 km,4.0,Automatic,Front,04-May,Left wheel,Silver,4
+45793406,1995,3136,-,OPEL,Corsa,1995,Hatchback,No,Petrol,1.4,100000 km,4.0,Manual,Front,02-Mar,Left wheel,Grey,2
+45432915,1998,6899,-,HONDA,Cr-v,1998,Jeep,No,Petrol,2,282099 km,4.0,Automatic,Front,04-May,Left wheel,Black,0
+45765530,1999,1,-,OPEL,Astra,1999,Sedan,Yes,Petrol,1.6,122231 km,4.0,Manual,Front,04-May,Left wheel,Silver,4
+45756731,1996,7840,-,GAZ,322173,1996,Jeep,Yes,Petrol,2.8,215852 km,8.0,Manual,Rear,02-Mar,Left wheel,Yellow,15
+45808745,1995,7000,-,MERCEDES-BENZ,C 200,1995,Sedan,No,Petrol,2,0 km,4.0,Manual,Rear,04-May,Left wheel,Blue,6
+45805557,1997,3763,-,AUDI,A6,1997,Sedan,No,Petrol,2.6,111111 km,6.0,Automatic,4x4,04-May,Left wheel,Red,2
+45781111,1996,2500,-,OPEL,Omega B,1996,Sedan,No,CNG,2,177777 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45808746,1995,1000,-,FIAT,Panda,1995,Sedan,No,Petrol,1,1300 km,4.0,Manual,Front,02-Mar,Left wheel,Red,0
+45761052,1991,4704,-,MERCEDES-BENZ,190,1991,Sedan,No,Petrol,2,200000 km,4.0,Manual,Front,04-May,Left wheel,Red,4
+45778619,1990,3136,-,VOLKSWAGEN,Golf,1990,Sedan,No,CNG,1.8,500 km,4.0,Manual,Front,04-May,Left wheel,Blue,0
+45602503,1993,3450,-,VOLKSWAGEN,Golf,1993,Hatchback,No,CNG,1.6,110000 km,4.0,Manual,Front,04-May,Left wheel,Silver,2
+45793988,1998,5000,-,MERCEDES-BENZ,B 220,1998,Sedan,No,Petrol,1.8,23000 km,4.0,Manual,Front,04-May,Left wheel,Black,4
+45816595,1992,3600,-,MERCEDES-BENZ,190,1992,Sedan,No,Petrol,1.8,0 km,4.0,Manual,Front,04-May,Left wheel,Black,2
+45793492,1997,3763,-,VOLKSWAGEN,Golf 4,1997,Sedan,No,CNG,1.6,0 km,4.0,Manual,Front,04-May,Left wheel,Silver,2
+45815541,1992,4234,-,BMW,520 I,1992,Sedan,Yes,Petrol,2,300000 km,6.0,Manual,Rear,04-May,Left wheel,Green,2
+45774549,1998,7840,-,MERCEDES-BENZ,CLK 320,1998,Coupe,Yes,CNG,3.2,111111 km,6.0,Automatic,Rear,02-Mar,Left wheel,Black,2
+45776636,1999,6899,-,MERCEDES-BENZ,CLK 200 200,1999,Sedan,Yes,Petrol,2,14566 km,8.0,Automatic,Rear,02-Mar,Left wheel,Blue,12
+45809141,1997,4704,-,OPEL,Vectra,1997,Sedan,No,CNG,1.8,585000 km,4.0,Manual,Front,04-May,Left wheel,Silver,2
+45776785,1999,6272,-,BMW,528,1999,Sedan,No,Petrol,2.8,26000 km,6.0,Manual,Rear,04-May,Left wheel,Black,6
+45789042,1996,9408,-,MERCEDES-BENZ,E 230,1996,Limousine,No,CNG,2.3,310000 km,4.0,Manual,Rear,04-May,Left wheel,Silver,2
+45432915,1998,6899,-,HONDA,Cr-v,1998,Jeep,No,Petrol,2,282099 km,4.0,Automatic,Front,04-May,Left wheel,Black,0
+45787540,1997,6272,-,MERCEDES-BENZ,280,1997,Sedan,No,CNG,2.8,30000 km,6.0,Automatic,Rear,04-May,Left wheel,Blue,4
+45813513,1995,2000,-,HONDA,Civic,1995,Sedan,No,Petrol,1.4,210000 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45779485,1995,3450,-,MERCEDES-BENZ,C 180,1995,Sedan,No,Petrol,1.8,20000 km,4.0,Manual,Rear,04-May,Left wheel,Blue,2
+45786142,1997,4077,-,OPEL,Astra,1997,Sedan,No,Petrol,1.6,180000 km,4.0,Automatic,Front,04-May,Left wheel,Grey,2
+45776878,1996,8467,-,MERCEDES-BENZ,E 320,1996,Sedan,Yes,CNG,3.2,224643 km,6.0,Manual,Rear,04-May,Left wheel,Silver,6
+45675221,1998,6899,-,MERCEDES-BENZ,SLK 230,1998,Cabriolet,No,Petrol,2.3,202000 km,4.0,Automatic,Rear,02-Mar,Left wheel,Silver,0
+45761873,1996,5331,-,HONDA,Cr-v,1996,Jeep,No,Petrol,2,30000 km,4.0,Automatic,Front,04-May,Right-hand drive,Blue,2
+42410753,1998,4200,-,MAZDA,Millenia,1998,Sedan,No,Petrol,2,160000 km,6.0,Automatic,Front,04-May,Right-hand drive,Blue,6
+45788676,1994,4000,-,VOLKSWAGEN,Vento,1994,Sedan,No,Petrol,1.8,182000 km,4.0,Manual,Front,04-May,Left wheel,Blue,0
+45786847,1998,18817,-,FORD,Transit,1998,Microbus,No,Diesel,2.5 Turbo,111111 km,6.0,Manual,Rear,04-May,Left wheel,Blue,2
+45590631,1996,627,1368,HONDA,Civic,1996,Hatchback,No,Petrol,1.6,3445 km,4.0,Manual,Front,04-May,Left wheel,Green,0
+45775390,1995,7840,-,BMW,730,1995,Sedan,Yes,Petrol,3,0 km,8.0,Automatic,Rear,04-May,Left wheel,Green,6
+45660992,1997,6500,-,BMW,318 m,1997,Sedan,No,Petrol,1.8,284000 km,4.0,Manual,Rear,04-May,Left wheel,Black,2
+45776767,1996,4704,-,TOYOTA,RAV 4,1996,Jeep,No,Petrol,2,0 km,4.0,Automatic,4x4,02-Mar,Right-hand drive,Blue,4
+45783583,1997,7840,-,MERCEDES-BENZ,E 200 w210,1997,Sedan,No,Petrol,2,0 km,4.0,Manual,Rear,04-May,Left wheel,Blue,4
+45801109,1974,2437,-,VAZ,2106,1974,Sedan,No,Petrol,0.6,5200 km,1.0,Manual,Rear,02-Mar,Left wheel,White,10
+45793494,1998,7213,-,OPEL,Astra,1998,Hatchback,No,LPG,1.6,160000 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45799454,1998,8781,-,MERCEDES-BENZ,C 180,1998,Goods wagon,No,Petrol,1.8,0 km,6.0,Manual,Rear,04-May,Left wheel,Silver,8
+45173067,1999,10976,-,MERCEDES-BENZ,ML 320,1999,Jeep,Yes,LPG,3.2,184000 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,8
+45786053,1997,10349,-,MERCEDES-BENZ,Sprinter,1997,Microbus,Yes,Diesel,2.9 Turbo,3333 km,6.0,Manual,Rear,02-Mar,Left wheel,Red,2
+45793030,1998,5000,-,OPEL,Combo,1998,Goods wagon,No,Diesel,1.7 Turbo,0 km,4.0,Manual,Front,02-Mar,Left wheel,White,1
+45787482,1985,941,-,MOSKVICH,2140,1985,Sedan,No,Petrol,1.5,20000000 km,4.0,Manual,Rear,04-May,Left wheel,Red,0
+45774579,1992,10349,-,MITSUBISHI,Pajero,1992,Jeep,No,Diesel,2.5,280000 km,6.0,Automatic,4x4,04-May,Right-hand drive,Black,2
+45777216,1995,2700,-,HONDA,Civic,1995,Hatchback,No,Petrol,1.3,2000 km,4.0,Manual,Front,02-Mar,Left wheel,Silver,2
+45797514,1984,2000,-,VAZ,2106,1984,Sedan,No,Petrol,1.5,90000 km,4.0,Manual,Rear,04-May,Left wheel,Red,0
+44818869,1996,3763,-,VAZ,2106,1996,Sedan,No,Petrol,1.6,0 km,4.0,Manual,Rear,04-May,Left wheel,Beige,0
+45816380,1994,1568,-,OPEL,Vectra,1994,Hatchback,Yes,CNG,1.6,100000 km,4.0,Manual,Front,04-May,Left wheel,Carnelian red,2
+45811561,1997,7840,-,FORD,Transit,1997,Microbus,No,Diesel,2.5 Turbo,400000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45793715,1998,6272,-,MERCEDES-BENZ,CLK 320,1998,Coupe,Yes,Petrol,3.2,180264 km,6.0,Automatic,Rear,02-Mar,Left wheel,Red,2
+45807756,1991,5500,-,FORD,Transit,1991,Microbus,No,Diesel,2.5,11111111 km,4.0,Manual,Rear,02-Mar,Left wheel,White,0
+45781790,1998,5331,-,OPEL,Astra,1998,Sedan,No,Petrol,1.6,30000 km,4.0,Manual,Front,04-May,Left wheel,Carnelian red,5
+45806201,1999,8781,-,OPEL,Sintra,1999,Minivan,No,CNG,3,316500 km,6.0,Automatic,Front,04-May,Left wheel,Silver,6
+45776784,1996,3600,-,FORD,KA,1996,Coupe,No,Petrol,1.3,276000 km,4.0,Manual,Front,02-Mar,Left wheel,Green,0
+45781830,1998,8500,-,OPEL,Astra,1998,Hatchback,No,Petrol,1.6,150000 km,4.0,Manual,Front,04-May,Left wheel,Black,4
+45545175,1997,14113,-,ISUZU,VehiCross,1997,Jeep,Yes,Petrol,3.2,240000 km,6.0,Automatic,4x4,02-Mar,Left wheel,Grey,6
+45787104,1998,15681,-,FORD,Transit 100LD,1998,Microbus,No,Diesel,2.5,250000 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45810269,1976,400,-,OPEL,Crossland X,1976,Jeep,No,CNG,2.4,255888 km,8.0,Manual,Front,04-May,Left wheel,Red,10
+45771286,1999,6272,-,MITSUBISHI,Chariot,1999,Minivan,No,Petrol,2.4,98000 km,4.0,Tiptronic,Front,04-May,Right-hand drive,White,4
+45798446,1998,3500,-,OPEL,Vectra,1998,Sedan,No,CNG,2,0 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45779518,1999,4077,-,VOLKSWAGEN,Passat pasat,1999,Sedan,Yes,Petrol,2.3,4444 km,5.0,Manual,Front,04-May,Left wheel,Sky blue,4
+45815468,1953,314,-,MOSKVICH,401,1953,Hatchback,No,Petrol,0.6,150000 km,4.0,Manual,Rear,04-May,Left wheel,Sky blue,1
+45774280,1992,3500,-,MERCEDES-BENZ,230,1992,Sedan,No,CNG,2.3,220000 km,4.0,Manual,Rear,04-May,Right-hand drive,Black,2
+45815803,1999,10976,-,FORD,Transit,1999,Goods wagon,No,Diesel,2.5,137000 km,4.0,Manual,Rear,04-May,Left wheel,Blue,2
+45761485,1994,1700,-,OPEL,Astra,1994,Sedan,No,CNG,1.6,0 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45795180,1998,5959,2004,MERCEDES-BENZ,240,1998,Sedan,No,Petrol,2.4,1700000 km,6.0,Automatic,Rear,04-May,Left wheel,Silver,6
+45768909,1995,5331,-,MERCEDES-BENZ,C 180,1995,Sedan,No,Petrol,1.8 Turbo,335000 km,4.0,Manual,Rear,04-May,Left wheel,Silver,2
+45794124,1998,6586,-,HONDA,Cr-v,1998,Jeep,No,LPG,2,100000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Silver,12
+45808344,1990,2700,-,UAZ,31514,1990,Pickup,No,Petrol,2,500000 km,4.0,Manual,4x4,04-May,Left wheel,Black,0
+45793496,1985,4200,-,MERCEDES-BENZ,190,1985,Sedan,No,CNG,2,284000 km,4.0,Manual,Rear,04-May,Left wheel,Red,0
+45800014,1999,4391,-,VAZ,2121 (Niva),1999,Sedan,Yes,Petrol,1.7,1000 km,5.0,Manual,4x4,02-Mar,Left wheel,White,6
+45782964,1999,5018,-,OPEL,Corsa,1999,Coupe,No,Petrol,1.2,198000 km,4.0,Manual,Front,02-Mar,Left wheel,Silver,4
+45815739,1997,5645,-,VOLKSWAGEN,Jetta,1997,Sedan,No,Petrol,2,0 km,2.0,Manual,Front,04-May,Left wheel,Black,2
+43400117,1998,1650,-,MITSUBISHI,Chariot,1998,Goods wagon,No,Petrol,2.4,1000 km,6.0,Automatic,Front,04-May,Right-hand drive,Silver,4
+45721611,1999,5959,-,OPEL,Vectra,1999,Goods wagon,No,Petrol,1.8,200000 km,4.0,Manual,Front,04-May,Left wheel,Silver,4
+45810726,1997,7840,-,OPEL,Sintra,1997,Minivan,No,LPG,2.2,300000 km,4.0,Manual,Front,04-May,Left wheel,Silver,6
+45797417,1999,7527,-,MERCEDES-BENZ,Vito,1999,Minivan,Yes,CNG,2.3,200000 km,4.0,Automatic,Front,04-May,Right-hand drive,Silver,4
+45781147,1992,2500,-,NISSAN,Micra,1992,Coupe,No,Petrol,1,262000 km,4.0,Manual,Front,02-Mar,Left wheel,Black,0
+45801465,1997,5175,-,VOLKSWAGEN,Golf,1997,Hatchback,No,CNG,2,180008 km,4.0,Manual,Front,04-May,Right-hand drive,Black,2
+45683846,1995,12544,-,FORD,Transit,1995,Goods wagon,No,Diesel,2.5 Turbo,207888 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45814752,1999,8467,-,MITSUBISHI,Pajero IO,1999,Jeep,No,Petrol,1.8,155000 km,4.0,Automatic,4x4,04-May,Left wheel,White,4
+45675113,1997,5645,-,HONDA,Cr-v,1997,Jeep,No,Petrol,2,230000 km,4.0,Automatic,Front,04-May,Right-hand drive,Silver,2
+45780665,1999,5802,-,VOLVO,S80,1999,Sedan,Yes,Petrol,2.4,350000 km,5.0,Automatic,Front,04-May,Left wheel,Silver,6
+45239809,1993,15681,-,TOYOTA,Land Cruiser,1993,Jeep,Yes,Diesel,4.2,126000 km,6.0,Manual,4x4,04-May,Left wheel,Green,0
+45793339,1998,5645,-,OPEL,Astra,1998,Hatchback,No,Petrol,1.6,211000 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45368790,1998,6899,-,OPEL,Astra,1998,Universal,No,CNG,1.6,256000 km,4.0,Manual,Front,04-May,Left wheel,Silver,4
+45327807,1998,4704,-,OPEL,Astra,1998,Sedan,No,Petrol,1.6,11111 km,4.0,Manual,Front,04-May,Left wheel,White,4
+45786049,1997,3763,-,OPEL,Vectra,1997,Goods wagon,No,Petrol,1.6,111111 km,4.0,Manual,Front,04-May,Left wheel,Grey,2
+45783942,1999,5331,-,LAND ROVER,Freelander,1999,Jeep,No,Petrol,1.8,204000 km,4.0,Manual,4x4,02-Mar,Right-hand drive,Carnelian red,4
+45598183,1957,7527,-,UAZ,31514,1957,Jeep,No,Petrol,2,0 km,4.0,Manual,4x4,02-Mar,Left wheel,Yellow,0
+45792986,1997,2979,-,VOLKSWAGEN,Polo,1997,Hatchback,No,Petrol,1.6,212000 km,4.0,Automatic,Front,04-May,Left wheel,Blue,2
+45752121,1997,6586,-,BMW,3.18E+38,1997,Sedan,Yes,Petrol,1.8,245000 km,4.0,Automatic,Rear,04-May,Left wheel,Black,4
+45780546,1987,10036,-,UAZ,31514,1987,Jeep,Yes,Petrol,2,0 km,4.0,Manual,4x4,04-May,Left wheel,Green,4
+45787051,1990,5331,-,UAZ,31514,1990,Jeep,No,Petrol,2.4,0 km,4.0,Manual,4x4,04-May,Left wheel,Black,0
+45474391,1999,8467,-,NISSAN,X-Terra,1999,Sedan,Yes,Petrol,5.9,210000 km,8.0,Automatic,Front,04-May,Left wheel,Black,12
+45813614,1996,200,-,FORD,Transit პერეგაროტკა,1996,Microbus,Yes,Diesel,2.5,200000 km,4.0,Manual,Rear,>5,Left wheel,White,0
+45761805,1992,5018,-,MITSUBISHI,Pajero 2.5diezel,1992,Jeep,No,Diesel,2.5 Turbo,111111 km,4.0,Automatic,4x4,04-May,Left wheel,Black,2
+45790935,1996,2200,1528,PEUGEOT,406,1996,Sedan,No,Petrol,1.8,283000 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45794584,1995,4077,-,OPEL,Astra,1995,Goods wagon,No,Petrol,1.4,1111111 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45760784,1999,6586,-,MERCEDES-BENZ,200,1999,Sedan,No,Diesel,2.0 Turbo,315000 km,4.0,Manual,Rear,04-May,Left wheel,Black,6
+45786473,1999,7840,-,BMW,320,1999,Sedan,No,Diesel,2.0 Turbo,350000 km,4.0,Manual,Rear,04-May,Left wheel,Blue,4
+45427988,1998,12544,-,MERCEDES-BENZ,S 500,1998,Sedan,Yes,LPG,5,20000 km,8.0,Tiptronic,Rear,04-May,Left wheel,Black,15
+45758747,1994,5500,-,MERCEDES-BENZ,C 180,1994,Sedan,Yes,Petrol,1.8,980087 km,4.0,Manual,Rear,04-May,Left wheel,Black,2
+45771425,1999,9700,-,BMW,525,1999,Sedan,No,Petrol,2.5,146000 km,6.0,Tiptronic,Rear,04-May,Left wheel,Silver,6
+45783603,1998,5331,-,BMW,318,1998,Sedan,Yes,Petrol,1.8,256848 km,4.0,Automatic,Rear,04-May,Right-hand drive,Green,5
+45731483,1980,2700,-,VOLKSWAGEN,Transporter,1980,Minivan,No,Petrol,2,111111 km,4.0,Manual,Rear,04-May,Left wheel,Beige,0
+45794948,1997,3500,-,OPEL,Astra,1997,Hatchback,No,CNG,1.6,131000 km,4.0,Manual,Front,04-May,Left wheel,Grey,1
+45776894,1995,4704,1529,MERCEDES-BENZ,C 180,1995,Sedan,No,CNG,1.8,0 km,4.0,Manual,Rear,04-May,Left wheel,Purple,4
+45788724,1998,7527,-,MERCEDES-BENZ,C 180 2.0,1998,Sedan,No,CNG,2,0 km,4.0,Manual,Rear,04-May,Left wheel,Silver,4
+45759526,1998,5500,-,SUBARU,Impreza,1998,Hatchback,No,Petrol,1.6,280000 km,4.0,Manual,4x4,04-May,Left wheel,Green,2
+45813841,1998,5018,-,SUBARU,Forester,1998,Jeep,No,Petrol,2,200000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Silver,0
+45806758,1999,6586,-,OPEL,Astra,1999,Universal,No,CNG,2,220000 km,4.0,Manual,Front,04-May,Left wheel,Green,4
+45768982,1997,4200,-,OPEL,Vectra,1997,Sedan,No,Petrol,1.6,6666 km,4.0,Manual,Front,04-May,Left wheel,Golden,4
+45770641,1999,14113,-,FORD,Transit,1999,Microbus,No,Diesel,2.5 Turbo,136000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45793403,1998,2900,-,OPEL,Frontera,1998,Jeep,No,Petrol,2,15000 km,4.0,Manual,4x4,02-Mar,Left wheel,Beige,0
+45798725,1998,7527,-,MERCEDES-BENZ,E 240,1998,Sedan,No,Petrol,2.4,270000 km,6.0,Manual,Rear,04-May,Left wheel,Silver,6
+45815372,1998,7840,-,MERCEDES-BENZ,E 200,1998,Sedan,No,CNG,2,180003 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45799860,1995,8781,-,FORD,Transit,1995,Microbus,No,Diesel,2.5 Turbo,30000 km,4.0,Manual,Rear,>5,Left wheel,Carnelian red,2
+45813101,1999,9408,-,MERCEDES-BENZ,S 500,1999,Sedan,Yes,Petrol,5,25000 km,8.0,Tiptronic,Rear,04-May,Left wheel,Black,6
+45798405,1998,9408,-,MITSUBISHI,Pajero IO,1998,Jeep,No,Petrol,1.8,196000 km,4.0,Automatic,4x4,04-May,Left wheel,Green,2
+45782048,1996,15367,-,SUZUKI,SJ 413 Samurai,1996,Jeep,No,Petrol,1.3,75000 km,4.0,Manual,4x4,02-Mar,Right-hand drive,Grey,0
+45793518,1995,9722,-,MITSUBISHI,Pajero,1995,Jeep,Yes,CNG,3.5,0 km,6.0,Automatic,4x4,04-May,Left wheel,White,0
+45755654,1999,7213,-,OPEL,Zafira,1999,Universal,No,Diesel,2.0 Turbo,290000 km,4.0,Manual,Front,04-May,Left wheel,Silver,2
+45798610,1998,5645,-,MITSUBISHI,Pajero IO,1998,Jeep,No,Petrol,1.8,125000 km,4.0,Automatic,4x4,02-Mar,Left wheel,Green,4
+45768783,1992,4391,-,FORD,Transit,1992,Microbus,No,Diesel,2.5,0 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45416006,1999,7997,-,MITSUBISHI,Pajero IO,1999,Jeep,No,Petrol,1.8,185000 km,4.0,Automatic,4x4,04-May,Left wheel,White,4
+45764479,1999,10976,-,FORD,Transit,1999,Microbus,No,Diesel,2.5,241000 km,4.0,Manual,Rear,02-Mar,Left wheel,White,2
+45779026,1998,11604,-,FORD,Transit,1998,Microbus,No,Diesel,2.5,12345 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45797327,1995,7840,-,FORD,Transit,1995,Microbus,No,Diesel,2.5,500000 km,4.0,Manual,Rear,04-May,Left wheel,Red,2
+26556126,1939,157,-,ROLLS-ROYCE,Phantom,1939,Cabriolet,Yes,Petrol,5,129000 km,8.0,Automatic,Rear,04-May,Left wheel,Silver,0
+43167475,1995,2979,-,RENAULT,Laguna,1995,Hatchback,No,CNG,1.8,217000 km,4.0,Manual,Front,04-May,Left wheel,Green,4
+45793583,1998,3800,-,AUDI,A6,1998,Sedan,Yes,Petrol,2.8,416000 km,6.0,Tiptronic,4x4,04-May,Left wheel,Golden,0
+44588678,1997,5331,-,FORD,Transit,1997,Microbus,No,Diesel,2.5,396672 km,1.0,Manual,Rear,02-Mar,Left wheel,White,0
+45792026,1988,3000,-,BMW,520,1988,Sedan,No,Petrol,2,222222 km,6.0,Manual,Rear,04-May,Left wheel,Black,1
+45815366,1996,23521,-,FORD,Transit,1996,Microbus,No,Diesel,2.5,123000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45761589,1998,8781,-,MERCEDES-BENZ,C 180,1998,Sedan,No,Petrol,1.8,0 km,4.0,Manual,Rear,04-May,Left wheel,Silver,2
+45815372,1998,7840,-,MERCEDES-BENZ,E 200,1998,Sedan,No,CNG,2,180003 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45675685,1997,4391,-,VOLKSWAGEN,Golf,1997,Sedan,No,CNG,1.8,174000 km,4.0,Manual,Front,04-May,Left wheel,Silver,4
+44672580,1998,2000,-,MITSUBISHI,Carisma,1998,Hatchback,Yes,Petrol,1.6,150000 km,4.0,Manual,Front,04-May,Left wheel,Silver,4
+45792877,1998,6899,-,OPEL,Astra,1998,Goods wagon,No,Petrol,1.6,150000 km,4.0,Manual,Front,04-May,Left wheel,Green,4
+45781982,1998,4704,-,NISSAN,Pathfinder,1998,Jeep,No,LPG,3.3,200000 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,4
+45786832,1997,7527,-,MERCEDES-BENZ,C 180,1997,Sedan,No,Petrol,1.8,312000 km,4.0,Manual,Rear,04-May,Left wheel,Silver,6
+45772870,1997,5018,-,VOLKSWAGEN,Passat,1997,Goods wagon,No,Petrol,1.8 Turbo,160000 km,4.0,Manual,Front,04-May,Left wheel,Blue,0
+45798512,1998,2800,-,OPEL,Astra,1998,Goods wagon,No,Diesel,1.7,55000 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45815366,1996,23521,-,FORD,Transit,1996,Microbus,No,Diesel,2.5,123000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45805116,1999,7840,-,MITSUBISHI,Pajero IO,1999,Jeep,No,Petrol,1.8,198000 km,4.0,Automatic,4x4,04-May,Left wheel,White,4
+45758738,1997,2822,-,MITSUBISHI,Colt,1997,Hatchback,No,Petrol,1.3,3250000 km,4.0,Manual,Front,02-Mar,Left wheel,Green,2
+45801641,1999,4077,-,VOLKSWAGEN,Jetta,1999,Sedan,No,CNG,2,250000 km,4.0,Automatic,Front,04-May,Left wheel,Green,0
+45758457,1998,3500,-,AUDI,A6,1998,Sedan,No,Petrol,2.8,150000 km,4.0,Tiptronic,Front,04-May,Right-hand drive,Silver,6
+45806160,1997,11604,-,MITSUBISHI,Pajero,1997,Jeep,No,Petrol,3.5,368000 km,6.0,Automatic,4x4,04-May,Left wheel,Green,2
+45774476,1998,7840,-,MERCEDES-BENZ,CLK 320,1998,Coupe,Yes,CNG,3.2,111111 km,6.0,Automatic,Rear,02-Mar,Left wheel,Black,2
+44788137,1998,14113,-,FORD,Transit,1998,Microbus,No,Diesel,2.5 Turbo,222000 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45816542,1996,5645,-,BMW,525,1996,Sedan,No,CNG,2.5,0 km,6.0,Manual,Rear,04-May,Left wheel,Sky blue,2
+45812686,1998,6586,1685,MERCEDES-BENZ,C 200,1998,Universal,Yes,CNG,2,111111 km,4.0,Manual,Rear,04-May,Left wheel,Blue,4
+45787203,1999,9408,-,LINCOLN,Town Car,1999,Sedan,No,CNG,4.6,18000 km,8.0,Automatic,Rear,04-May,Left wheel,Silver,8
+45790417,1995,4200,-,VOLKSWAGEN,Golf 3,1995,Sedan,No,Petrol,1.6,12333 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45805839,1998,5331,-,MERCEDES-BENZ,A 160,1998,Hatchback,No,Petrol,1.6,204000 km,1.0,Tiptronic,Front,04-May,Left wheel,Grey,6
+45792917,1997,7840,-,MERCEDES-BENZ,C 240,1997,Universal,No,CNG,2.4,280000 km,6.0,Manual,Rear,04-May,Left wheel,Silver,4
+45792290,1998,4704,-,AUDI,A6,1998,Sedan,No,Petrol,2.4,0 km,6.0,Manual,Front,04-May,Left wheel,Blue,6
+44271999,1999,10349,-,MERCEDES-BENZ,E 200,1999,Sedan,No,Petrol,2,280000 km,4.0,Manual,Rear,04-May,Left wheel,Black,6
+45791759,1999,6272,-,SUBARU,Legacy Outback,1999,Universal,Yes,Petrol,2.5,187000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Golden,4
+45761380,1999,4700,-,OPEL,Astra,1999,Sedan,No,Petrol,1.6,145000 km,4.0,Manual,Front,02-Mar,Left wheel,Green,2
+45787917,1991,3500,-,VAZ,2106,1991,Sedan,No,Petrol,1.3,0 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45787404,1997,5300,-,MERCEDES-BENZ,E 220,1997,Sedan,No,CNG,2,312217 km,4.0,Tiptronic,Rear,04-May,Left wheel,Black,4
+45800059,1999,4861,-,OPEL,Astra,1999,Hatchback,No,Petrol,1.2,199090 km,4.0,Manual,Front,02-Mar,Left wheel,Blue,4
+45793953,1994,2600,-,MAZDA,626,1994,Sedan,No,Petrol,2,280000 km,4.0,Manual,Front,04-May,Left wheel,White,12
+45786781,1998,11604,-,FORD,Transit,1998,Microbus,Yes,Diesel,2.5,180000 km,4.0,Manual,Rear,02-Mar,Left wheel,Red,0
+45791273,1999,9565,-,MERCEDES-BENZ,E 270,1999,Sedan,No,Diesel,2.7 Turbo,370000 km,5.0,Tiptronic,Rear,04-May,Left wheel,Silver,6
+45772795,1996,2200,967,NISSAN,Micra,1996,Sedan,No,CNG,1.1,220000 km,6.0,Manual,Rear,04-May,Left wheel,Green,0
+45767314,1998,5331,-,VOLKSWAGEN,Passat,1998,Sedan,No,Diesel,1.9 Turbo,0 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45781074,1996,13799,-,FORD,Transit,1996,Microbus,No,Diesel,2.5,210000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45765937,1997,3700,-,NISSAN,Micra,1997,Sedan,No,Petrol,1,111111 km,4.0,Manual,Front,04-May,Left wheel,Blue,1
+45786722,1992,9000,-,FORD,Transit,1992,Microbus,No,Diesel,2.5 Turbo,111111 km,2.0,Manual,Rear,02-Mar,Left wheel,Carnelian red,1
+45789648,1995,7840,-,BMW,530,1995,Sedan,Yes,Petrol,3,100000 km,6.0,Manual,Rear,02-Mar,Left wheel,Black,2
+45789860,1992,7840,-,MITSUBISHI,Pajero,1992,Jeep,Yes,CNG,3,555555 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,0
+45807013,1997,2500,-,ROVER,216,1997,Sedan,No,Petrol,1.6,162000 km,4.0,Manual,Front,04-May,Left wheel,Carnelian red,2
+45764340,1998,10100,-,MITSUBISHI,Pajero,1998,Jeep,No,Petrol,3,0 km,6.0,Manual,4x4,04-May,Left wheel,Blue,2
+45790083,1996,1800,-,ROVER,416,1996,Sedan,Yes,Petrol,1.6,123333 km,4.0,Manual,Front,04-May,Left wheel,Beige,4
+45805590,1997,6000,-,MERCEDES-BENZ,E 320,1997,Sedan,Yes,CNG,3.2,258000 km,6.0,Automatic,Rear,04-May,Left wheel,Purple,6
+45798970,1996,3000,-,VOLKSWAGEN,Golf,1996,Hatchback,No,Petrol,1.6,160000 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45784641,1996,3300,-,VOLKSWAGEN,Golf 3,1996,Goods wagon,No,Diesel,1.7 Turbo,0 km,4.0,Manual,Front,04-May,Left wheel,White,2
+45796173,1999,8467,-,BMW,528,1999,Sedan,Yes,LPG,2.8,220000 km,6.0,Tiptronic,Rear,04-May,Left wheel,Black,6
+45793359,1990,5000,-,FORD,Transit,1990,Microbus,No,Diesel,2.5,100000 km,4.0,Manual,Rear,04-May,Left wheel,Red,0
+45761023,1995,6272,-,MERCEDES-BENZ,C 180,1995,Sedan,No,CNG,2,58008888 km,4.0,Manual,Rear,04-May,Left wheel,Blue,2
+45801467,1994,8781,-,BMW,525 TDI,1994,Sedan,No,Diesel,2.5 Turbo,111111 km,4.0,Manual,Rear,04-May,Left wheel,Black,1
+45804286,1996,1200,-,VOLKSWAGEN,Passat,1996,Goods wagon,No,CNG,2,3018 km,4.0,Manual,Front,04-May,Left wheel,Silver,2
+20746880,1939,157,-,MERCEDES-BENZ,S 500,1939,Limousine,Yes,Petrol,2.4,126000 km,4.0,Automatic,Rear,04-May,Left wheel,White,0
+45781636,1998,19130,2084,FORD,Transit,1998,Goods wagon,No,Diesel,2.5,270000 km,4.0,Manual,Rear,04-May,Left wheel,White,8
+45772353,1996,11917,-,FORD,Transit,1996,Microbus,No,Diesel,2.5,5451812 km,6.0,Manual,Rear,04-May,Left wheel,White,2
+45760577,1998,6586,-,HONDA,Civic,1998,Coupe,No,Petrol,1.4,152000 km,4.0,Manual,Front,02-Mar,Left wheel,Purple,2
+45810614,1994,3136,-,FORD,Explorer,1994,Jeep,Yes,CNG,4,272000 km,6.0,Automatic,4x4,04-May,Left wheel,Carnelian red,4
+45796892,1997,4704,-,OPEL,Corsa,1997,Hatchback,No,CNG,1.4,0 km,4.0,Manual,Front,04-May,Left wheel,Purple,2
+45794602,1997,3763,-,VOLKSWAGEN,Golf,1997,Hatchback,No,CNG,2,25000 km,4.0,Manual,Front,04-May,Left wheel,Grey,2
+45706819,1997,8467,-,BMW,525,1997,Sedan,Yes,LPG,2.5,111111 km,6.0,Tiptronic,Rear,04-May,Left wheel,Silver,4
+45766160,1997,5645,-,VOLKSWAGEN,Golf,1997,Hatchback,No,Petrol,1.4,220000 km,4.0,Manual,Front,04-May,Left wheel,Black,2
+45807067,1999,9408,-,BMW,225,1999,Sedan,Yes,Petrol,2.5,250000 km,8.0,Tiptronic,Rear,04-May,Left wheel,Black,6
+45814768,1985,1300,-,VOLKSWAGEN,T3 0000,1985,Microbus,No,Petrol,1.7,0 km,4.0,Manual,Rear,04-May,Left wheel,Brown,0
+45802664,1995,4077,-,BMW,318,1995,Hatchback,No,Petrol,1.8,285000 km,4.0,Manual,Rear,02-Mar,Left wheel,Blue,1
+45506127,1997,5331,-,OPEL,Vectra,1997,Hatchback,No,Petrol,1.6,2000 km,4.0,Manual,Front,04-May,Left wheel,Silver,4
+45792635,1992,9408,-,MERCEDES-BENZ,S 600,1992,Sedan,Yes,CNG,3.7,123000 km,6.0,Manual,Rear,04-May,Left wheel,Black,0
+45735759,1992,3607,-,FORD,Transit,1992,Goods wagon,No,Diesel,2.5,1000 km,4.0,Manual,Rear,04-May,Left wheel,Red,1
+45470589,1998,3,-,MERCEDES-BENZ,C 220,1998,Sedan,No,Diesel,2.2,20600 km,4.0,Manual,Rear,04-May,Left wheel,Black,2
+45767143,1998,4704,-,BMW,528,1998,Sedan,No,Petrol,2.8,250130 km,6.0,Tiptronic,Rear,04-May,Left wheel,Blue,5
+45800995,1998,8781,-,MERCEDES-BENZ,E 220,1998,Sedan,No,Diesel,2.2,230000 km,4.0,Manual,Rear,04-May,Left wheel,Silver,7
+45788789,1999,6586,-,OPEL,Vectra,1999,Goods wagon,No,Petrol,1.6,22000 km,4.0,Manual,Front,04-May,Left wheel,Silver,6
+45793398,1993,2822,-,OPEL,Vectra,1993,Sedan,No,Petrol,2,111111 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45805544,1996,2195,-,OPEL,Corsa,1996,Hatchback,No,Petrol,1.4,270000 km,4.0,Manual,Front,02-Mar,Left wheel,Black,2
+45794503,1998,10976,-,FORD,Transit,1998,Microbus,No,Diesel,2.5,325812 km,4.0,Manual,Front,02-Mar,Left wheel,White,2
+45798705,1999,9408,-,MERCEDES-BENZ,C 180,1999,Sedan,No,Petrol,1.8,250000 km,4.0,Manual,Rear,04-May,Left wheel,Blue,4
+45762145,1998,7213,-,BMW,318,1998,Sedan,No,CNG,1.9,312000 km,4.0,Manual,Rear,04-May,Left wheel,White,8
+45807566,1999,5645,-,MERCEDES-BENZ,E 430,1999,Sedan,Yes,Petrol,4.3,200000 km,8.0,Automatic,Rear,04-May,Left wheel,Silver,8
+45776058,1999,6115,-,OPEL,Zafira,1999,Universal,No,Petrol,1.6,0 km,4.0,Manual,Front,04-May,Left wheel,Black,4
+45397225,1998,10000,-,MERCEDES-BENZ,Sprinter,1998,Microbus,Yes,CNG,3.2 Turbo,800000 km,6.0,Manual,Rear,04-May,Left wheel,White,2
+45787560,1999,4704,-,OPEL,Vectra,1999,Sedan,No,CNG,2,0 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45804593,1998,9408,-,FORD,Transit,1998,Microbus,No,Diesel,2.5 Turbo,326729 km,4.0,Manual,Rear,04-May,Left wheel,Grey,2
+45714996,1999,7840,-,MITSUBISHI,Pajero IO,1999,Jeep,No,Petrol,1.8,195000 km,4.0,Automatic,4x4,02-Mar,Left wheel,Silver,2
+45679200,1997,5645,-,MERCEDES-BENZ,E 280,1997,Sedan,No,CNG,2.8,0 km,6.0,Manual,Rear,04-May,Left wheel,Blue,2
+45786779,1999,7527,-,MERCEDES-BENZ,C 220,1999,Goods wagon,No,Diesel,2.2 Turbo,150000 km,4.0,Manual,Rear,04-May,Left wheel,Silver,6
+45791976,1964,7840,-,GAZ,21,1964,Sedan,No,Petrol,2.4,0 km,4.0,Manual,Rear,04-May,Left wheel,Sky blue,0
+45808704,1995,7840,-,MERCEDES-BENZ,E 200,1995,Sedan,No,CNG,2,554 km,4.0,Manual,Rear,04-May,Left wheel,Blue,2
+45767247,1995,3800,-,VOLKSWAGEN,Golf 3,1995,Sedan,No,Petrol,1.6,1000 km,4.0,Manual,Front,04-May,Left wheel,Silver,0
+45776995,1998,6586,-,MERCEDES-BENZ,C 180,1998,Sedan,No,CNG,1.8,250000 km,4.0,Automatic,Rear,04-May,Left wheel,White,0
+45806922,1996,2500,-,OPEL,Astra,1996,Sedan,No,Petrol,1.6,150000 km,4.0,Manual,Front,04-May,Left wheel,Red,0
+45813592,1994,5488,-,BMW,320,1994,Coupe,Yes,Petrol,2,1000 km,6.0,Manual,Rear,04-May,Left wheel,Blue,6
+45794336,1997,3607,-,OPEL,Vectra,1997,Sedan,No,Petrol,1.6,70000 km,4.0,Automatic,Front,02-Mar,Left wheel,Blue,2
+45795671,1996,3136,-,NISSAN,Almera,1996,Sedan,No,Petrol,1.4,0 km,4.0,Manual,Front,04-May,Left wheel,Green,5
+45776585,1999,6586,-,OPEL,Astra,1999,Sedan,No,Petrol,1.6,227000 km,4.0,Manual,Front,04-May,Left wheel,Black,0
+44807224,1999,28222,3518,MERCEDES-BENZ,C 43 AMG,1999,Sedan,Yes,Petrol,4.3,61000 km,8.0,Automatic,Rear,04-May,Left wheel,Silver,8
+45784221,1994,2500,-,VOLKSWAGEN,Golf 3,1994,Hatchback,No,Petrol,1.6,250000 km,4.0,Manual,Front,04-May,Right-hand drive,Black,2
+45369846,1997,8467,-,MITSUBISHI,Pajero,1997,Jeep,No,Diesel,2.8 Turbo,278374 km,4.0,Automatic,4x4,04-May,Right-hand drive,Green,2
+45777021,1996,4547,-,OPEL,Vectra,1996,Sedan,No,Petrol,1.6,25000 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45797701,1997,4077,-,DODGE,Caravan,1997,Minivan,No,Petrol,2.9,126405 km,8.0,Automatic,Rear,04-May,Left wheel,Purple,2
+45800060,1995,10976,-,FORD,Transit,1995,Microbus,No,Diesel,2.5,200000 km,4.0,Manual,Rear,>5,Left wheel,White,2
+45784214,1996,2700,-,OPEL,Astra,1996,Sedan,No,LPG,2,0 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+40657731,1998,4391,-,OPEL,Omega,1998,Sedan,Yes,Petrol,2,250000 km,4.0,Manual,Rear,04-May,Left wheel,Black,2
+45788423,1997,7213,-,MERCEDES-BENZ,E 320,1997,Sedan,No,CNG,3.2,180000 km,6.0,Automatic,Rear,04-May,Left wheel,Blue,8
+45802302,1986,4704,-,FORD,Mustang,1986,Coupe,No,Petrol,3.8,12000 km,6.0,Automatic,Rear,02-Mar,Left wheel,White,0
+45814913,1998,7000,-,OPEL,Astra,1998,Hatchback,No,Petrol,1.6,271050 km,4.0,Manual,Front,04-May,Left wheel,Green,4
+45567391,1998,6899,-,MERCEDES-BENZ,CLK 230,1998,Coupe,Yes,Petrol,2.3 Turbo,301000 km,6.0,Automatic,Rear,02-Mar,Left wheel,Silver,5
+45792894,1997,13485,-,FORD,Transit,1997,Goods wagon,Yes,Diesel,2.5,134080 km,4.0,Manual,Rear,04-May,Left wheel,Blue,2
+45779907,1988,6272,-,OPEL,Astra G,1988,Universal,No,Petrol,1.2,189000 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45738549,1995,5018,-,OPEL,Vectra,1995,Hatchback,No,Petrol,2,300000 km,4.0,Manual,Front,04-May,Left wheel,Carnelian red,2
+45812665,1998,6586,1525,MERCEDES-BENZ,C 180,1998,Sedan,No,CNG,1.8,111111 km,4.0,Manual,Rear,04-May,Left wheel,White,4
+45780676,1997,10976,-,FORD,Transit,1997,Microbus,No,Diesel,2.5,0 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45800782,1998,5018,-,OPEL,Astra,1998,Goods wagon,No,Petrol,1.6,175000 km,4.0,Manual,Front,04-May,Left wheel,Blue,6
+45804580,1999,8781,-,MERCEDES-BENZ,E 320,1999,Sedan,Yes,Petrol,0.6 Turbo,230000 km,6.0,Automatic,Rear,04-May,Left wheel,Blue,8
+45756828,1996,3500,1368,VOLKSWAGEN,Golf,1996,Hatchback,No,Petrol,1.6,275000 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45770566,1999,5959,-,HONDA,Passport,1999,Jeep,No,CNG,3.2,300000 km,6.0,Automatic,4x4,04-May,Left wheel,Green,2
+45807004,1996,4704,-,OPEL,Vectra,1996,Sedan,No,Petrol,1.6,11000 km,4.0,Manual,Front,04-May,Left wheel,Grey,1
+45781683,1995,2600,1529,OPEL,Vectra,1995,Sedan,No,CNG,1.8,999999999 km,4.0,Manual,Front,04-May,Left wheel,Green,4
+45781881,1997,8000,-,MERCEDES-BENZ,E 320,1997,Sedan,No,CNG,3.2,280000 km,6.0,Automatic,Rear,04-May,Left wheel,Blue,4
+45729186,1998,4547,-,FIAT,Seicento fiat 600,1998,Sedan,No,Petrol,0.9,151000 km,4.0,Manual,Front,02-Mar,Left wheel,Green,0
+45816448,1968,2200,-,UAZ,31514,1968,Jeep,Yes,CNG,2.4,2147483647 km,4.0,Manual,4x4,04-May,Left wheel,Black,10
+45787726,1993,2800,-,VOLKSWAGEN,Golf,1993,Hatchback,No,Diesel,1.9 Turbo,237580 km,4.0,Manual,Front,04-May,Left wheel,Green,4
+45394192,1999,6586,-,MITSUBISHI,Pajero IO,1999,Jeep,No,CNG,2,152000 km,4.0,Automatic,4x4,02-Mar,Left wheel,White,4
+45790853,1994,3763,-,BMW,316,1994,Coupe,No,Petrol,1.6,262000 km,4.0,Manual,Rear,04-May,Left wheel,Red,2
+45791169,1999,5018,-,BMW,318,1999,Hatchback,No,Petrol,1.8,300000 km,4.0,Manual,Rear,02-Mar,Left wheel,Beige,6
+38169002,1947,150,-,BMW,340,1947,Limousine,No,Petrol,2,165000 km,6.0,Manual,Rear,04-May,Left wheel,White,0
+45812911,1997,6500,-,MERCEDES-BENZ,E 200,1997,Sedan,No,Petrol,2,250000 km,4.0,Manual,Rear,04-May,Left wheel,Black,6
+45773794,1997,8781,-,MERCEDES-BENZ,C 280,1997,Sedan,Yes,Petrol,2.8,200000 km,6.0,Automatic,Rear,04-May,Left wheel,Black,16
+45799373,1998,15053,-,FORD,Transit,1998,Microbus,No,Diesel,2.5 Turbo,300000 km,4.0,Manual,Rear,04-May,Left wheel,White,6
+45811569,1997,1000,-,FORD,Escort,1997,Sedan,Yes,Petrol,1.6,11000 km,4.0,Manual,Front,04-May,Left wheel,Green,8
+45782854,1997,4077,-,VOLKSWAGEN,Golf,1997,Hatchback,No,CNG,1.8,999999999 km,4.0,Manual,Front,04-May,Left wheel,Carnelian red,0
+45805261,1995,4500,-,MAZDA,323 F,1995,Hatchback,Yes,Petrol,1.5,147000 km,4.0,Manual,Front,04-May,Left wheel,Silver,2
+45813477,1998,11917,-,FORD,Transit,1998,Microbus,No,Diesel,2.5 Turbo,0 km,6.0,Manual,Rear,>5,Left wheel,White,2
+45749193,1995,4234,-,MERCEDES-BENZ,E 230,1995,Sedan,Yes,CNG,2.3,0 km,4.0,Manual,Rear,04-May,Left wheel,Blue,2
+45790382,1999,7840,-,MERCEDES-BENZ,E 240,1999,Sedan,Yes,Petrol,2.4,200000 km,5.0,Automatic,Front,04-May,Left wheel,Silver,4
+45790870,1999,2500,-,OPEL,Omega,1999,Sedan,No,CNG,2,25000 km,4.0,Automatic,Rear,04-May,Left wheel,Red,2
+45814467,1998,30,-,OPEL,Astra,1998,Hatchback,No,Petrol,1.8,200000 km,4.0,Manual,4x4,04-May,Left wheel,Black,12
+45761546,1998,2500,-,VOLKSWAGEN,Golf,1998,Sedan,No,Petrol,1.6,0 km,4.0,Manual,Front,04-May,Left wheel,Black,2
+45806138,1999,3763,-,VOLKSWAGEN,Passat,1999,Sedan,No,Petrol,1.8 Turbo,0 km,4.0,Tiptronic,Front,04-May,Left wheel,Black,4
+45806092,1998,3500,-,OPEL,Astra,1998,Sedan,No,Petrol,1.6,2800000 km,1.0,Manual,Front,04-May,Left wheel,Blue,1
+45796472,1990,800,-,VAZ,2109,1990,Sedan,No,Petrol,1.5,0 km,4.0,Manual,Front,04-May,Left wheel,Blue,0
+45497145,1995,7213,-,MITSUBISHI,Pajero,1995,Jeep,No,Diesel,2.5 Turbo,275124 km,4.0,Automatic,4x4,02-Mar,Right-hand drive,Green,0
+45792926,1987,4000,-,UAZ,31514,1987,Jeep,No,Petrol,2.9,120000 km,4.0,Manual,4x4,04-May,Left wheel,Blue,9
+45805467,1998,9408,-,MERCEDES-BENZ,C 180,1998,Sedan,No,Petrol,1.8,281000 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45796384,1998,3136,1525,OPEL,Astra,1998,Universal,No,Petrol,1.8,167000 km,4.0,Manual,Front,04-May,Left wheel,Red,0
+45784404,1992,4704,-,HONDA,Civic,1992,Sedan,No,Petrol,1.5,0 km,4.0,Manual,Front,04-May,Left wheel,White,0
+45644280,1999,7213,-,HONDA,Cr-v,1999,Jeep,No,Petrol,2,189000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Red,4
+45815825,1997,18817,-,FORD,Transit,1997,Microbus,No,Diesel,2.0 Turbo,204000 km,4.0,Manual,Rear,02-Mar,Left wheel,White,2
+45762191,1995,3763,-,TOYOTA,Hilux Surf,1995,Jeep,No,Petrol,3,170000 km,6.0,Automatic,4x4,04-May,Right-hand drive,Red,2
+45794076,1997,3763,-,MAZDA,323,1997,Sedan,No,Petrol,1.5,111111 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45769302,1997,7213,-,HONDA,Cr-v,1997,Jeep,No,Petrol,2,200000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Silver,1
+45761435,1997,5018,-,HONDA,Civic,1997,Coupe,No,Petrol,1.4,200000 km,4.0,Manual,Front,02-Mar,Left wheel,Red,2
+45774892,1996,5331,-,MERCEDES-BENZ,C 180,1996,Sedan,No,CNG,1.8,0 km,4.0,Manual,Rear,04-May,Left wheel,Red,4
+45522602,1994,4704,-,OPEL,Astra,1994,Universal,No,CNG,1.6,156788 km,4.0,Manual,Front,04-May,Left wheel,Green,0
+45795124,1993,8154,-,OPEL,Monterey,1993,Jeep,No,Petrol,3.2,275652 km,6.0,Automatic,4x4,04-May,Left wheel,Grey,2
+45711211,1978,1300,-,VAZ,2101 01,1978,Sedan,No,Petrol,1.6,98000 km,4.0,Manual,Rear,04-May,Left wheel,Yellow,5
+45776838,1993,6272,-,VAZ,2121 (Niva),1993,Jeep,No,Petrol,1.6,120000 km,4.0,Manual,4x4,02-Mar,Left wheel,White,0
+45815540,1995,4700,-,OPEL,Frontera A B,1995,Jeep,Yes,Petrol,2,147000 km,4.0,Manual,4x4,04-May,Left wheel,Silver,2
+43695282,1997,8154,-,MERCEDES-BENZ,C 180,1997,Universal,No,Petrol,1.8,183987 km,4.0,Automatic,Rear,04-May,Left wheel,White,4
+45689461,1994,9408,-,BMW,520,1994,Sedan,No,CNG,2,111111 km,6.0,Manual,Rear,04-May,Left wheel,Black,1
+45781909,1999,7527,-,BMW,328,1999,Sedan,No,LPG,2.8,25000 km,6.0,Manual,Rear,04-May,Left wheel,Black,6
+45792214,1999,6500,-,VOLKSWAGEN,Passat,1999,Sedan,Yes,Petrol,1.8 Turbo,3000 km,4.0,Manual,Front,04-May,Left wheel,Black,6
+45795536,1994,7213,-,BMW,320,1994,Coupe,Yes,Petrol,2,285000 km,6.0,Manual,Rear,02-Mar,Left wheel,Silver,4
+45788921,1990,1400,-,MERCEDES-BENZ,190,1990,Sedan,No,Petrol,2,237065 km,4.0,Manual,Front,04-May,Left wheel,Silver,0
+44469366,1999,7213,-,MITSUBISHI,Pajero IO,1999,Jeep,No,Petrol,1.8,135000 km,4.0,Automatic,4x4,02-Mar,Left wheel,Blue,4
+45774384,1990,1000,-,MAZDA,323,1990,Sedan,No,Petrol,1.6,1111 km,4.0,Manual,Front,04-May,Left wheel,Black,2
+45653954,1997,1725,-,FORD,Scorpio,1997,Sedan,No,Petrol,2,180000 km,4.0,Manual,Rear,04-May,Left wheel,Silver,2
+45798650,1997,1700,-,VOLKSWAGEN,Golf,1997,Hatchback,No,Petrol,1.8,1000 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45738546,1995,16308,-,FORD,Transit,1995,Goods wagon,No,Diesel,2.5 Turbo,289200 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45742723,1996,4858,-,MERCEDES-BENZ,C 180,1996,Sedan,No,CNG,1.8,220000 km,4.0,Manual,Rear,04-May,Left wheel,Silver,4
+45801230,1998,6272,-,BMW,318 318,1998,Sedan,No,Petrol,1.8,0 km,4.0,Manual,Rear,04-May,Left wheel,Silver,4
+45794287,1999,5331,-,VOLKSWAGEN,Golf,1999,Sedan,No,Petrol,1.6,165248 km,4.0,Manual,Front,04-May,Left wheel,White,4
+45787160,1999,9095,-,FORD,Transit,1999,Microbus,No,Diesel,2.5,11600 km,4.0,Manual,Rear,04-May,Left wheel,White,4
+45811143,1999,23834,-,NISSAN,Silvia,1999,Coupe,Yes,Petrol,2.0 Turbo,0 km,4.0,Manual,Rear,02-Mar,Right-hand drive,White,2
+45793351,1996,3450,-,OPEL,Vectra,1996,Sedan,No,Petrol,2,0 km,4.0,Manual,Front,04-May,Left wheel,Green,4
+45757668,1999,6743,-,OPEL,Astra gi,1999,Goods wagon,No,CNG,1.6,0 km,4.0,Manual,Front,04-May,Left wheel,White,2
+45798401,1999,13172,-,NISSAN,Pathfinder,1999,Jeep,Yes,LPG,3.3,106000 km,6.0,Automatic,4x4,04-May,Left wheel,Golden,2
+45804445,1998,3763,-,MERCEDES-BENZ,200,1998,Universal,No,Petrol,2,200000 km,4.0,Manual,Rear,04-May,Left wheel,Black,2
+45796833,1996,7527,-,MERCEDES-BENZ,C 200,1996,Sedan,No,Petrol,2,150000 km,4.0,Manual,Rear,04-May,Left wheel,Blue,2
+45787150,1995,9095,1529,BMW,318,1995,Coupe,Yes,Petrol,1.8,61000 km,4.0,Manual,Rear,02-Mar,Left wheel,Black,2
+45800758,1965,64290,3965,FORD,Mustang,1965,Coupe,Yes,Petrol,4.7 Turbo,1142 km,8.0,Automatic,Rear,02-Mar,Left wheel,Red,12
+44240685,1997,11604,-,MITSUBISHI,Pajero,1997,Jeep,No,Petrol,3.5,120000 km,4.0,Tiptronic,4x4,02-Mar,Right-hand drive,Silver,2
+45764114,1999,6115,-,MERCEDES-BENZ,CLK 200 kompresor,1999,Sedan,Yes,Petrol,2,254000 km,4.0,Manual,Rear,04-May,Left wheel,Silver,6
+43164853,1998,4500,-,FORD,Mondeo,1998,Goods wagon,No,Diesel,1.8,123654 km,4.0,Manual,Front,04-May,Left wheel,Green,0
+44460793,1998,7683,-,MERCEDES-BENZ,ML 320,1998,Jeep,Yes,CNG,3.2,196137 km,6.0,Tiptronic,4x4,04-May,Left wheel,Green,5
+45787519,1990,2822,-,BMW,520,1990,Sedan,No,Petrol,2,111111 km,6.0,Manual,Rear,04-May,Left wheel,Green,2
+45777866,1999,8154,-,OPEL,Zafira,1999,Minivan,No,Petrol,1.8,240000 km,4.0,Manual,Front,04-May,Left wheel,Silver,4
+45793537,1996,3763,-,VOLKSWAGEN,Golf,1996,Sedan,No,Petrol,2,0 km,4.0,Manual,Front,04-May,Left wheel,Silver,0
+45772151,1998,6899,-,OPEL,Vectra,1998,Sedan,No,Petrol,1.6,232286 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+44529320,1996,14113,-,MITSUBISHI,Pajero,1996,Jeep,No,CNG,3.5,186000 km,6.0,Automatic,4x4,02-Mar,Right-hand drive,Blue,4
+45808156,1997,2200,-,VAZ,2106,1997,Sedan,No,Diesel,1.9 Turbo,0 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45756928,1993,2500,-,OPEL,Vectra,1993,Sedan,No,Petrol,1.6,1000 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45802412,1990,1568,-,VAZ,2109,1990,Hatchback,No,Petrol,1.6,350000 km,4.0,Manual,Front,04-May,Left wheel,Grey,11
+45797704,1995,2650,-,OPEL,Vectra,1995,Sedan,No,Petrol,1.8,284018 km,4.0,Manual,Front,04-May,Left wheel,Grey,2
+45793519,1998,10976,-,MERCEDES-BENZ,C 180,1998,Sedan,No,Petrol,1.8,140000 km,4.0,Automatic,Rear,04-May,Left wheel,Silver,4
+45114753,1987,20385,-,MERCEDES-BENZ,G 230 2.2cdi,1987,Jeep,No,Diesel,2.2,243567 km,4.0,Manual,4x4,04-May,Left wheel,Black,0
+45770822,1993,40,-,VOLKSWAGEN,Golf GTI,1993,Sedan,No,Petrol,2,111111 km,4.0,Manual,Front,04-May,Left wheel,Purple,2
+45103394,1999,6115,-,OPEL,Astra,1999,Goods wagon,No,Diesel,2.0 Turbo,400000 km,4.0,Manual,Front,04-May,Left wheel,Silver,4
+45780289,1999,4500,-,OPEL,Vectra b,1999,Sedan,No,Petrol,1.8,1000 km,4.0,Manual,Front,04-May,Left wheel,Grey,4
+45792747,1996,4600,-,BMW,528,1996,Sedan,Yes,Petrol,2.8,0 km,6.0,Manual,Rear,04-May,Left wheel,Silver,4
+45756992,1999,8467,-,VAZ,2106,1999,Sedan,No,Petrol,1.6,440000 km,4.0,Manual,Rear,04-May,Left wheel,Carnelian red,0
+45789367,1982,31361,-,SUZUKI,Samurai,1982,Jeep,No,Petrol,0.8,29500 km,3.0,Manual,4x4,02-Mar,Left wheel,Blue,1
+45787418,1999,6899,-,OPEL,Astra,1999,Hatchback,No,CNG,1.6,180000 km,4.0,Manual,Front,04-May,Left wheel,Silver,6
+45789646,1999,7213,-,MERCEDES-BENZ,C 280,1999,Universal,No,Petrol,2.8,248592 km,6.0,Automatic,Rear,04-May,Left wheel,Silver,8
+45781673,1986,2000,-,VOLKSWAGEN,Golf,1986,Coupe,No,Petrol,1.8,0 km,4.0,Manual,Front,02-Mar,Left wheel,Green,0
+45794623,1998,5331,-,OPEL,Vectra 1.6,1998,Goods wagon,No,Petrol,1.6,247000 km,4.0,Manual,Front,04-May,Left wheel,Green,4
+45816645,1991,3400,-,OPEL,Vectra,1991,Sedan,No,CNG,2,362000 km,4.0,Manual,Front,04-May,Left wheel,Grey,4
+45776010,1995,5645,-,MERCEDES-BENZ,C 200,1995,Sedan,No,CNG,2,250000 km,4.0,Manual,Rear,04-May,Left wheel,Blue,4
+45784672,1997,8781,-,FORD,Transit,1997,Microbus,No,Diesel,2.5,200000 km,4.0,Manual,Rear,02-Mar,Left wheel,Grey,2
+44989563,1995,3763,-,OPEL,Vectra,1995,Hatchback,No,Petrol,1.8,245000 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45776726,1997,3800,-,OPEL,Vectra b,1997,Sedan,No,CNG,1.6,0 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45784801,1988,7213,-,VOLKSWAGEN,Golf,1988,Hatchback,No,Petrol,1.6,154000 km,4.0,Manual,Front,02-Mar,Left wheel,Red,0
+45794130,1996,5331,-,MERCEDES-BENZ,C 180,1996,Sedan,No,Petrol,1.8,250000 km,4.0,Manual,Rear,04-May,Left wheel,Blue,3
+44938707,1994,7000,-,MERCEDES-BENZ,E 280,1994,Sedan,Yes,Petrol,2.8,271000 km,6.0,Manual,Rear,04-May,Left wheel,Black,1
+45781415,1997,2666,-,OPEL,Omega b,1997,Sedan,No,CNG,2,200000 km,4.0,Automatic,Rear,04-May,Left wheel,Silver,0
+45706554,1998,25716,-,MERCEDES-BENZ,Sprinter,1998,Microbus,No,Diesel,2.9 Turbo,290000 km,5.0,Manual,Rear,04-May,Left wheel,White,12
+45778710,1990,3136,-,VOLKSWAGEN,Jetta,1990,Sedan,No,CNG,1.8,500 km,4.0,Manual,Front,04-May,Left wheel,Blue,0
+45403183,1997,6272,-,MERCEDES-BENZ,C 180,1997,Sedan,No,Petrol,1.8,250000 km,4.0,Manual,Rear,04-May,Left wheel,Blue,2
+45220321,1997,7840,5679,MERCEDES-BENZ,C 240,1997,Universal,Yes,Petrol,2.4,60000 km,6.0,Automatic,Rear,04-May,Right-hand drive,Blue,12
+45759532,1997,5331,-,VOLKSWAGEN,Sharan,1997,Minivan,No,CNG,2,254680 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45772865,1994,9408,-,FORD,Transit,1994,Microbus,No,Diesel,2.5,100000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45793572,1997,5645,-,HONDA,Civic,1997,Hatchback,No,Petrol,1.4,300000 km,4.0,Manual,Front,02-Mar,Left wheel,White,2
+45809479,1998,7840,-,MERCEDES-BENZ,ML 320,1998,Jeep,Yes,CNG,3.2,360000 km,6.0,Automatic,4x4,04-May,Left wheel,Red,6
+44588603,1999,5331,-,FORD,Galaxy,1999,Minivan,No,Diesel,1.8,0 km,1.0,Manual,Rear,04-May,Left wheel,White,0
+45766742,1995,3500,-,MERCEDES-BENZ,C 180,1995,Sedan,No,Petrol,2.2,0 km,4.0,Manual,Rear,04-May,Left wheel,Red,0
+45795971,1999,8467,-,MITSUBISHI,Pajero IO,1999,Jeep,No,Petrol,1.8,196500 km,4.0,Automatic,4x4,04-May,Left wheel,White,2
+45801433,1999,9700,-,MERCEDES-BENZ,SLK 230,1999,Cabriolet,Yes,Petrol,2,200000 km,4.0,Manual,Rear,02-Mar,Left wheel,Black,4
+45815548,1995,4391,-,VOLKSWAGEN,Vento,1995,Sedan,No,CNG,1.8,260000 km,4.0,Manual,Front,04-May,Left wheel,Silver,4
+45767208,1995,2100,-,VOLKSWAGEN,Vento,1995,Sedan,No,Petrol,1.8,100000 km,4.0,Manual,Front,04-May,Left wheel,Green,0
+45755912,1996,11917,-,FORD,Transit,1996,Universal,No,Diesel,2.5,254000 km,4.0,Manual,Rear,02-Mar,Right-hand drive,White,0
+45787309,1999,10036,-,MERCEDES-BENZ,Vito,1999,Minivan,No,Petrol,2.3,185000 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45741877,1996,3607,-,OPEL,Astra,1996,Hatchback,No,Petrol,1.6,220000 km,4.0,Manual,Front,04-May,Left wheel,White,2
+45816463,1996,17249,-,FORD,Transit,1996,Goods wagon,No,Diesel,2.5 Turbo,230000 km,4.0,Manual,Rear,02-Mar,Left wheel,White,2
+45791835,1990,5645,-,ZAZ,969 luaz,1990,Jeep,Yes,Petrol,0.9,64525 km,4.0,Manual,4x4,02-Mar,Left wheel,Green,0
+45790438,1997,6600,-,MERCEDES-BENZ,C 200,1997,Sedan,No,CNG,2,206000 km,4.0,Automatic,Rear,04-May,Left wheel,Green,4
+45770282,1998,8154,-,MERCEDES-BENZ,E 320,1998,Sedan,Yes,CNG,3.2 Turbo,290000 km,6.0,Tiptronic,Rear,04-May,Left wheel,Black,10
+45796895,1997,3200,-,OPEL,Tigra,1997,Coupe,No,Petrol,1.4,247586 km,4.0,Manual,Front,02-Mar,Left wheel,Black,2
+45810742,1999,8154,-,OPEL,Astra,1999,Universal,No,Petrol,1.6,220000 km,4.0,Manual,Front,04-May,Left wheel,Black,4
+45767091,1995,8500,-,MERCEDES-BENZ,208,1995,Microbus,No,Diesel,2.9,2000 km,5.0,Manual,Rear,02-Mar,Left wheel,White,1
+45787373,1998,4600,-,DAIHATSU,Terios,1998,Jeep,No,Petrol,1.3,221000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Blue,2
+45795825,1994,1900,-,VOLKSWAGEN,Golf,1994,Sedan,No,CNG,1.6,30000 km,4.0,Manual,Front,04-May,Left wheel,Purple,3
+45795945,1997,4704,-,BMW,318,1997,Sedan,No,CNG,1.8,1000 km,4.0,Manual,Rear,04-May,Left wheel,Blue,0
+45780200,1999,8467,-,TOYOTA,Celica,1999,Coupe,No,Petrol,1.8,167000 km,4.0,Automatic,Front,02-Mar,Right-hand drive,White,4
+45801301,1997,5645,-,SUBARU,Sambar,1997,Pickup,No,Petrol,0.7,888 km,3.0,Manual,4x4,02-Mar,Right-hand drive,White,2
+45767195,1996,5645,-,BMW,520,1996,Sedan,No,Petrol,2,278000 km,6.0,Manual,Rear,04-May,Left wheel,Green,5
+45761457,1995,3,-,BMW,525,1995,Sedan,No,Petrol,2.8,2147483647 km,6.0,Manual,Rear,04-May,Left wheel,Black,3
+45760414,1999,12231,-,FORD,Transit,1999,Microbus,No,Diesel,2.5 Turbo,400000 km,4.0,Manual,Rear,04-May,Left wheel,Blue,2
+45776854,1999,10976,-,MERCEDES-BENZ,E 280,1999,Sedan,Yes,CNG,2.8,111111 km,6.0,Automatic,Rear,04-May,Left wheel,Silver,6
+45786890,1999,1600,-,VAZ,2121 (Niva),1999,Jeep,No,CNG,1.7,111111 km,4.0,Manual,4x4,02-Mar,Left wheel,Purple,0
+45786490,1995,2979,-,OPEL,Vectra,1995,Sedan,No,Petrol,2,0 km,4.0,Manual,Front,04-May,Left wheel,Blue,0
+45787209,1998,5018,-,OPEL,Astra,1998,Sedan,Yes,Petrol,1.6,0 km,4.0,Manual,Front,02-Mar,Left wheel,Silver,2
+45637390,1996,4704,-,BMW,525 Vanos,1996,Sedan,Yes,Petrol,2.5,232000 km,6.0,Manual,Rear,04-May,Left wheel,Green,4
+45781490,1990,6300,-,BMW,7.30E+34,1990,Sedan,Yes,Petrol,3,300000 km,6.0,Manual,Rear,04-May,Left wheel,Grey,0
+45777730,1998,5331,-,BMW,318,1998,Sedan,Yes,Petrol,1.8,256837 km,4.0,Automatic,Rear,04-May,Right-hand drive,Green,5
+45798261,1997,4500,-,BMW,318,1997,Sedan,Yes,Petrol,1.6,3100 km,4.0,Manual,Rear,04-May,Left wheel,Red,4
+45803584,1995,5331,-,OPEL,Astra,1995,Hatchback,No,CNG,1.6,250000 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+41720592,1939,200,-,ROLLS-ROYCE,Phantom,1939,Limousine,Yes,Petrol,2.2,169000 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45798629,1999,9408,-,MERCEDES-BENZ,S 430 4.3,1999,Sedan,Yes,Petrol,5,10000 km,8.0,Automatic,Rear,04-May,Left wheel,Green,12
+45812700,1994,6899,-,BMW,316,1994,Sedan,Yes,Petrol,1.6,308910 km,4.0,Manual,Rear,04-May,Left wheel,Carnelian red,2
+45797252,1998,7527,-,OPEL,Astra,1998,Hatchback,No,Petrol,1.6,200000 km,4.0,Manual,Front,04-May,Left wheel,Silver,4
+45810313,1999,1000,-,MERCEDES-BENZ,E 200,1999,Sedan,No,Diesel,1.2,111111 km,4.0,Manual,Front,02-Mar,Left wheel,Black,0
+45760415,1992,8781,-,MITSUBISHI,Pajero,1992,Jeep,No,Diesel,2.5 Turbo,11111 km,4.0,Manual,4x4,02-Mar,Left wheel,Red,0
+45285333,1999,6115,-,HONDA,Cr-v,1999,Jeep,No,CNG,2,275200 km,4.0,Manual,4x4,04-May,Right-hand drive,Black,2
+45781814,1995,4077,-,BMW,318,1995,Sedan,No,Petrol,1.8,300000 km,4.0,Manual,Rear,04-May,Left wheel,Black,2
+45816512,1998,6899,-,BMW,318,1998,Sedan,No,Petrol,1.9,1000 km,4.0,Manual,Rear,04-May,Left wheel,Black,0
+45812953,1997,3763,-,VOLKSWAGEN,Caddy,1997,Goods wagon,No,Diesel,1.9,260000 km,4.0,Manual,Front,02-Mar,Left wheel,Green,1
+45770469,1999,9408,-,MERCEDES-BENZ,E 220,1999,Sedan,No,Diesel,2.2 Turbo,3000 km,4.0,Automatic,Rear,04-May,Left wheel,Silver,6
+45793307,1995,5645,-,MERCEDES-BENZ,C 220,1995,Sedan,No,Petrol,2.2,310000 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45787062,1986,10976,-,MERCEDES-BENZ,S 420,1986,Sedan,Yes,Petrol,4.2,260000 km,8.0,Automatic,Rear,04-May,Left wheel,White,0
+45758142,1996,4704,-,VOLKSWAGEN,Golf,1996,Hatchback,No,CNG,2,280000 km,4.0,Manual,Front,04-May,Left wheel,Black,0
+45642902,1998,6586,-,OPEL,Astra,1998,Sedan,No,Petrol,1.6,224000 km,4.0,Manual,Front,04-May,Left wheel,Green,4
+45782026,1999,4077,-,BMW,318,1999,Sedan,No,CNG,1.9,12000 km,4.0,Manual,Rear,04-May,Right-hand drive,Silver,6
+45805297,1992,3450,-,MERCEDES-BENZ,E 260,1992,Sedan,No,CNG,2.6,0 km,6.0,Manual,Rear,04-May,Left wheel,Beige,4
+45799989,1996,3500,-,OPEL,Astra,1996,Universal,No,Petrol,1.6,30000 km,4.0,Manual,Front,04-May,Left wheel,Carnelian red,2
+45787679,1996,7840,-,FORD,Transit,1996,Microbus,No,Diesel,2.5,0 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45660168,1999,4704,-,VOLKSWAGEN,Jetta,1999,Sedan,No,Petrol,2,248000 km,4.0,Manual,Front,04-May,Left wheel,Black,8
+45773457,1996,6586,-,BMW,320,1996,Coupe,No,Petrol,2,357806 km,6.0,Manual,Rear,02-Mar,Left wheel,Blue,2
+45754989,1981,2800,-,VAZ,2103 03,1981,Sedan,Yes,Petrol,1.3,55000 km,4.0,Manual,Front,04-May,Left wheel,Orange,0
+45768470,1996,3763,-,VOLKSWAGEN,Golf,1996,Hatchback,No,Petrol,1.6,220000 km,4.0,Manual,Front,04-May,Left wheel,Black,2
+45709410,1987,2822,-,MERCEDES-BENZ,A 190,1987,Sedan,No,Petrol,2,240000 km,4.0,Manual,Rear,04-May,Left wheel,Green,0
+45791031,1996,2500,-,OPEL,Corsa,1996,Hatchback,No,Petrol,1.6,211375 km,4.0,Manual,Front,02-Mar,Left wheel,Black,2
+45796984,1998,6899,-,OPEL,Astra,1998,Sedan,No,Petrol,1.6,150000 km,4.0,Manual,Front,04-May,Left wheel,Blue,0
+45798372,1997,17249,-,MITSUBISHI,Pajero,1997,Jeep,Yes,Diesel,2.8 Turbo,159000 km,4.0,Automatic,4x4,04-May,Left wheel,Blue,2
+45776413,1999,4861,-,OPEL,Astra,1999,Universal,No,Diesel,2.0 Turbo,0 km,4.0,Automatic,Front,04-May,Left wheel,Silver,4
+45773830,1999,7527,-,MERCEDES-BENZ,CLK 200 208,1999,Coupe,Yes,Petrol,2,16400 km,4.0,Manual,Rear,02-Mar,Left wheel,Blue,8
+45782218,1999,8000,-,MERCEDES-BENZ,E 240,1999,Sedan,No,Petrol,2.4,253000 km,6.0,Manual,Rear,04-May,Left wheel,Silver,5
+45795455,1999,9408,-,HONDA,Cr-v,1999,Jeep,No,CNG,2,224863 km,4.0,Manual,Front,04-May,Left wheel,Black,0
+45794325,1998,8624,-,NISSAN,Terrano,1998,Jeep,No,Diesel,2.7,165000 km,4.0,Manual,4x4,04-May,Right-hand drive,Red,1
+45766982,1998,10976,-,MERCEDES-BENZ,V 230,1998,Minivan,Yes,CNG,2.3,300000 km,4.0,Manual,Front,04-May,Left wheel,Black,8
+45789126,1998,6272,-,MERCEDES-BENZ,200,1998,Sedan,No,Petrol,2,3000000 km,4.0,Manual,Rear,04-May,Left wheel,Green,4
+45798086,1996,3800,-,OPEL,Vectra,1996,Sedan,No,Petrol,2,1111111 km,4.0,Manual,Front,04-May,Left wheel,Sky blue,2
+45799420,1997,9408,-,MERCEDES-BENZ,C 180,1997,Universal,No,CNG,1.8,196090 km,4.0,Variator,Rear,04-May,Left wheel,Black,2
+45815108,1990,5000,-,FORD,Transit,1990,Microbus,No,Diesel,2.5,10000 km,4.0,Manual,Rear,02-Mar,Left wheel,White,0
+45789461,1997,7683,-,MERCEDES-BENZ,C 220,1997,Sedan,No,Petrol,2,415386 km,4.0,Manual,Rear,04-May,Left wheel,Silver,4
+45570728,1998,17249,-,FORD,Transit,1998,Microbus,No,Diesel,2.5 Turbo,300000 km,4.0,Manual,Rear,04-May,Left wheel,White,4
+45643609,1997,10349,-,TOYOTA,Land Cruiser Prado,1997,Jeep,No,LPG,2.7,218000 km,4.0,Automatic,4x4,02-Mar,Right-hand drive,Blue,2
+45793734,1997,9408,-,TOYOTA,RAV 4,1997,Jeep,No,Petrol,2,140000 km,4.0,Manual,4x4,04-May,Left wheel,Green,2
+45794869,1995,5645,-,MERCEDES-BENZ,C 180,1995,Sedan,No,CNG,1.8,46777 km,4.0,Manual,Rear,04-May,Left wheel,Grey,2
+45815366,1996,23521,-,FORD,Transit,1996,Microbus,No,Diesel,2.5,123000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45816509,1997,6899,-,MERCEDES-BENZ,C 180,1997,Sedan,No,Petrol,1.8,445908 km,4.0,Automatic,Rear,04-May,Left wheel,Black,2
+45800288,1995,2000,-,AUDI,A4,1995,Sedan,Yes,Petrol,1.8,100000 km,4.0,Manual,Front,04-May,Left wheel,Black,1
+45745123,1992,5642,-,FORD,Sierra DIZEL,1992,Sedan,No,Diesel,1.8 Turbo,168000 km,4.0,Manual,Rear,04-May,Left wheel,Green,2
+45776720,1997,4500,-,OPEL,Vectra,1997,Hatchback,No,Petrol,1.8,13425 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45759593,1997,7840,-,MERCEDES-BENZ,E 200,1997,Sedan,No,Petrol,2,305125 km,4.0,Manual,Rear,04-May,Left wheel,Blue,4
+45816357,1993,15681,3699,TOYOTA,Land Cruiser 80,1993,Jeep,No,Petrol,4.5,223000 km,6.0,Automatic,4x4,04-May,Left wheel,Green,0
+45784433,1998,6899,-,MERCEDES-BENZ,E 200,1998,Sedan,Yes,Petrol,2,0 km,4.0,Automatic,Rear,04-May,Left wheel,Silver,4
+45792042,1996,3136,-,NISSAN,Almera,1996,Hatchback,No,Petrol,1.4,441745 km,4.0,Manual,Front,04-May,Left wheel,Green,2
+45786318,1993,9408,-,MERCEDES-BENZ,E 200,1993,Sedan,No,Petrol,2,219529 km,4.0,Manual,Rear,04-May,Left wheel,Purple,0
+45783374,1999,6586,-,OPEL,Vectra B,1999,Sedan,No,Petrol,1.8,345555 km,6.0,Manual,Front,04-May,Left wheel,Silver,4
+45801427,1998,7000,-,OPEL,Astra G,1998,Hatchback,No,Petrol,1.6,555555 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45775904,1994,3763,-,FORD,Transit,1994,Microbus,No,Diesel,2.5,11111 km,4.0,Manual,Rear,02-Mar,Left wheel,Red,0
+45780736,1998,8467,-,MERCEDES-BENZ,E 290,1998,Sedan,No,Diesel,2.9,40000 km,8.0,Manual,Rear,04-May,Left wheel,Purple,2
+45807142,1996,7840,-,FORD,Transit,1996,Microbus,No,Diesel,2.5 Turbo,25000 km,1.0,Manual,Rear,02-Mar,Right-hand drive,Blue,2
+45786764,1995,6272,-,MERCEDES-BENZ,C 180,1995,Sedan,No,CNG,2,237000 km,4.0,Manual,Rear,04-May,Left wheel,Silver,2
+45786366,1999,7840,-,HONDA,Cr-v,1999,Jeep,No,Petrol,2,44000 km,4.0,Manual,4x4,04-May,Left wheel,Green,2
+45815550,1995,4391,-,VOLKSWAGEN,Golf,1995,Hatchback,No,CNG,1.8,260000 km,4.0,Manual,Front,04-May,Left wheel,Silver,4
+45792569,1997,5645,-,MERCEDES-BENZ,E 220,1997,Sedan,No,Diesel,2.2,296376 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45812886,1999,26307500,-,OPEL,Combo,1999,Goods wagon,No,Diesel,1.7,99999 km,4.0,Manual,Front,02-Mar,Left wheel,Blue,0
+45815366,1996,23521,-,FORD,Transit,1996,Microbus,No,Diesel,2.5,123000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45759308,1995,5959,-,BMW,316,1995,Sedan,Yes,Petrol,1.6,294000 km,4.0,Manual,Rear,04-May,Left wheel,Black,4
+45455919,1996,7213,-,MERCEDES-BENZ,E 290,1996,Sedan,No,Diesel,2.9 Turbo,150000 km,5.0,Automatic,Rear,04-May,Left wheel,Blue,4
+45781934,1953,15681,-,MOSKVICH,400,1953,Hatchback,No,Petrol,1,250000 km,4.0,Manual,Rear,04-May,Left wheel,Beige,0
+45798910,1995,6899,-,BMW,318,1995,Sedan,No,Petrol,1.8,18000 km,4.0,Automatic,Rear,04-May,Left wheel,Silver,4
+45807629,1996,3136,-,VOLKSWAGEN,Golf,1996,Hatchback,No,Petrol,1.6,220000 km,1.0,Manual,Front,04-May,Left wheel,Black,0
+45681901,1999,6272,-,MERCEDES-BENZ,E 320,1999,Sedan,Yes,CNG,3.2,205000 km,6.0,Automatic,Rear,04-May,Left wheel,Silver,6
+45793476,1985,4234,-,UAZ,31514,1985,Jeep,No,Petrol,2.4,1500 km,4.0,Manual,4x4,04-May,Left wheel,Beige,0
+45776844,1999,10000,-,MERCEDES-BENZ,ML 320,1999,Jeep,Yes,CNG,3.5,0 km,6.0,Automatic,4x4,04-May,Left wheel,Black,2
+45771035,1997,10349,-,MITSUBISHI,Pajero,1997,Jeep,No,LPG,2.7,219000 km,4.0,Automatic,4x4,02-Mar,Right-hand drive,Blue,2
+45789616,1996,2822,-,FORD,Mondeo,1996,Goods wagon,No,CNG,1.8,40000000 km,4.0,Manual,Front,04-May,Left wheel,Green,4
+45767645,1998,7213,-,BMW,525,1998,Sedan,No,CNG,2.5,233000 km,6.0,Tiptronic,Rear,04-May,Left wheel,Blue,6
+44913767,1998,2000,-,AUDI,A4,1998,Sedan,Yes,Petrol,2.8,200000 km,6.0,Manual,Front,04-May,Left wheel,White,6
+45781946,1998,6272,1924,MERCEDES-BENZ,Vito 110d,1998,Minivan,Yes,Diesel,2.3 Turbo,300000 km,4.0,Manual,Front,04-May,Left wheel,White,4
+45780987,1977,5000,-,VAZ,2106,1977,Sedan,No,Petrol,1.6,37500 km,4.0,Manual,Rear,04-May,Left wheel,Sky blue,0
+45791842,1999,7213,-,TOYOTA,Altezza,1999,Sedan,No,Petrol,2,180000 km,6.0,Automatic,Rear,04-May,Right-hand drive,Silver,0
+45800850,1999,4704,-,OPEL,Astra,1999,Coupe,No,Petrol,1.6,167000 km,4.0,Manual,Front,02-Mar,Left wheel,Black,2
+45571485,1998,8467,-,MERCEDES-BENZ,E 220,1998,Sedan,No,Diesel,2.2,0 km,4.0,Manual,Rear,04-May,Left wheel,Silver,6
+45770352,1996,4000,-,BMW,528,1996,Sedan,Yes,CNG,2,1000 km,6.0,Tiptronic,Rear,04-May,Left wheel,Silver,2
+44551202,1996,4391,-,BMW,528,1996,Sedan,No,Petrol,2.8,360000 km,6.0,Manual,Rear,04-May,Left wheel,Grey,0
+45786424,1999,4391,-,OPEL,Vectra,1999,Hatchback,No,CNG,1.8,180000 km,4.0,Manual,Front,04-May,Left wheel,Silver,4
+45798646,1992,6000,-,BMW,520,1992,Sedan,Yes,Petrol,2,256000 km,6.0,Manual,Rear,04-May,Left wheel,Black,0
+45771730,1999,5175,-,OPEL,Astra,1999,Coupe,No,Petrol,1.6,260000 km,4.0,Manual,Front,02-Mar,Left wheel,Red,4
+45785069,1998,12000,-,FORD,Transit,1998,Microbus,No,Diesel,2.5,220000 km,4.0,Manual,Rear,04-May,Left wheel,Carnelian red,2
+45761503,1999,9722,-,MERCEDES-BENZ,C 180,1999,Sedan,No,Petrol,1.8,222000 km,4.0,Manual,Rear,04-May,Left wheel,Silver,4
+45759960,1999,6586,-,VOLKSWAGEN,Jetta 2,1999,Sedan,No,Petrol,2,125000 km,4.0,Automatic,Front,04-May,Left wheel,Grey,4
+45787458,1999,7000,-,MERCEDES-BENZ,E 200 2000,1999,Sedan,No,LPG,2,250000 km,4.0,Tiptronic,Rear,04-May,Left wheel,White,0
+45801813,1999,12544,-,MERCEDES-BENZ,E 270,1999,Sedan,No,Diesel,2.7 Turbo,425000 km,5.0,Manual,Rear,04-May,Left wheel,Silver,6
+45783148,1997,4861,-,OPEL,Astra,1997,Hatchback,No,Petrol,1.6,180000 km,4.0,Manual,Front,04-May,Left wheel,Silver,2
+45740438,1996,3450,-,OPEL,Vectra,1996,Sedan,No,CNG,1.6,1234 km,4.0,Manual,Front,02-Mar,Left wheel,Silver,2
+45478767,1996,10349,-,FORD,Transit,1996,Microbus,No,Diesel,2.5,335000 km,4.0,Manual,Rear,02-Mar,Left wheel,White,0
+45756579,1999,8467,-,OPEL,Zafira,1999,Minivan,No,LPG,1.8,0 km,4.0,Automatic,Front,04-May,Left wheel,Silver,0
+45785868,1996,3500,-,VOLKSWAGEN,Golf 3,1996,Hatchback,No,CNG,1.6,200000 km,4.0,Manual,Front,04-May,Left wheel,White,2
+42993777,1973,15681,-,CHEVROLET,Impala,1973,Limousine,Yes,Petrol,5.7,100000 km,8.0,Automatic,Rear,04-May,Left wheel,Brown,0
+45816623,1988,1700,-,VAZ,2106,1988,Sedan,No,Petrol,1.6,0 km,2.0,Manual,Front,04-May,Left wheel,Black,2
+45805605,1995,11290,-,MITSUBISHI,Pajero,1995,Jeep,No,Diesel,2.8 Turbo,151000 km,4.0,Automatic,4x4,02-Mar,Left wheel,White,2
+45787126,1980,1150,-,VAZ,2111,1980,Sedan,No,Petrol,1.1,0 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45785275,1995,4077,1369,BMW,316 1995,1995,Sedan,No,Petrol,1.6,0 km,4.0,Manual,Rear,04-May,Left wheel,Red,4
+45813625,1996,10349,5681,MITSUBISHI,Pajero,1996,Jeep,No,Petrol,2.4,169800 km,4.0,Automatic,4x4,02-Mar,Right-hand drive,Red,2
+45786524,1998,9408,-,OPEL,Astra,1998,Sedan,Yes,Petrol,1.6,175000 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45791559,1995,3000,-,VOLKSWAGEN,Polo,1995,Sedan,No,Petrol,1.4,0 km,4.0,Manual,Front,02-Mar,Left wheel,Blue,2
+45777528,1994,3763,-,OPEL,Astra,1994,Goods wagon,No,Petrol,1.4,21000 km,4.0,Manual,Front,04-May,Left wheel,Red,4
+44658903,1999,7000,-,MERCEDES-BENZ,S 500 67,1999,Sedan,Yes,CNG,3.2,6789 km,6.0,Tiptronic,Rear,04-May,Left wheel,Blue,10
+45788974,1998,4704,-,OPEL,Astra,1998,Sedan,No,Petrol,1.6,333333 km,4.0,Manual,Front,04-May,Left wheel,Grey,0
+45780355,1997,4704,1366,OPEL,Astra,1997,Universal,No,Petrol,1.6,443033 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45808674,1994,1300,-,VOLKSWAGEN,Golf,1994,Hatchback,No,Petrol,1.8 Turbo,555555 km,4.0,Manual,Front,04-May,Left wheel,Black,2
+45806153,1997,1000,-,HYUNDAI,Accent,1997,Sedan,No,Petrol,1.3,4444 km,4.0,Manual,Front,02-Mar,Left wheel,Blue,0
+45787446,1993,2500,-,VOLVO,940,1993,Sedan,No,CNG,2.3,111111 km,4.0,Manual,Rear,04-May,Left wheel,Green,0
+45801674,1999,4704,-,HYUNDAI,Galloper,1999,Jeep,No,Diesel,2.5 Turbo,200000 km,4.0,Automatic,4x4,04-May,Left wheel,Green,2
+45767513,1998,5959,-,BMW,528,1998,Sedan,Yes,CNG,2.8,243987 km,6.0,Automatic,Rear,04-May,Left wheel,Black,8
+45815366,1996,23521,-,FORD,Transit,1996,Microbus,No,Diesel,2.5,123000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45770335,1997,5500,-,BMW,520,1997,Sedan,No,Petrol,2,263000 km,6.0,Manual,Rear,04-May,Left wheel,Green,2
+45770576,1997,4704,-,VOLKSWAGEN,Golf,1997,Coupe,No,Petrol,1.8,0 km,4.0,Manual,Front,02-Mar,Left wheel,Black,2
+45753731,1998,5645,-,VOLKSWAGEN,Polo,1998,Hatchback,No,Petrol,1.4,194000 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45781862,1988,3763,-,MERCEDES-BENZ,270,1988,Microbus,No,Diesel,2.4,13758 km,4.0,Manual,Rear,04-May,Left wheel,Yellow,0
+45773477,1999,8781,-,MERCEDES-BENZ,C 180,1999,Sedan,No,Petrol,1.8,0 km,4.0,Manual,Rear,04-May,Left wheel,Blue,4
+45788150,1999,12500,-,MERCEDES-BENZ,E 320,1999,Sedan,No,Diesel,3.2 Turbo,0 km,6.0,Automatic,Rear,04-May,Left wheel,Silver,0
+45812686,1998,6586,1685,MERCEDES-BENZ,C 200,1998,Universal,Yes,CNG,2,111111 km,4.0,Manual,Rear,04-May,Left wheel,Blue,4
+45807615,1999,5959,-,VOLKSWAGEN,Passat,1999,Sedan,Yes,CNG,1.8 Turbo,251000 km,4.0,Manual,Front,04-May,Left wheel,Black,4
+45801840,1992,3000,-,MITSUBISHI,Pajero,1992,Jeep,No,Diesel,2.5 Turbo,111111 km,4.0,Automatic,4x4,04-May,Right-hand drive,Green,0
+45813592,1994,5488,-,BMW,320,1994,Coupe,Yes,Petrol,2,1000 km,6.0,Manual,Rear,04-May,Left wheel,Blue,6
+45787133,1995,2352,-,OPEL,Omega,1995,Sedan,No,CNG,2,234567 km,4.0,Manual,Rear,04-May,Left wheel,Golden,2
+45766762,1999,5645,-,OPEL,Corsa,1999,Hatchback,No,Petrol,1.2,230000 km,4.0,Automatic,Front,04-May,Left wheel,Black,0
+45765559,1999,5959,-,UAZ,Patriot,1999,Jeep,No,Petrol,2,8000 km,4.0,Automatic,4x4,04-May,Left wheel,Green,0
+45783043,1997,10976,-,BMW,328,1997,Coupe,Yes,Petrol,2.8,180000 km,6.0,Manual,Rear,02-Mar,Left wheel,Black,0
+45776450,1997,6272,-,MERCEDES-BENZ,C 180,1997,Sedan,No,CNG,1.8,540000 km,4.0,Manual,Rear,04-May,Left wheel,Blue,2
+45789261,1997,7527,-,MERCEDES-BENZ,C 280,1997,Sedan,Yes,Petrol,2.8,219200 km,4.0,Automatic,Rear,04-May,Left wheel,Green,0
+45760548,1998,4737,-,BMW,525,1998,Coupe,Yes,Petrol,3.2,11111 km,6.0,Tiptronic,Rear,02-Mar,Left wheel,Silver,4
+45782558,1999,6272,-,OPEL,Astra,1999,Goods wagon,No,Petrol,1.6,1650 km,4.0,Manual,Front,04-May,Left wheel,Red,4
+45797065,1996,5018,-,MERCEDES-BENZ,C 220,1996,Sedan,No,Diesel,2.2,136000 km,4.0,Manual,Rear,04-May,Left wheel,Blue,0
+45748851,1998,3920,-,OPEL,Vectra,1998,Sedan,No,CNG,1.8,250000 km,4.0,Manual,Front,04-May,Left wheel,White,4
+45812527,1998,2500,-,MERCEDES-BENZ,C 280,1998,Sedan,Yes,LPG,3.2,207917 km,6.0,Automatic,Rear,04-May,Left wheel,Black,4
+45805587,1997,4704,-,MITSUBISHI,Galant,1997,Sedan,Yes,CNG,2,11111 km,4.0,Manual,Front,04-May,Left wheel,Green,4
+45776514,1997,6,-,MERCEDES-BENZ,200,1997,Sedan,No,CNG,2.3,111111 km,4.0,Automatic,Rear,04-May,Left wheel,Brown,5
+45782027,1997,3763,-,OPEL,Astra,1997,Goods wagon,No,Petrol,1.6,2000000 km,4.0,Manual,Front,>5,Left wheel,Red,2
+45813373,1998,7840,1365,OPEL,Astra,1998,Hatchback,No,Petrol,1.6,30000 km,4.0,Manual,Front,04-May,Left wheel,White,2
+45801966,1996,15053,-,FORD,Transit,1996,Microbus,No,Diesel,2.5,188000 km,4.0,Manual,Rear,>5,Left wheel,White,0
+43734075,1999,2509,-,VOLKSWAGEN,Passat,1999,Sedan,Yes,Petrol,1.8 Turbo,361698 km,4.0,Manual,Front,04-May,Left wheel,Black,4
+45797298,1998,3136,-,PEUGEOT,206,1998,Hatchback,Yes,Petrol,1.1,328600 km,4.0,Manual,Front,02-Mar,Left wheel,Green,2
+45775592,1995,4861,-,OPEL,Astra,1995,Cabriolet,No,Petrol,1.8,223000 km,4.0,Manual,Front,02-Mar,Left wheel,Green,0
+45778126,1994,4077,1531,VOLKSWAGEN,Vento,1994,Sedan,No,Petrol,1.8,1133 km,4.0,Manual,Front,04-May,Left wheel,Blue,2
+45815566,1999,8467,-,MERCEDES-BENZ,E 280,1999,Sedan,Yes,Petrol,2.8,0 km,6.0,Manual,Rear,04-May,Left wheel,Blue,6
+45801645,1999,9408,-,BMW,318,1999,Sedan,No,Petrol,1.6,23000 km,4.0,Automatic,Front,04-May,Left wheel,White,4
+45488724,1997,10973,-,MERCEDES-BENZ,Sprinter,1997,Microbus,No,Diesel,2.4,130000 km,4.0,Manual,Rear,02-Mar,Left wheel,White,0
+45788446,1997,3800,-,OPEL,Astra,1997,Goods wagon,No,CNG,1.6,255000 km,4.0,Manual,Front,04-May,Left wheel,White,2
+45796569,1992,2200,-,OPEL,Vectra,1992,Sedan,No,CNG,2,300000 km,4.0,Manual,Front,04-May,Left wheel,Carnelian red,4
+45204314,1996,5645,-,MERCEDES-BENZ,E 230,1996,Sedan,No,CNG,2.3,344000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45781786,1998,4500,-,VOLVO,S70,1998,Sedan,No,Petrol,2.4,0 km,5.0,Automatic,Front,04-May,Left wheel,Red,4
+45758453,1998,6272,-,VAZ,2106,1998,Sedan,No,CNG,1.7,10000 km,4.0,Manual,Rear,04-May,Left wheel,White,0
+45782164,1999,7840,-,OPEL,Astra,1999,Hatchback,No,Petrol,1.8,199000 km,4.0,Manual,Front,04-May,Left wheel,Silver,0
+45657133,1999,7840,-,JAGUAR,S-type,1999,Sedan,Yes,Petrol,3,1111 km,6.0,Tiptronic,Rear,04-May,Left wheel,Black,5
+45815771,1986,3607,-,VAZ,2106,1986,Sedan,No,CNG,1.1 Turbo,14000 km,4.0,Manual,Rear,04-May,Left wheel,Red,0
+45794536,1999,7300,-,BMW,318,1999,Sedan,No,Petrol,1.9,257000 km,4.0,Manual,Rear,04-May,Left wheel,Blue,6
+45799218,1998,5018,-,OPEL,Vectra,1998,Sedan,No,Petrol,1.6,300000 km,4.0,Manual,Front,04-May,Left wheel,Blue,4
+45786695,1999,3607,-,VOLKSWAGEN,Jetta,1999,Sedan,No,CNG,2,3000000 km,4.0,Manual,Front,04-May,Left wheel,Black,2
+45810497,1994,4234,-,MERCEDES-BENZ,C 200,1994,Sedan,No,Petrol,2.2,270000 km,4.0,Automatic,Rear,04-May,Left wheel,Red,2
+45794348,1995,2195,-,OPEL,Omega,1995,Sedan,No,CNG,2,150000 km,4.0,Manual,Rear,04-May,Left wheel,Pink,0
+45609221,1995,4704,-,MERCEDES-BENZ,E 200,1995,Sedan,No,CNG,2,111111 km,4.0,Manual,Rear,04-May,Left wheel,Blue,4
+45792899,1991,4000,-,FORD,Transit,1991,Microbus,No,Diesel,2.5,4911 km,4.0,Manual,Rear,04-May,Left wheel,Orange,1
+45788608,1995,4077,-,HONDA,Civic,1995,Hatchback,No,CNG,1.5,0 km,5.0,Manual,Front,04-May,Left wheel,Red,0
+45792773,1953,3200,-,GAZ,20,1953,Jeep,No,Petrol,3.2,100000 km,4.0,Manual,4x4,02-Mar,Left wheel,Green,0
+45776225,1997,5959,-,BMW,318,1997,Sedan,No,Petrol,1.8,0 km,4.0,Manual,Rear,04-May,Left wheel,Silver,2
+45807168,1996,2200,-,FORD,Mondeo,1996,Hatchback,No,Petrol,1.8,11111 km,6.0,Manual,Front,04-May,Left wheel,White,16
+45133300,1997,10500,-,FORD,Transit,1997,Goods wagon,No,Diesel,2.5 Turbo,11111 km,4.0,Manual,Rear,04-May,Left wheel,White,4
+45791823,1994,2900,-,BMW,320,1994,Sedan,Yes,Petrol,2,0 km,6.0,Manual,Rear,04-May,Left wheel,Green,2
+45781802,1999,10349,-,TOYOTA,4Runner,1999,Jeep,No,Petrol,2.7,245000 km,4.0,Automatic,4x4,04-May,Right-hand drive,Silver,4
+45768505,1997,7213,-,LAND ROVER,Range Rover,1997,Jeep,Yes,Diesel,2.5 Turbo,111111 km,6.0,Manual,4x4,04-May,Left wheel,Black,12
+45811520,1999,5488,-,OPEL,Sintra,1999,Minivan,No,CNG,2,15666 km,4.0,Manual,Front,04-May,Left wheel,Silver,4
+45812919,1990,3136,-,MERCEDES-BENZ,E 230 124,1990,Sedan,No,CNG,2.3,350000 km,4.0,Automatic,Rear,04-May,Left wheel,Grey,0
+45794093,1999,5488,1045,OPEL,Corsa,1999,Sedan,Yes,Petrol,1.2,111111 km,4.0,Manual,Front,04-May,Left wheel,Black,4
+45796009,1997,2600,-,NISSAN,Maxima,1997,Sedan,No,CNG,3,2150 km,6.0,Manual,Front,04-May,Left wheel,White,4
+42287915,1999,21953,-,FORD,Transit,1999,Microbus,No,Diesel,2.5 Turbo,430000 km,4.0,Manual,Rear,04-May,Left wheel,White,1
+45756719,1998,8781,-,BMW,525,1998,Sedan,Yes,Petrol,2.5,178000 km,6.0,Manual,Rear,04-May,Left wheel,Beige,5
+45787860,1999,7213,-,VOLKSWAGEN,Passat,1999,Sedan,No,Petrol,1.8,184000 km,4.0,Manual,Front,04-May,Left wheel,Silver,6
+45772786,1998,7213,-,BMW,525,1998,Sedan,No,CNG,2.5,212000 km,6.0,Manual,Rear,04-May,Left wheel,Silver,6
+45793905,1999,7527,-,MITSUBISHI,Pajero IO,1999,Jeep,No,Petrol,1.8,245000 km,4.0,Automatic,4x4,04-May,Left wheel,Green,6
+45715218,1998,500,-,FORD,Transit,1998,Microbus,No,Diesel,2.5,760000 km,4.0,Manual,Rear,04-May,Left wheel,White,2
+45761409,1995,3763,-,MERCEDES-BENZ,C 180,1995,Sedan,No,Petrol,1.8,1111111111 km,5.0,Manual,Rear,04-May,Right-hand drive,Green,2
+45798355,1999,8467,-,MERCEDES-BENZ,CLK 200,1999,Coupe,Yes,CNG,2.0 Turbo,300000 km,4.0,Manual,Rear,02-Mar,Left wheel,Silver,5

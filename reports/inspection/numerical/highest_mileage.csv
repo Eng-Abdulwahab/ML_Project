@@ -1,0 +1,21 @@
+ID,Price,Levy,Manufacturer,Model,Prod. year,Category,Leather interior,Fuel type,Engine volume,Mileage,Cylinders,Gear box type,Drive wheels,Doors,Wheel,Color,Airbags,_Mileage_numeric
+45346940,6899,-,VOLKSWAGEN,Golf,1999,Sedan,No,Petrol,1.6,2147483647 km,4.0,Manual,Front,04-May,Left wheel,Black,4,2147483647
+45793107,5959,-,MERCEDES-BENZ,C 180,1995,Sedan,No,CNG,1.8,2147483647 km,4.0,Manual,Rear,04-May,Left wheel,Blue,5,2147483647
+45332500,10036,-,SUBARU,Forester,2005,Jeep,No,Petrol,2,2147483647 km,4.0,Tiptronic,4x4,04-May,Right-hand drive,White,12,2147483647
+45816448,2200,-,UAZ,31514,1968,Jeep,Yes,CNG,2.4,2147483647 km,4.0,Manual,4x4,04-May,Left wheel,Black,10,2147483647
+45761457,3,-,BMW,525,1995,Sedan,No,Petrol,2.8,2147483647 km,6.0,Manual,Rear,04-May,Left wheel,Black,3,2147483647
+45762319,15681,-,TOYOTA,Prius,2008,Sedan,No,Petrol,2,2147483647 km,4.0,Automatic,Front,04-May,Left wheel,Blue,0,2147483647
+45799423,18817,1995,FORD,Transit,2003,Microbus,No,Diesel,2.4 Turbo,2147483647 km,4.0,Manual,Front,02-Mar,Left wheel,White,2,2147483647
+45806361,4234,-,MERCEDES-BENZ,E 200,2001,Sedan,Yes,CNG,2.6,1777777778 km,6.0,Tiptronic,Rear,04-May,Right-hand drive,Black,10,1777777778
+45810867,4800,-,OPEL,Corsa,1999,Sedan,No,Petrol,1.2,1234567899 km,4.0,Manual,Front,04-May,Left wheel,Silver,2,1234567899
+45712250,50,-,TOYOTA,Prius,2011,Hatchback,No,Hybrid,1.8,1111111111 km,4.0,Automatic,Front,04-May,Left wheel,White,6,1111111111
+45761409,3763,-,MERCEDES-BENZ,C 180,1995,Sedan,No,Petrol,1.8,1111111111 km,5.0,Manual,Rear,04-May,Right-hand drive,Green,2,1111111111
+45790905,12544,-,NISSAN,X-Terra,2004,Jeep,No,CNG,3.3,999999999 km,6.0,Tiptronic,4x4,04-May,Left wheel,Black,8,999999999
+45758137,6476,-,NISSAN,Note,2008,Hatchback,No,CNG,1.5,999999999 km,4.0,Automatic,4x4,04-May,Right-hand drive,Black,0,999999999
+45781683,2600,1529,OPEL,Vectra,1995,Sedan,No,CNG,1.8,999999999 km,4.0,Manual,Front,04-May,Left wheel,Green,4,999999999
+45782854,4077,-,VOLKSWAGEN,Golf,1997,Hatchback,No,CNG,1.8,999999999 km,4.0,Manual,Front,04-May,Left wheel,Carnelian red,0,999999999
+45779768,14113,-,BMW,328,2007,Sedan,Yes,Petrol,3,999999999 km,6.0,Tiptronic,Rear,04-May,Left wheel,Silver,16,999999999
+45807165,2700,-,OPEL,Vectra,1997,Sedan,No,CNG,1.6,777777777 km,4.0,Automatic,Front,04-May,Left wheel,Beige,2,777777777
+45793092,10036,-,OPEL,Meriva,2006,Universal,No,Petrol,1.6,222222222 km,4.0,Tiptronic,Front,04-May,Left wheel,Silver,6,222222222
+45762605,10976,-,MERCEDES-BENZ,E 270,2002,Sedan,Yes,Diesel,2.7 Turbo,111111111 km,6.0,Tiptronic,Rear,04-May,Left wheel,Silver,6,111111111
+45761023,6272,-,MERCEDES-BENZ,C 180,1995,Sedan,No,CNG,2,58008888 km,4.0,Manual,Rear,04-May,Left wheel,Blue,2,58008888

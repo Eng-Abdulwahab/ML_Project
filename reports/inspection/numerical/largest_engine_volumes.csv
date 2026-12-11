@@ -1,0 +1,21 @@
+ID,Price,Levy,Manufacturer,Model,Prod. year,Category,Leather interior,Fuel type,Engine volume,Mileage,Cylinders,Gear box type,Drive wheels,Doors,Wheel,Color,Airbags,_Engine_numeric
+45803214,10036,5603,HYUNDAI,Sonata,2014,Sedan,Yes,LPG,20,333686 km,4.0,Automatic,Front,04-May,Left wheel,Silver,4,20.0
+45732659,10036,5603,HYUNDAI,Sonata,2014,Sedan,Yes,LPG,20,333686 km,4.0,Automatic,Front,04-May,Left wheel,Silver,4,20.0
+45785703,7840,5877,MERCEDES-BENZ,CLK 430,2005,Cabriolet,No,Petrol,7.3,156470 km,12.0,Automatic,Rear,04-May,Left wheel,Black,12,7.3
+45813777,175622,2819,BENTLEY,Mulsanne,2016,Sedan,Yes,Petrol,6.8,6189 km,8.0,Automatic,Rear,04-May,Left wheel,Black,12,6.8
+45813007,1019,1935,DODGE,RAM,2014,Pickup,Yes,Diesel,6.7,367053 km,6.0,Automatic,Front,04-May,Left wheel,White,12,6.7
+45813833,627,2658,DODGE,Challenger,2016,Coupe,Yes,Petrol,6.4,33238 km,8.0,Automatic,Rear,02-Mar,Left wheel,White,12,6.4
+45813837,22266,2658,DODGE,Challenger,2016,Coupe,Yes,Petrol,6.4,72995 km,8.0,Automatic,Rear,02-Mar,Left wheel,Red,12,6.4
+45795524,627220,-,MERCEDES-BENZ,G 65 AMG 63AMG,2020,Jeep,Yes,Petrol,6.3 Turbo,0 km,8.0,Tiptronic,4x4,04-May,Left wheel,Black,12,6.3
+45788165,109764,-,MERCEDES-BENZ,C 63 AMG,2011,Sedan,Yes,Petrol,6.3 Turbo,73000 km,8.0,Tiptronic,Rear,02-Mar,Left wheel,Red,10,6.3
+45812939,5331,-,GAZ,24,1990,Universal,Yes,Petrol,6.3,2000 km,8.0,Manual,4x4,02-Mar,Left wheel,Green,0,6.3
+45813297,31988,3015,FERRARI,F50,2017,Coupe,Yes,Petrol,6.3,419200 km,12.0,Automatic,Rear,02-Mar,Left wheel,Silver,12,6.3
+45688300,20385,-,MERCEDES-BENZ,ML 63 AMG,2006,Jeep,Yes,Petrol,6.3,264000 km,8.0,Automatic,4x4,04-May,Left wheel,Black,6,6.3
+45796827,1000,-,MERCEDES-BENZ,GLS 63 AMG,2014,Sedan,Yes,Petrol,6.3 Turbo,748742 km,1.0,Manual,Front,02-Mar,Left wheel,Black,12,6.3
+45350122,29793,-,MERCEDES-BENZ,CLS 63 AMG,2006,Sedan,Yes,Petrol,6.3,94000 km,8.0,Tiptronic,Rear,04-May,Left wheel,Black,12,6.3
+45757249,9565,2410,CHEVROLET,Camaro,2010,Coupe,Yes,Petrol,6.2,217786 km,8.0,Automatic,Rear,02-Mar,Left wheel,Blue,12,6.2
+45773855,35752,3156,GMC,Yukon,2019,Sedan,Yes,Petrol,6.2,11325 km,8.0,Automatic,Front,04-May,Left wheel,White,12,6.2
+45764546,314,2410,MERCEDES-BENZ,E 350,2010,Sedan,Yes,Diesel,6.2,274771 km,8.0,Automatic,Rear,04-May,Left wheel,White,12,6.2
+45772490,314,2410,MERCEDES-BENZ,E 350,2010,Sedan,Yes,Petrol,6.2,274771 km,8.0,Automatic,Rear,04-May,Left wheel,White,12,6.2
+45771026,314,2410,MERCEDES-BENZ,E 350,2010,Sedan,Yes,Petrol,6.2,274771 km,8.0,Automatic,Rear,04-May,Left wheel,White,12,6.2
+45808991,83251,2578,CHEVROLET,Camaro,2016,Cabriolet,Yes,Petrol,6.2,81142 km,4.0,Automatic,Front,04-May,Left wheel,Black,4,6.2

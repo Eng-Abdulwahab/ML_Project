@@ -1,0 +1,8 @@
+ID,Price,Levy,Manufacturer,Model,Prod. year,Category,Leather interior,Fuel type,Engine volume,Mileage,Cylinders,Gear box type,Drive wheels,Doors,Wheel,Color,Airbags,_Mileage_numeric
+45346940,6899,-,VOLKSWAGEN,Golf,1999,Sedan,No,Petrol,1.6,2147483647 km,4.0,Manual,Front,04-May,Left wheel,Black,4,2147483647
+45793107,5959,-,MERCEDES-BENZ,C 180,1995,Sedan,No,CNG,1.8,2147483647 km,4.0,Manual,Rear,04-May,Left wheel,Blue,5,2147483647
+45332500,10036,-,SUBARU,Forester,2005,Jeep,No,Petrol,2,2147483647 km,4.0,Tiptronic,4x4,04-May,Right-hand drive,White,12,2147483647
+45816448,2200,-,UAZ,31514,1968,Jeep,Yes,CNG,2.4,2147483647 km,4.0,Manual,4x4,04-May,Left wheel,Black,10,2147483647
+45761457,3,-,BMW,525,1995,Sedan,No,Petrol,2.8,2147483647 km,6.0,Manual,Rear,04-May,Left wheel,Black,3,2147483647
+45762319,15681,-,TOYOTA,Prius,2008,Sedan,No,Petrol,2,2147483647 km,4.0,Automatic,Front,04-May,Left wheel,Blue,0,2147483647
+45799423,18817,1995,FORD,Transit,2003,Microbus,No,Diesel,2.4 Turbo,2147483647 km,4.0,Manual,Front,02-Mar,Left wheel,White,2,2147483647

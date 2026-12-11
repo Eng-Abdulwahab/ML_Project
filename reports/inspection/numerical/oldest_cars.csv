@@ -1,0 +1,21 @@
+ID,Price,Levy,Manufacturer,Model,Prod. year,Category,Leather interior,Fuel type,Engine volume,Mileage,Cylinders,Gear box type,Drive wheels,Doors,Wheel,Color,Airbags,_Year_numeric
+26556126,157,-,ROLLS-ROYCE,Phantom,1939,Cabriolet,Yes,Petrol,5,129000 km,8.0,Automatic,Rear,04-May,Left wheel,Silver,0,1939
+20746880,157,-,MERCEDES-BENZ,S 500,1939,Limousine,Yes,Petrol,2.4,126000 km,4.0,Automatic,Rear,04-May,Left wheel,White,0,1939
+41720592,200,-,ROLLS-ROYCE,Phantom,1939,Limousine,Yes,Petrol,2.2,169000 km,4.0,Manual,Rear,04-May,Left wheel,White,0,1939
+32171534,119172,-,MERCEDES-BENZ,230 W153,1943,Sedan,Yes,Petrol,2.2,69000 km,4.0,Automatic,Rear,04-May,Left wheel,White,0,1943
+38169002,150,-,BMW,340,1947,Limousine,No,Petrol,2,165000 km,6.0,Manual,Rear,04-May,Left wheel,White,0,1947
+45798484,51746,-,GAZ,20,1953,Sedan,No,Petrol,2,0 km,4.0,Manual,Rear,04-May,Left wheel,Beige,0,1953
+45815468,314,-,MOSKVICH,401,1953,Hatchback,No,Petrol,0.6,150000 km,4.0,Manual,Rear,04-May,Left wheel,Sky blue,1,1953
+45781934,15681,-,MOSKVICH,400,1953,Hatchback,No,Petrol,1,250000 km,4.0,Manual,Rear,04-May,Left wheel,Beige,0,1953
+45792773,3200,-,GAZ,20,1953,Jeep,No,Petrol,3.2,100000 km,4.0,Manual,4x4,02-Mar,Left wheel,Green,0,1953
+45598183,7527,-,UAZ,31514,1957,Jeep,No,Petrol,2,0 km,4.0,Manual,4x4,02-Mar,Left wheel,Yellow,0,1957
+45776750,5331,-,UAZ,Patriot,1964,Jeep,No,Petrol,2.4,50000 km,4.0,Manual,4x4,02-Mar,Left wheel,Green,0,1964
+45791976,7840,-,GAZ,21,1964,Sedan,No,Petrol,2.4,0 km,4.0,Manual,Rear,04-May,Left wheel,Sky blue,0,1964
+45798721,65858,-,FORD,Mustang,1965,Coupe,Yes,Petrol,4.7,68800 km,8.0,Automatic,Front,02-Mar,Left wheel,Red,2,1965
+45800758,64290,3965,FORD,Mustang,1965,Coupe,Yes,Petrol,4.7 Turbo,1142 km,8.0,Automatic,Rear,02-Mar,Left wheel,Red,12,1965
+45816448,2200,-,UAZ,31514,1968,Jeep,Yes,CNG,2.4,2147483647 km,4.0,Manual,4x4,04-May,Left wheel,Black,10,1968
+42993777,15681,-,CHEVROLET,Impala,1973,Limousine,Yes,Petrol,5.7,100000 km,8.0,Automatic,Rear,04-May,Left wheel,Brown,0,1973
+45801109,2437,-,VAZ,2106,1974,Sedan,No,Petrol,0.6,5200 km,1.0,Manual,Rear,02-Mar,Left wheel,White,10,1974
+45801109,2437,-,VAZ,2106,1974,Sedan,No,Petrol,0.6,5200 km,1.0,Manual,Rear,02-Mar,Left wheel,White,10,1974
+45810269,400,-,OPEL,Crossland X,1976,Jeep,No,CNG,2.4,255888 km,8.0,Manual,Front,04-May,Left wheel,Red,10,1976
+45775203,15681,-,GAZ,32214,1977,Limousine,No,Petrol,2.4,11111 km,6.0,Manual,Rear,04-May,Left wheel,Black,0,1977

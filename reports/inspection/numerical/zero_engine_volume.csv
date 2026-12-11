@@ -1,0 +1,11 @@
+ID,Price,Levy,Manufacturer,Model,Prod. year,Category,Leather interior,Fuel type,Engine volume,Mileage,Cylinders,Gear box type,Drive wheels,Doors,Wheel,Color,Airbags,_Engine_numeric
+45751914,53941,87,TESLA,Model X,2018,Sedan,Yes,Petrol,0,81907 km,6.0,Automatic,4x4,04-May,Left wheel,Silver,12,0.0
+45814922,2430,87,MERCEDES-BENZ,C 250,2013,Coupe,Yes,Petrol,0,121600 km,4.0,Automatic,Rear,04-May,Left wheel,White,12,0.0
+45729814,27356,87,HYUNDAI,Elantra,2016,Sedan,Yes,LPG,0,65004 km,4.0,Automatic,Front,04-May,Left wheel,White,4,0.0
+45809261,17663,87,TOYOTA,Aqua,2012,Hatchback,Yes,Petrol,0,118000 km,4.0,Automatic,Front,04-May,Left wheel,Grey,4,0.0
+45809887,17663,87,TOYOTA,Aqua,2012,Hatchback,Yes,Petrol,0,118000 km,4.0,Automatic,Front,04-May,Left wheel,Grey,4,0.0
+45729847,47076,87,SSANGYONG,REXTON,2016,Jeep,Yes,Diesel,0,73968 km,4.0,Automatic,Front,04-May,Left wheel,Black,4,0.0
+45757531,12231,87,TOYOTA,Prius,2010,Hatchback,No,Hybrid,0,0 km,4.0,Automatic,Front,04-May,Left wheel,Golden,0,0.0
+45814948,6,87,MERCEDES-BENZ,E 350,2016,Sedan,Yes,Petrol,0,33600 km,6.0,Automatic,Rear,04-May,Left wheel,White,12,0.0
+45816369,3,87,PORSCHE,Panamera,2011,Sedan,Yes,Petrol,0,196800 km,6.0,Automatic,Rear,04-May,Left wheel,Black,12,0.0
+45814941,78,87,MERCEDES-BENZ,CLS 550,2014,Sedan,Yes,Petrol,0,92800 km,8.0,Automatic,Rear,04-May,Left wheel,Black,12,0.0

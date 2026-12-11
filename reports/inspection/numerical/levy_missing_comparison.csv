@@ -1,0 +1,5 @@
+,Price,Price,Price,Prod_Year,Mileage,Engine_Volume
+,count,median,mean,median,median,median
+Levy_Status,,,,,,
+Available,13418,13500.0,17298.492174690713,2013.0,118365.5,2.0
+Missing,5819,12074.0,21455.439766282867,2006.0,149000.0,2.0

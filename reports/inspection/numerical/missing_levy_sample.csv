@@ -1,0 +1,31 @@
+ID,Price,Levy,Manufacturer,Model,Prod. year,Category,Leather interior,Fuel type,Engine volume,Mileage,Cylinders,Gear box type,Drive wheels,Doors,Wheel,Color,Airbags
+45760997,4800,-,CADILLAC,Catera,2000,Sedan,Yes,CNG,3,180000 km,6.0,Manual,Rear,04-May,Left wheel,Black,12
+45816600,9408,-,BMW,3.20E+38,1997,Sedan,No,Petrol,2,25000 km,6.0,Manual,Rear,04-May,Left wheel,White,2
+45758462,13172,-,HONDA,Insight LX,2011,Hatchback,No,Hybrid,1.3,198000 km,4.0,Variator,Front,04-May,Left wheel,Blue,6
+45782659,5959,-,MERCEDES-BENZ,CLK 200,2000,Coupe,Yes,Petrol,2.0 Turbo,0 km,6.0,Manual,Rear,02-Mar,Left wheel,Black,6
+45160943,27911,-,TOYOTA,Camry,2012,Sedan,Yes,Hybrid,2.5,122000 km,6.0,Automatic,Front,04-May,Left wheel,Grey,0
+45798214,27598,-,MERCEDES-BENZ,C 220,2009,Sedan,No,Diesel,2.2 Turbo,278000 km,6.0,Tiptronic,Rear,04-May,Left wheel,Silver,8
+45793443,4077,-,GAZ,3110,1997,Sedan,No,CNG,2.4,0 km,4.0,Manual,Rear,04-May,Left wheel,Black,0
+45786455,10976,-,BMW,330,2005,Coupe,Yes,CNG,3,176000 km,6.0,Tiptronic,Rear,02-Mar,Left wheel,Blue,4
+45113266,20071,-,TOYOTA,Prius,2013,Hatchback,No,Petrol,1.8,56000 km,4.0,Tiptronic,Front,04-May,Left wheel,Grey,12
+45801982,15053,-,TOYOTA,Aqua,2013,Hatchback,Yes,Hybrid,1.5,143000 km,4.0,Automatic,Front,04-May,Right-hand drive,Blue,6
+45757107,6899,-,TOYOTA,Vitz,2001,Sedan,No,Petrol,1.3,190500 km,4.0,Automatic,Front,04-May,Left wheel,Pink,4
+45793359,5000,-,FORD,Transit,1990,Microbus,No,Diesel,2.5,100000 km,4.0,Manual,Rear,04-May,Left wheel,Red,0
+45808029,10036,-,TOYOTA,Ist,2005,Hatchback,No,Petrol,1.5,170000 km,4.0,Automatic,Front,04-May,Right-hand drive,White,4
+45776801,8781,-,BMW,320,2000,Sedan,No,Petrol,2.5,207000 km,6.0,Tiptronic,Rear,04-May,Left wheel,Blue,6
+45804523,15053,-,MERCEDES-BENZ,E 220,2003,Sedan,No,Diesel,2.2 Turbo,370000 km,4.0,Tiptronic,Rear,04-May,Left wheel,Black,8
+45116081,75266,-,PORSCHE,Panamera,2010,Sedan,Yes,Petrol,4.8,57000 km,6.0,Tiptronic,Rear,04-May,Left wheel,White,12
+45810777,4077,-,OPEL,Astra,2000,Hatchback,No,CNG,1.6,270000 km,4.0,Manual,Front,04-May,Left wheel,White,8
+45784799,8781,-,MERCEDES-BENZ,CLK 320,2003,Coupe,Yes,Petrol,3.2,245000 km,6.0,Tiptronic,Rear,02-Mar,Left wheel,Silver,6
+45793838,8154,-,NISSAN,Versa,2010,Hatchback,No,Petrol,1.8,1000 km,4.0,Automatic,Front,04-May,Left wheel,Grey,0
+45765259,40,-,TOYOTA,Land Cruiser Prado,2008,Jeep,Yes,LPG,4.7,150000 km,8.0,Automatic,4x4,04-May,Left wheel,Grey,0
+45105928,21639,-,SUBARU,Outback Limited,2010,Jeep,Yes,Petrol,2.5,160000 km,4.0,Tiptronic,4x4,04-May,Left wheel,Grey,12
+45776895,17249,-,FORD,Transit,2008,Microbus,No,Diesel,2.2 Turbo,155126 km,4.0,Manual,Front,02-Mar,Left wheel,Blue,2
+45749568,30,-,HONDA,FIT,2005,Hatchback,No,Petrol,1.3,0 km,4.0,Automatic,Front,04-May,Right-hand drive,Silver,4
+45782587,6272,-,MITSUBISHI,Outlander,2003,Jeep,No,CNG,2.4,207000 km,4.0,Tiptronic,Front,04-May,Left wheel,White,4
+45793059,15681,-,SUBARU,Legacy,2004,Sedan,No,Petrol,2.0 Turbo,27000 km,4.0,Tiptronic,4x4,04-May,Right-hand drive,Blue,10
+45777190,23834,-,HYUNDAI,Elantra,2014,Sedan,Yes,Petrol,1.6,60000 km,4.0,Tiptronic,Front,04-May,Left wheel,Black,6
+45787439,6899,-,BMW,530,2004,Sedan,Yes,Petrol,3,185000 km,6.0,Tiptronic,Rear,04-May,Right-hand drive,Green,10
+45781417,5959,-,VOLKSWAGEN,Bora,2000,Sedan,No,Diesel,1.9 Turbo,0 km,4.0,Manual,Front,04-May,Left wheel,Silver,4
+45786236,4500,-,ALFA ROMEO,166,2001,Sedan,No,Petrol,2,200000 km,8.0,Manual,Front,04-May,Left wheel,Blue,4
+45788161,6272,-,HONDA,Cr-v Cr-v,1998,Jeep,No,CNG,2,20000 km,4.0,Automatic,4x4,04-May,Left wheel,Silver,5

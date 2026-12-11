@@ -1,0 +1,21 @@
+ID,Price,Levy,Manufacturer,Model,Prod. year,Category,Leather interior,Fuel type,Engine volume,Mileage,Cylinders,Gear box type,Drive wheels,Doors,Wheel,Color,Airbags,_Price_numeric
+45765530,1,-,OPEL,Astra,1999,Sedan,Yes,Petrol,1.6,122231 km,4.0,Manual,Front,04-May,Left wheel,Silver,4,1
+45772201,1,1202,CHEVROLET,Lacetti,2006,Hatchback,No,Petrol,1.6,200000 km,4.0,Manual,Front,04-May,Left wheel,Black,2,1
+45612423,3,-,HYUNDAI,Elantra,2011,Sedan,Yes,Petrol,1.8,80000 km,4.0,Tiptronic,Front,04-May,Left wheel,Grey,6,3
+45776614,3,-,NISSAN,X-Terra,2004,Jeep,No,Petrol,3.3,323200 km,6.0,Automatic,4x4,04-May,Left wheel,Black,2,3
+45687380,3,810,VOLKSWAGEN,Jetta,2016,Sedan,Yes,Petrol,1.8 Turbo,41000 km,4.0,Automatic,Front,04-May,Left wheel,White,8,3
+45765552,3,1502,VOLKSWAGEN,Jetta,2014,Sedan,Yes,Petrol,1.8 Turbo,134400 km,4.0,Tiptronic,Front,04-May,Right-hand drive,Black,6,3
+45788811,3,-,MERCEDES-BENZ,CLK 230,2004,Coupe,Yes,Petrol,2.3,328000 km,4.0,Manual,Rear,02-Mar,Left wheel,Blue,0,3
+45814977,3,-,MERCEDES-BENZ,G 55 AMG,2020,Jeep,Yes,LPG,1.8 Turbo,1212 km,12.0,Manual,4x4,>5,Left wheel,Purple,0,3
+45816350,3,595,TOYOTA,Prius C,2015,Hatchback,Yes,Petrol,1.5,75200 km,4.0,Automatic,Front,04-May,Left wheel,Red,12,3
+45654295,3,900,KIA,Sportage,2015,Jeep,No,Petrol,2.4,50345 km,4.0,Tiptronic,4x4,04-May,Left wheel,Blue,12,3
+45682283,3,-,CHEVROLET,Cruze,2018,Sedan,No,Petrol,1.4,61000 km,4.0,Tiptronic,Front,04-May,Left wheel,Grey,8,3
+45470589,3,-,MERCEDES-BENZ,C 220,1998,Sedan,No,Diesel,2.2,20600 km,4.0,Manual,Rear,04-May,Left wheel,Black,2,3
+45816352,3,503,TOYOTA,Prius C,2012,Hatchback,Yes,Petrol,1.5,172800 km,4.0,Automatic,Front,04-May,Left wheel,Grey,12,3
+45720411,3,697,VOLKSWAGEN,Jetta,2015,Sedan,Yes,Petrol,1.8 Turbo,65000 km,4.0,Automatic,Front,04-May,Left wheel,Grey,12,3
+45816369,3,87,PORSCHE,Panamera,2011,Sedan,Yes,Petrol,0,196800 km,6.0,Automatic,Rear,04-May,Left wheel,Black,12,3
+45761457,3,-,BMW,525,1995,Sedan,No,Petrol,2.8,2147483647 km,6.0,Manual,Rear,04-May,Left wheel,Black,3,3
+45776620,3,-,HYUNDAI,Sonata,2011,Sedan,Yes,Petrol,2.4,106422 km,4.0,Tiptronic,Front,04-May,Left wheel,White,6,3
+45816349,6,595,TOYOTA,Prius C,2015,Hatchback,Yes,Petrol,1.5,104000 km,4.0,Automatic,Front,04-May,Left wheel,Grey,12,6
+45816351,6,595,TOYOTA,Prius C,2015,Hatchback,Yes,Petrol,1.5,105600 km,4.0,Automatic,Front,04-May,Left wheel,Black,12,6
+45814031,6,-,BMW,320,2001,Coupe,No,Petrol,2.5,999999 km,6.0,Manual,Rear,02-Mar,Left wheel,White,0,6
