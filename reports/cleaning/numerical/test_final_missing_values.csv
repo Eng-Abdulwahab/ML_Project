@@ -1,0 +1,23 @@
+Column,Missing_Count,Missing_Percentage
+ID,0,0.0
+Levy,2454,29.76349302607641
+Manufacturer,0,0.0
+Model,0,0.0
+Prod. year,0,0.0
+Category,0,0.0
+Leather interior,0,0.0
+Fuel type,0,0.0
+Engine volume,5,0.06064281382656155
+Mileage,296,3.5900545785324436
+Cylinders,0,0.0
+Gear box type,0,0.0
+Drive wheels,0,0.0
+Doors,0,0.0
+Wheel,0,0.0
+Color,0,0.0
+Airbags,0,0.0
+Price,8245,100.0
+Levy_missing,0,0.0
+Mileage_missing,0,0.0
+Turbo,0,0.0
+Engine_volume_missing,0,0.0
