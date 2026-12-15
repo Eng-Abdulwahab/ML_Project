@@ -6,12 +6,18 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from sklearn.metrics import accuracy_score, classification_report, confusion_matrix
+from sklearn.metrics import (
+    accuracy_score,
+    classification_report,
+    confusion_matrix,
+    silhouette_score,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 FEATURES_DIR = ROOT / "datasets" / "images" / "features"
 MODELS_DIR = ROOT / "saved_models" / "images"
 FIGURES_DIR = ROOT / "reports" / "figures"
+HSV_DIM = 24
 
 
 def clean_name(class_name):
@@ -76,60 +82,46 @@ def evaluate_model(model, X_test, y_test, model_name):
     return evaluate_predictions(y_test, y_pred, classes, model_name)
 
 
-def load_test_data(features_dir):
-    for x_path in sorted(features_dir.rglob("X_test.npy")):
-        y_path = x_path.with_name("y_test.npy")
-        if y_path.exists():
-            return np.load(x_path, allow_pickle=True), np.load(y_path, allow_pickle=True)
-
-    for npz_path in sorted(features_dir.rglob("*.npz")):
-        data = np.load(npz_path, allow_pickle=True)
-        keys = set(data.files)
-        if {"X_test", "y_test"}.issubset(keys):
-            return data["X_test"], data["y_test"]
-        if "test" in npz_path.stem.lower():
-            if {"X", "y"}.issubset(keys):
-                return data["X"], data["y"]
-            if {"features", "labels"}.issubset(keys):
-                return data["features"], data["labels"]
-
-    available = (
-        [str(p.relative_to(features_dir)) for p in features_dir.rglob("*") if p.is_file()]
-        if features_dir.exists()
-        else []
-    )
-    raise FileNotFoundError(
-        f"Could not find test features in {features_dir}. Found files: {available}"
-    )
-
-
 def main():
-    X_test, y_test = load_test_data(FEATURES_DIR)
+    X_test = np.load(FEATURES_DIR / "X_test.npy")
+    y_test = np.load(FEATURES_DIR / "y_test.npy")
     print(f"Loaded test data: X={X_test.shape}, y={y_test.shape}")
 
-    model_files = sorted(MODELS_DIR.rglob("*.joblib"))
+    model_files = sorted(MODELS_DIR.glob("*.joblib"))
     if not model_files:
         raise FileNotFoundError(f"No .joblib models found in {MODELS_DIR}")
 
     results = []
     for model_path in model_files:
         model_name = model_path.stem
-        loaded = joblib.load(model_path)
-        model = loaded["model"] if isinstance(loaded, dict) and "model" in loaded else loaded
+        bundle = joblib.load(model_path)
+        model = bundle["model"]
+        feature_method = bundle.get("feature_method", "hog_hsv")
 
-        if not hasattr(model, "classes_"):
-            print(f"\nSkipping {model_name}: no classes_ attribute.")
-            continue
+        X_eval = X_test[:, -HSV_DIM:] if feature_method == "color_hsv" else X_test
 
-        acc = evaluate_model(model, X_test, y_test, model_name)
-        results.append((model_name, acc))
+        if "cluster_to_label" in bundle:
+            cluster_to_label = bundle["cluster_to_label"]
+            test_clusters = model.predict(X_eval)
+            y_pred = np.array([cluster_to_label[int(c)] for c in test_clusters])
+            sil = silhouette_score(X_eval, test_clusters)
+            classes = sorted(set(y_test) | set(y_pred))
+            acc = evaluate_predictions(y_test, y_pred, classes, model_name)
+            print(f"Silhouette Score ({model_name}): {sil:.4f}")
+            results.append((model_name, acc, sil))
+        else:
+            acc = evaluate_model(model, X_eval, y_test, model_name)
+            results.append((model_name, acc, None))
 
-    if results:
-        print("\n========== SUMMARY ==========")
-        for name, acc in results:
-            print(f"{name}: {acc * 100:.2f}%")
-        best_name, best_acc = max(results, key=lambda item: item[1])
-        print(f"\nBest Model: {best_name} ({best_acc * 100:.2f}%)")
+    print("\n========== FINAL SUMMARY ==========")
+    for name, acc, sil in results:
+        line = f"{name}: Accuracy = {acc * 100:.2f}%"
+        if sil is not None:
+            line += f" | Silhouette = {sil:.4f}"
+        print(line)
+
+    best_name, best_acc, _ = max(results, key=lambda item: item[1])
+    print(f"\nBest Model: {best_name} ({best_acc * 100:.2f}%)")
 
 
 if __name__ == "__main__":
