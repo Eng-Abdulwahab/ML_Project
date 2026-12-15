@@ -1,7 +1,8 @@
 
 import pandas as pd
 import joblib
-
+import matplotlib.pyplot as plt
+import seaborn as sns
 from pathlib import Path
 from scipy.sparse import load_npz
 
@@ -55,6 +56,33 @@ cm = confusion_matrix(
     y_pred,
     labels=["ham", "spam"]
 )
+figures_dir = ROOT / "reports" / "figures"
+figures_dir.mkdir(parents=True, exist_ok=True)
+
+plt.figure(figsize=(7, 5))
+
+sns.heatmap(
+    cm,
+    annot=True,
+    fmt="d",
+    cmap="Blues",
+    xticklabels=["ham", "spam"],
+    yticklabels=["ham", "spam"]
+)
+
+plt.title("Linear SVM - Confusion Matrix")
+plt.xlabel("Predicted Label")
+plt.ylabel("Actual Label")
+plt.tight_layout()
+
+plt.savefig(
+    figures_dir / "text_linear_svm_confusion.png",
+    dpi=300,
+    bbox_inches="tight"
+)
+
+plt.show()
+plt.close()
 
 print("\nConfusion Matrix:")
 print(cm)
