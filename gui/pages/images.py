@@ -18,6 +18,7 @@ MODELS_DIR = ROOT / "saved_models" / "images"
 MODEL_FILES = {
     "Logistic Regression": MODELS_DIR / "logistic_regression.joblib",
     "KNN": MODELS_DIR / "knn_classifier.joblib",
+    "K-Means": MODELS_DIR / "kmeans.joblib",
 }
 
 st.title("Fruit Image Classifier")
@@ -32,8 +33,15 @@ def predict(bundle, uploaded_file):
     image = preprocess_image(uploaded_file)
     features = extract_features(image[None, ...], method=bundle["feature_method"])
     model = bundle["model"]
+    if "cluster_to_label" in bundle:
+        cluster_id = int(model.predict(features)[0])
+        label = clean_name(bundle["cluster_to_label"][cluster_id])
+        return label, None, cluster_id
+
     probabilities = model.predict_proba(features)[0]
-    return pd.Series(probabilities, index=[clean_name(c) for c in model.classes_])
+    scores = pd.Series(probabilities, index=[clean_name(c) for c in model.classes_])
+    scores = scores.sort_values(ascending=False)
+    return scores.index[0], scores, None
 
 
 available = {name: path for name, path in MODEL_FILES.items() if path.exists()}
@@ -50,10 +58,21 @@ if uploaded is not None:
         st.image(Image.open(uploaded), caption="Uploaded image", use_container_width=True)
         uploaded.seek(0)
 
-    scores = predict(load_bundle(available[model_name]), uploaded).sort_values(ascending=False)
+    prediction, scores, cluster_id = predict(
+        load_bundle(available[model_name]), uploaded
+    )
 
     with right:
-        st.metric("Prediction", scores.index[0], f"{scores.iloc[0] * 100:.1f}% confidence")
-        if scores.iloc[0] < 0.6:
-            st.warning("Low confidence: the model is not sure about this image.")
-        st.bar_chart(scores)
+        if cluster_id is not None:
+            st.metric("Prediction", prediction)
+            st.caption(f"Assigned to cluster {cluster_id}.")
+            st.info("K-Means does not provide a class confidence score.")
+        else:
+            st.metric(
+                "Prediction",
+                prediction,
+                f"{scores.iloc[0] * 100:.1f}% confidence",
+            )
+            if scores.iloc[0] < 0.6:
+                st.warning("Low confidence: the model is not sure about this image.")
+            st.bar_chart(scores)

@@ -6,7 +6,7 @@ st.write("Choose a module from the sidebar to test the trained models:")
 
 st.markdown(
     """
-- **Images**: Fruit image classification (Logistic Regression, KNN)
+- **Images**: Fruit image classification (Logistic Regression, KNN, K-Means)
 - **Numerical**: Car price prediction (KNN Regressor, Linear Regression)
 - **Text**: SMS spam detection (Linear SVM, Logistic Regression)
 """
