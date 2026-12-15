@@ -16,7 +16,6 @@ from preprocessing.images.preprocessing import preprocess_images
 
 SEED = 42
 FEATURE_METHOD = "hog_hsv"
-ORIGINAL_SPLITS = ("Training", "Validation", "Test")
 FEATURES_DIR = ROOT / "datasets" / "images" / "features"
 
 
@@ -57,36 +56,31 @@ def extract_features(images, method=FEATURE_METHOD):
     raise ValueError(f"Unknown feature extraction method: {method}")
 
 
-def load_all_paths():
-    paths, labels = [], []
-    for split in ORIGINAL_SPLITS:
-        if (DATASET_DIR / split).exists():
-            split_paths, split_labels = load_split(split)
-            paths.extend(str(p) for p in split_paths)
-            labels.extend(split_labels)
-
-    if not paths:
-        raise FileNotFoundError(f"No valid split folders found in {DATASET_DIR}")
-
-    return np.array(paths), np.array(labels)
+def extract_split(split_name):
+    paths, labels = load_split(split_name)
+    print(f"Processing {split_name}: {len(paths)} images...")
+    images = preprocess_images([str(p) for p in paths])
+    X = extract_features(images, method=FEATURE_METHOD)
+    y = np.array(labels)
+    return X, y
 
 
 def main():
-    paths, labels = load_all_paths()
-    print(f"Loaded {len(paths)} images across {len(np.unique(labels))} classes.")
+    X_train_full, y_train_full = extract_split("Training")
+    X_test, y_test = extract_split("Test")
 
-    print("Preprocessing images...")
-    images = preprocess_images(paths)
-
-    print(f"Extracting features ({FEATURE_METHOD})...")
-    X_all = extract_features(images, method=FEATURE_METHOD)
-
-    X_temp, X_test, y_temp, y_test = train_test_split(
-        X_all, labels, test_size=0.15, stratify=labels, random_state=SEED
-    )
-    X_train, X_val, y_train, y_val = train_test_split(
-        X_temp, y_temp, test_size=0.15 / 0.85, stratify=y_temp, random_state=SEED
-    )
+    if (DATASET_DIR / "Validation").exists():
+        X_train, y_train = X_train_full, y_train_full
+        X_val, y_val = extract_split("Validation")
+    else:
+        print("No Validation folder found; splitting 15% of Training for Validation...")
+        X_train, X_val, y_train, y_val = train_test_split(
+            X_train_full,
+            y_train_full,
+            test_size=0.15,
+            stratify=y_train_full,
+            random_state=SEED,
+        )
 
     FEATURES_DIR.mkdir(parents=True, exist_ok=True)
     np.save(FEATURES_DIR / "X_train.npy", X_train)
@@ -96,7 +90,7 @@ def main():
     np.save(FEATURES_DIR / "y_val.npy", y_val)
     np.save(FEATURES_DIR / "y_test.npy", y_test)
 
-    print("\nFeature extraction and splitting completed!")
+    print("\nFeature extraction completed (Original Test kept independent)!")
     print(f"  Train: {X_train.shape}")
     print(f"  Val  : {X_val.shape}")
     print(f"  Test : {X_test.shape}")
